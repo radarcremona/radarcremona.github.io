@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2486@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Festa della Polenta di Tremosine sul Garda
+LOCATION:Tremosine sul Garda\, Piazza Marconi\, Tremosine sul Garda
+DESCRIPTION:Sagra invernale della Pro Loco a Pieve di Tremosine\, con cib
+ o\, spettacoli di fuoco e figure del Krampus. Info: https://sagramap.com
+ /evento/festa-della-polenta-di-tremosine-sul-garda (via @radarcremona)
+URL:https://sagramap.com/evento/festa-della-polenta-di-tremosine-sul-gard
+ a
+END:VEVENT
+END:VCALENDAR

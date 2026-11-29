@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2491@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:4 ORE FATTE BENE - XMAS PARTY
+LOCATION:Via Giosuè Carducci\, 17/e\, 25126 Brescia\, Italy\, Via Giosu
+ è Carducci\, Brescia
+DESCRIPTION:Serata musicale con festa di Natale\, pensata per ritrovarsi 
+ e brindare alle feste. Info: https://allevents.in/brescia/4-ore-fatte-be
+ ne-xmas-party/200031149651414 (via @radarcremona)
+URL:https://allevents.in/brescia/4-ore-fatte-bene-xmas-party/200031149651
+ 414
+END:VEVENT
+END:VCALENDAR

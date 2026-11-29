@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2490@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Natale che vende
+LOCATION:Spazio Agorà Brescia\, Via Della Ziziola 83\, Brescia
+DESCRIPTION:Fiera dedicata al periodo natalizio e agli acquisti\, con esp
+ ositori e proposte per le feste. Info: https://allevents.in/brescia/nata
+ le-che-vende/200031152449043 (via @radarcremona)
+URL:https://allevents.in/brescia/natale-che-vende/200031152449043
+END:VEVENT
+END:VCALENDAR

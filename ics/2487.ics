@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2487@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:WE INSIST! LIVE\, il valore dell’ensemble.
+LOCATION:Der Mast\, 17 Via Giosuè Carducci\, Brescia
+DESCRIPTION:Concerto dal vivo di un ensemble che porta sul palco musica s
+ uonata insieme. Info: https://allevents.in/brescia/we-insist-live-il-val
+ ore-dellensemble/100002003850981227 (via @radarcremona)
+URL:https://allevents.in/brescia/we-insist-live-il-valore-dellensemble/10
+ 0002003850981227
+END:VEVENT
+END:VCALENDAR

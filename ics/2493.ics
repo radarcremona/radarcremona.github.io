@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2493@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Jekyll & Hyde
+LOCATION:via Fratelli Bandiera 3 Brescia\, Via Fratelli Bandiera\, Bresci
+ a
+DESCRIPTION:Spettacolo teatrale ispirato alla celebre storia del dottore 
+ e del suo lato oscuro. Info: https://allevents.in/brescia/jekyll-and-hyd
+ e/200031059765821 (via @radarcremona)
+URL:https://allevents.in/brescia/jekyll-and-hyde/200031059765821
+END:VEVENT
+END:VCALENDAR

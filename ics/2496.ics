@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2496@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:ALESSANDRO CATTELAN - Benvenuto nell’AI!
+LOCATION:Teatro Clerici\, Brescia
+DESCRIPTION:Spettacolo teatrale del conduttore Cattelan\, che affronta co
+ n ironia il tema dell'intelligenza artificiale. Info: https://allevents.
+ in/brescia/alessandro-cattelan-benvenuto-nellai/210001259682194 (via @ra
+ darcremona)
+URL:https://allevents.in/brescia/alessandro-cattelan-benvenuto-nellai/210
+ 001259682194
+END:VEVENT
+END:VCALENDAR

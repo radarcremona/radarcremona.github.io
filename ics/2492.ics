@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2492@radarcremona
+DTSTAMP:20261129T072038Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Babbo Running Millennium Brescia
+LOCATION:Arena Campo Marte Brescia\, Via del Campo di Marte\, Brescia
+DESCRIPTION:Evento sportivo natalizio legato alla corsa\, ambientato a Br
+ escia. Info: https://allevents.in/brescia/babbo-running-millennium-bresc
+ ia/200030840432409 (via @radarcremona)
+URL:https://allevents.in/brescia/babbo-running-millennium-brescia/2000308
+ 40432409
+END:VEVENT
+END:VCALENDAR
