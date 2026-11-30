@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-303@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Maccio Capatonda "Spettacolo Teatrale" @ Mantova\, PalaUnical - 1
+ 4 gennaio 2027
+LOCATION:PalaUnical di Mantova\, Mantova
+DESCRIPTION:Spettacolo dal vivo del comico Maccio Capatonda a Mantova\, i
+ n programma il 14 gennaio 2027. Info: https://allevents.in/mantova/macci
+ o-capatonda-spettacolo-teatrale-mantova-palaunical-14-gennaio-2027/20003
+ 0233549354 (via @radarcremona)
+URL:https://allevents.in/mantova/maccio-capatonda-spettacolo-teatrale-man
+ tova-palaunical-14-gennaio-2027/200030233549354
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2544@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Abitare lo Spazio del Cuore. Attraverso l o Yoga Nidra e l'Arte I
+ ntuitiva
+LOCATION:Inner Space Studio asd\, 1d Via Francesco Nicoli\, Piacenza
+DESCRIPTION:Esperienza di benessere che unisce meditazione guidata e crea
+ tività artistica\, per ritrovare ascolto di sé e calma interiore. Info
+ : https://allevents.in/piacenza/abitare-lo-spazio-del-cuore-attraverso-l
+ -o-yoga-nidra-e-larte-intuitiva/100002005389447822 (via @radarcremona)
+URL:https://allevents.in/piacenza/abitare-lo-spazio-del-cuore-attraverso-
+ l-o-yoga-nidra-e-larte-intuitiva/100002005389447822
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2538@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Anima. Unicità fragilità\, inclusione nel tempo dei filtri e de
+ lle aspettive
+LOCATION:Cinema Teatro Filo\, 4 Piazza Filodrammatici\, Cremona
+DESCRIPTION:Momento di dialogo e spettacolo per riflettere sulla fragilit
+ à come valore e sull'inclusione nella società di oggi. Info: https://a
+ llevents.in/cremona/anima-unicità-fragilità-inclusione-nel-tempo-dei-f
+ iltri-e-delle-aspettive/100002005394679470 (via @radarcremona)
+URL:https://allevents.in/cremona/anima-unicità-fragilità-inclusione-nel
+ -tempo-dei-filtri-e-delle-aspettive/100002005394679470
+END:VEVENT
+END:VCALENDAR

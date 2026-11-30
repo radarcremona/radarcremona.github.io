@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2546@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mantova Maledetta: Intrighi\, Torture\, Tradimenti e Anime Inquie
+ te
+LOCATION:Piazza Sordello\, 23\, 46100 Mantova MN\, Italy\, Davanti Casa d
+ el Rigoletto\, Mantova
+DESCRIPTION:Percorso guidato a Mantova tra leggende\, misteri e vicende o
+ scure della città dei Gonzaga. Info: https://www.eventbrite.it/e/mantov
+ a-maledetta-intrighi-torture-tradimenti-e-anime-inquiete-tickets-2005575
+ 567511 (via @radarcremona)
+URL:https://www.eventbrite.it/e/mantova-maledetta-intrighi-torture-tradim
+ enti-e-anime-inquiete-tickets-2005575567511
+END:VEVENT
+END:VCALENDAR

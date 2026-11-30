@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2558@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Migrazioni oltre gli stereotipi: incontro con Anna Strolenberg
+LOCATION:Oltre Lab\, Piazzale Daniele Bertozzi\, Parma
+DESCRIPTION:Incontro con Anna Strolenberg per ragionare sul tema delle mi
+ grazioni\, lontano da luoghi comuni e pregiudizi. Info: https://allevent
+ s.in/parma/migrazioni-oltre-gli-stereotipi-incontro-con-anna-strolenberg
+ /100002005510907110 (via @radarcremona)
+URL:https://allevents.in/parma/migrazioni-oltre-gli-stereotipi-incontro-c
+ on-anna-strolenberg/100002005510907110
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2582@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261220
+SUMMARY:Tra Arte e Natura per salvare la Biodiversità
+LOCATION:Museo di Storia Naturale\, via Ugolani Dati\, Cremona
+DESCRIPTION:Esposizione di disegni naturalistici che invita a riflettere 
+ sull'importanza di proteggere la biodiversità. Info: https://www.comune
+ .cremona.it/vivere-comune/eventi/arte-natura-per-salvare-biodiversita (v
+ ia @radarcremona)
+URL:https://www.comune.cremona.it/vivere-comune/eventi/arte-natura-per-sa
+ lvare-biodiversita
+END:VEVENT
+END:VCALENDAR

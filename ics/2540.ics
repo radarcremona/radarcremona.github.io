@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2540@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FRATELLO SOLE\, SORELLA LUNA
+LOCATION:Gran Teatro Infinity1\, Piazza Zelioli\, Cremona
+DESCRIPTION:Spettacolo teatrale tratto dal celebre film di Zeffirelli sul
+ la vita di San Francesco\, in scena il 9 gennaio 2027. Info: https://all
+ events.in/cremona/fratello-sole-sorella-luna/200031169018329 (via @radar
+ cremona)
+URL:https://allevents.in/cremona/fratello-sole-sorella-luna/2000311690183
+ 29
+END:VEVENT
+END:VCALENDAR

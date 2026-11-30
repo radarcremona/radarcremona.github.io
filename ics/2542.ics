@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2542@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:1989-2024. IL SUICIDIO DELLA PACE. Ne parliamo con l'autore Aless
+ andro COLOMBO
+LOCATION:Piacenza Auditorium Fondazione di Piacenza e Vigevano  via Sant'
+ Eufemia 12\, Via Sant'Eufemia\, Piacenza
+DESCRIPTION:Presentazione di un libro con l'autore Alessandro Colombo\, p
+ er discutere di pace e guerra negli ultimi decenni. Info: https://alleve
+ nts.in/piacenza/1989-2024-il-suicidio-della-pace-ne-parliamo-con-lautore
+ -alessandro-colombo/200031138277015 (via @radarcremona)
+URL:https://allevents.in/piacenza/1989-2024-il-suicidio-della-pace-ne-par
+ liamo-con-lautore-alessandro-colombo/200031138277015
+END:VEVENT
+END:VCALENDAR

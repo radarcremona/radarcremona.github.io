@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2550@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261223
+SUMMARY:Navisworks Manage | Corso Completo – Brescia\, Dic 2026
+LOCATION:4m group Brescia\, Via San Rocchino\, Brescia
+DESCRIPTION:Corso formativo a Brescia per imparare a gestire\, coordinare
+  e verificare progetti complessi con un software dedicato. Info: https:/
+ /www.eventbrite.it/e/navisworks-manage-corso-completo-brescia-dic-2026-t
+ ickets-2003957786685 (via @radarcremona)
+URL:https://www.eventbrite.it/e/navisworks-manage-corso-completo-brescia-
+ dic-2026-tickets-2003957786685
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-588@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:CUOR DI CONIGLIO
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Spettacolo pensato per i bambini e le famiglie\, con una stor
+ ia teatrale da vivere insieme. Info: https://www.teatroponchielli.it/spe
+ ttacolo/cuor-di-coniglio/ (via @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/cuor-di-coniglio/
+END:VEVENT
+END:VCALENDAR

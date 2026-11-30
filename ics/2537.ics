@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2537@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ANDREA NEGRONI / Talk “Da Matèl a ROMANCE: cinema di sguardi
+ ” REFRAME
+LOCATION:Palazzo Guazzoni Zaccaria\, Corso Pietro Vacchelli 60\, Cremona
+DESCRIPTION:Il regista Andrea Negroni racconta il proprio cinema in una c
+ onversazione aperta al pubblico\, durante un festival cinematografico. I
+ nfo: https://allevents.in/cremona/andrea-negroni-talk-da-matèl-a-romanc
+ e-cinema-di-sguardi-reframe/100002005469423030 (via @radarcremona)
+URL:https://allevents.in/cremona/andrea-negroni-talk-da-matèl-a-romance-
+ cinema-di-sguardi-reframe/100002005469423030
+END:VEVENT
+END:VCALENDAR

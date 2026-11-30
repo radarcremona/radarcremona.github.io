@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2554@radarcremona
+DTSTAMP:20261130T072041Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CERTE NOTTI MAGICHE
+LOCATION:Via Giosuè Carducci\, 17/e\, 25126 Brescia\, Italy\, Via Giosu
+ è Carducci\, Brescia
+DESCRIPTION:Serata dedicata alla musica e ai ricordi degli anni Novanta\,
+  in un locale di Brescia\, il 5 dicembre. Info: https://allevents.in/bre
+ scia/certe-notti-magiche/200031167269247 (via @radarcremona)
+URL:https://allevents.in/brescia/certe-notti-magiche/200031167269247
+END:VEVENT
+END:VCALENDAR
