@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2583@radarcremona
+DTSTAMP:20261201T072035Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercatini di Natale di Crema
+LOCATION:Crema\, Piazza Duomo\, Crema
+DESCRIPTION:Mercatino natalizio nel centro di Crema\, con banchi di artig
+ ianato e prodotti del territorio\, in alcune domeniche di dicembre. Info
+ : https://sagramap.com/evento/mercatini-di-natale-di-crema (via @radarcr
+ emona)
+URL:https://sagramap.com/evento/mercatini-di-natale-di-crema
+END:VEVENT
+END:VCALENDAR

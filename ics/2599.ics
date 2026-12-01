@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2599@radarcremona
+DTSTAMP:20261201T072035Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercatino natalizio di via Borghesi di Parma
+LOCATION:Parma\, via Borghesi\, Parma
+DESCRIPTION:Mercatino di Natale all'aperto a Parma\, in tre domeniche di 
+ dicembre\, curato da un'associazione locale. Info: https://sagramap.com/
+ evento/mercatino-natalizio-di-via-borghesi-di-parma (via @radarcremona)
+URL:https://sagramap.com/evento/mercatino-natalizio-di-via-borghesi-di-pa
+ rma
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2600@radarcremona
+DTSTAMP:20261201T072035Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CARAVAGGIO E LA LUCE DEL SEICENTO
+LOCATION:Palazzo Tarasconi\, 37 Strada Luigi Carlo Farini\, Parma
+DESCRIPTION:Esperienza visiva che racconta l'uso rivoluzionario della luc
+ e nella pittura di Caravaggio e del Seicento. Info: https://www.eventbri
+ te.it/e/caravaggio-e-la-luce-del-seicento-tickets-2005486064806 (via @ra
+ darcremona)
+URL:https://www.eventbrite.it/e/caravaggio-e-la-luce-del-seicento-tickets
+ -2005486064806
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2586@radarcremona
+DTSTAMP:20261201T072035Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261214
+SUMMARY:A/Mano Market Xmas Edition di Piacenza
+LOCATION:Piacenza\, Via Garibaldi 17\, Piacenza
+DESCRIPTION:Mercatino piacentino di autoproduzioni in versione natalizia\
+ , in due sedi del centro\, tra novembre e dicembre. Info: https://sagram
+ ap.com/evento/amano-market-xmas-edition-di-piacenza (via @radarcremona)
+URL:https://sagramap.com/evento/amano-market-xmas-edition-di-piacenza
+END:VEVENT
+END:VCALENDAR

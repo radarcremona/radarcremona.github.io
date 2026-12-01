@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1780@radarcremona
+DTSTAMP:20261201T072035Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Candlelight: Il Signore degli Anelli
+LOCATION:Auditorium Santa Giulia\, Via Giovanni Piamarta\, Brescia
+DESCRIPTION:Concerto a lume di candela che propone musiche ispirate al ce
+ lebre universo fantasy di Tolkien. Info: https://allevents.in/brescia/ca
+ ndlelight-il-signore-degli-anelli/2700031044470304 (via @radarcremona)
+URL:https://allevents.in/brescia/candlelight-il-signore-degli-anelli/2700
+ 031044470304
+END:VEVENT
+END:VCALENDAR
