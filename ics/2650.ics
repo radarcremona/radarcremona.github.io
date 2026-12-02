@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2650@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+SUMMARY:PANDORO in the JAM!!! con Lucio Vallisneri
+LOCATION:Via Meazza 23/a\, Parma\, Emilia-Romagna\, Via Giuseppe Meazza\,
+  Parma
+DESCRIPTION:Serata di musica dal vivo con Lucio Vallisneri. Info: https:/
+ /allevents.in/parma/pandoro-in-the-jam-con-lucio-vallisneri/200031187336
+ 152 (via @radarcremona)
+URL:https://allevents.in/parma/pandoro-in-the-jam-con-lucio-vallisneri/20
+ 0031187336152
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2042@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Brescia Misteriosa: Sangue Blu\, Anime Nere\, quattro secoli di f
+ atti di sangue
+LOCATION:Corso Magenta\, 68\, 25121 Brescia BS\, Italia\, Sagrato della c
+ hiesa di Sant’Afra in Sant’Eufemia\, Brescia
+DESCRIPTION:Incontro dedicato ai grandi crimini e agli intrighi della sto
+ ria bresciana\, tra nobili e popolo. Info: https://www.eventbrite.it/e/b
+ rescia-misteriosa-sangue-blu-anime-nere-quattro-secoli-di-fatti-di-sangu
+ e-tickets-2004978007192 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brescia-misteriosa-sangue-blu-anime-nere-
+ quattro-secoli-di-fatti-di-sangue-tickets-2004978007192
+END:VEVENT
+END:VCALENDAR

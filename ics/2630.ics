@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2630@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261228
+SUMMARY:Il Natale dei Mercanti di Qualità di Piacenza
+LOCATION:Piacenza\, Piazza Duomo\, Piacenza
+DESCRIPTION:Mercatino di Natale con bancarelle di commercianti locali\, i
+ n tre domeniche di dicembre in due luoghi cittadini. Info: https://sagra
+ map.com/evento/il-natale-dei-mercanti-di-qualita-di-piacenza (via @radar
+ cremona)
+URL:https://sagramap.com/evento/il-natale-dei-mercanti-di-qualita-di-piac
+ enza
+END:VEVENT
+END:VCALENDAR

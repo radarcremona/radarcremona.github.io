@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2631@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Dalla dipendenza dai combustibili fossili alla Cers Comunità Sol
+ are
+LOCATION:Fondazione di Piacenza e Vigevano\, Via Sant'Eufemia 13\, Piacen
+ za
+DESCRIPTION:Appuntamento informativo su una comunità energetica solare a
+  Piacenza\, aperta anche ai semplici consumatori di energia. Info: https
+ ://allevents.in/piacenza/dalla-dipendenza-dai-combustibili-fossili-alla-
+ cers-comunità-solare/200031188300720 (via @radarcremona)
+URL:https://allevents.in/piacenza/dalla-dipendenza-dai-combustibili-fossi
+ li-alla-cers-comunità-solare/200031188300720
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2635@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:PAINT & BRULÈ | Una serata di pittura con il vin brulè
+LOCATION:Hygge Hive\, 3c Vicolo Fossetto\, Verona
+DESCRIPTION:Serata creativa in cui si dipinge un paesaggio invernale gust
+ ando vin brulè. Info: https://www.eventbrite.it/e/biglietti-paint-brule
+ -una-serata-di-pittura-con-il-vin-brule-2004901220521 (via @radarcremona
+ )
+URL:https://www.eventbrite.it/e/biglietti-paint-brule-una-serata-di-pittu
+ ra-con-il-vin-brule-2004901220521
+END:VEVENT
+END:VCALENDAR

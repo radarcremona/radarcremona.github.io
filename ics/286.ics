@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-286@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Business Etiquette Masterclass | Modulo 5 — Networking
+LOCATION:Corso G.Garibaldi\, 13\, 13 Corso G.Garibaldi\, Piacenza
+DESCRIPTION:Incontro di formazione dedicato alle relazioni professionali 
+ e al modo di costruire una rete di contatti. Info: https://allevents.in/
+ piacenza/business-etiquette-masterclass-modulo-5-networking/100001993624
+ 452404 (via @radarcremona)
+URL:https://allevents.in/piacenza/business-etiquette-masterclass-modulo-5
+ -networking/100001993624452404
+END:VEVENT
+END:VCALENDAR

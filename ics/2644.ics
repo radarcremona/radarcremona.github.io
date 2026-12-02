@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2644@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:Analog Fury - Gabber Friday
+LOCATION:Social Club\, Via della Ziziola n.105\, Brescia
+DESCRIPTION:Serata di musica elettronica dedicata al genere gabber. Info:
+  https://allevents.in/brescia/analog-fury-gabber-friday/200031155569653 
+ (via @radarcremona)
+URL:https://allevents.in/brescia/analog-fury-gabber-friday/20003115556965
+ 3
+END:VEVENT
+END:VCALENDAR

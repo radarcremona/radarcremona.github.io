@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-398@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Candlelight: Coldplay e Imagine Dragons
+LOCATION:Teatro al Parco\, Parco Ducale\, Parma
+DESCRIPTION:Concerto a lume di candela con reinterpretazioni dal vivo di 
+ brani di due celebri gruppi pop rock. Info: https://allevents.in/parma/c
+ andlelight-coldplay-e-imagine-dragons/2700030836511012 (via @radarcremon
+ a)
+URL:https://allevents.in/parma/candlelight-coldplay-e-imagine-dragons/270
+ 0030836511012
+END:VEVENT
+END:VCALENDAR

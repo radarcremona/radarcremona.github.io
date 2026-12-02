@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2636@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:OFFLINE NORDICO | Edizione di Natale: storie e laboratori creativ
+ i
+LOCATION:Hygge Hive\, 3c Vicolo Fossetto\, Verona
+DESCRIPTION:Pomeriggio senza telefono dedicato alle tradizioni natalizie 
+ nordiche\, con laboratori\, racconti e merenda. Info: https://www.eventb
+ rite.it/e/biglietti-offline-nordico-edizione-di-natale-storie-e-laborato
+ ri-creativi-2004901215506 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-offline-nordico-edizione-di-nat
+ ale-storie-e-laboratori-creativi-2004901215506
+END:VEVENT
+END:VCALENDAR

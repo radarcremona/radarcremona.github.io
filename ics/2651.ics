@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2651@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:TUTTAREGGIO - LA DOMENICA POMERIGGIO DEGLI ANNI 90
+LOCATION:Piccolo Redas\, Viale Guglielmo Marconi\, Parma
+DESCRIPTION:Appuntamento musicale della domenica pomeriggio dedicato ai s
+ uccessi degli anni Novanta. Info: https://allevents.in/parma/tuttareggio
+ -la-domenica-pomeriggio-degli-anni-90/200031177767245 (via @radarcremona
+ )
+URL:https://allevents.in/parma/tuttareggio-la-domenica-pomeriggio-degli-a
+ nni-90/200031177767245
+END:VEVENT
+END:VCALENDAR

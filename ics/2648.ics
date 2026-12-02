@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2648@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:80 Voglia di 90 & 2000 || Seconda Classe (BS)
+LOCATION:Seconda Classe\, Via Carlo Zima 9/A\, Brescia
+DESCRIPTION:Serata danzante con musica disco\, pop e reggaeton\, pensata 
+ per chi ama ballare. Info: https://allevents.in/brescia/80-voglia-di-90-
+ and-2000-seconda-classe-bs/200031187936144 (via @radarcremona)
+URL:https://allevents.in/brescia/80-voglia-di-90-and-2000-seconda-classe-
+ bs/200031187936144
+END:VEVENT
+END:VCALENDAR

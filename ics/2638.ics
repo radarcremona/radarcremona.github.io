@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2638@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:L’umanità al centro nell’era dell’intelligenza artificiale
+LOCATION:Teatro alle Stimate\, 1 Via Carlo Montanari\, Verona
+DESCRIPTION:Incontro sul ruolo dell'essere umano con l'intelligenza artif
+ iciale\, dai microprocessori allo studio della coscienza. Info: https://
+ www.eventbrite.com/e/biglietti-lumanita-al-centro-nellera-dellintelligen
+ za-artificiale-2004192026302 (via @radarcremona)
+URL:https://www.eventbrite.com/e/biglietti-lumanita-al-centro-nellera-del
+ lintelligenza-artificiale-2004192026302
+END:VEVENT
+END:VCALENDAR

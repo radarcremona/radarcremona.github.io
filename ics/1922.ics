@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1922@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:TARTARUGHE (due di tutto)
+LOCATION:Teatro Zero Negativo\, Via Tre Bocche\, Bedizzole
+DESCRIPTION:Spettacolo teatrale pensato per un pubblico di piccoli e dell
+ e loro famiglie. Info: https://www.eventbrite.it/e/tartarughe-due-di-tut
+ to-tickets-2003478876251 (via @radarcremona)
+URL:https://www.eventbrite.it/e/tartarughe-due-di-tutto-tickets-200347887
+ 6251
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-376@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Parma vs Inter at Stadio Ennio Tardini
+LOCATION:Stadio Ennio Tardini\, 1 Viale Partigiani D'Italia\, Parma
+DESCRIPTION:Partita di calcio tra Parma e Inter\, ospitata allo stadio Ta
+ rdini. Info: https://allevents.in/parma/parma-vs-inter-at-stadio-ennio-t
+ ardini/2400030577322649 (via @radarcremona)
+URL:https://allevents.in/parma/parma-vs-inter-at-stadio-ennio-tardini/240
+ 0030577322649
+END:VEVENT
+END:VCALENDAR

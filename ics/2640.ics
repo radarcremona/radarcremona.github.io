@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2640@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:MANTOVA SOTTERRANEA: visita alle 3 cripte più misteriose della c
+ ittà
+LOCATION:Basilica di Sant'Andrea di Mantova\, S. Andrea\, Mantova
+DESCRIPTION:Visita guidata a tre cripte di Mantova\, tra reliquie\, simbo
+ li e storie misteriose. Info: https://allevents.in/mantova/mantova-sotte
+ rranea-visita-alle-3-cripte-più-misteriose-della-città/200031188154648
+  (via @radarcremona)
+URL:https://allevents.in/mantova/mantova-sotterranea-visita-alle-3-cripte
+ -più-misteriose-della-città/200031188154648
+END:VEVENT
+END:VCALENDAR

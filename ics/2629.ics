@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2629@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:UCCIO DE SANTIS SCUSI PER HOLLYWOOD
+LOCATION:Gran Teatro Infinity1\, Piazza Zelioli\, Cremona
+DESCRIPTION:Nuovo spettacolo comico del noto attore pugliese\, ancora in 
+ fase di preparazione. Info: https://allevents.in/cremona/uccio-de-santis
+ -scusi-per-hollywood/200031189414334 (via @radarcremona)
+URL:https://allevents.in/cremona/uccio-de-santis-scusi-per-hollywood/2000
+ 31189414334
+END:VEVENT
+END:VCALENDAR

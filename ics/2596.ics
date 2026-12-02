@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2596@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:KATIA FOLLESA NO VABBÈ MI ADORO
+LOCATION:Teatro Sociale di Mantova\, Piazza Cavallotti Felice 14\, Mantov
+ a
+DESCRIPTION:Spettacolo teatrale con la comica Katia Follesa. Info: https:
+ //allevents.in/mantova/katia-follesa-no-vabbÈ-mi-adoro/200031155786916 
+ (via @radarcremona)
+URL:https://allevents.in/mantova/katia-follesa-no-vabbÈ-mi-adoro/2000311
+ 55786916
+END:VEVENT
+END:VCALENDAR

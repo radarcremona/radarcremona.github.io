@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2641@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mercatini di Natale a Bagolino
+LOCATION:Bagolino\, Bagolino
+DESCRIPTION:Mercatino natalizio con banchi di artigianato e prodotti tipi
+ ci in un borgo della Valle Sabbia. Info: https://sagramap.com/evento/mer
+ catini-di-natale-a-bagolino (via @radarcremona)
+URL:https://sagramap.com/evento/mercatini-di-natale-a-bagolino
+END:VEVENT
+END:VCALENDAR

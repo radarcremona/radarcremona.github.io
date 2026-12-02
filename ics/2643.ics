@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2643@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:PIRLO/ SERENO /MAZZEI trio
+LOCATION:via Brescia 165\, Nave\, Lombardia\, Via Brescia\, Brescia
+DESCRIPTION:Concerto dal vivo di un trio musicale. Info: https://allevent
+ s.in/brescia/pirlo-sereno-mazzei-trio/200031180398034 (via @radarcremona
+ )
+URL:https://allevents.in/brescia/pirlo-sereno-mazzei-trio/200031180398034
+END:VEVENT
+END:VCALENDAR

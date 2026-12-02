@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2639@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:BLA BLA LAB EN ESPAÑOL | Conversazione in Spagnolo
+LOCATION:Hygge Hive\, 3c Vicolo Fossetto\, Verona
+DESCRIPTION:Incontro di conversazione in spagnolo con insegnante madrelin
+ gua\, adatto a ogni livello. Info: https://www.eventbrite.it/e/biglietti
+ -bla-bla-lab-en-espanol-conversazione-in-spagnolo-2005037470047 (via @ra
+ darcremona)
+URL:https://www.eventbrite.it/e/biglietti-bla-bla-lab-en-espanol-conversa
+ zione-in-spagnolo-2005037470047
+END:VEVENT
+END:VCALENDAR

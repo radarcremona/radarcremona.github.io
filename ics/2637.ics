@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2637@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Il Musical - Più Bella Cosa Non C'è - 12/12/2026 Castellucchio
+LOCATION:Teatro Soms\, Piazza Pasotti 26\, Castellucchio
+DESCRIPTION:Musical messo in scena da una compagnia formata da diversi or
+ atori. Info: https://www.eventbrite.it/e/biglietti-il-musical-piu-bella-
+ cosa-non-ce-12122026-castellucchio-2004057506951 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-il-musical-piu-bella-cosa-non-c
+ e-12122026-castellucchio-2004057506951
+END:VEVENT
+END:VCALENDAR

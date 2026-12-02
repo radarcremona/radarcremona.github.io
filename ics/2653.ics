@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2653@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:SANTA L'OCA - Social fast feet
+LOCATION:Oca Morta Live - Parma\, Strada Costituente\, Parma
+DESCRIPTION:Serata di ballo sociale aperta a chi ama la danza. Info: http
+ s://allevents.in/parma/santa-loca-social-fast-feet/200031159926610 (via 
+ @radarcremona)
+URL:https://allevents.in/parma/santa-loca-social-fast-feet/20003115992661
+ 0
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2647@radarcremona
+DTSTAMP:20261202T072119Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:L'HO FATTO TUTTO IO — 19/20 DICEMBRE\, NATALE A CARME
+LOCATION:CARME\, Via delle Battaglie\, Brescia
+DESCRIPTION:Fiera natalizia di creatività e autoproduzioni\, ospitata in
+  due giornate al Carmine. Info: https://allevents.in/brescia/lho-fatto-t
+ utto-io-19-20-dicembre-natale-a-carme/200031187374300 (via @radarcremona
+ )
+URL:https://allevents.in/brescia/lho-fatto-tutto-io-19-20-dicembre-natale
+ -a-carme/200031187374300
+END:VEVENT
+END:VCALENDAR
