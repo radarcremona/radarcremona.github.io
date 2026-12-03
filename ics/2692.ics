@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2692@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Visita Guidata al Palazzo Ducale di Mantova
+LOCATION:Piazza Sordello\, 40\, 46100 Mantova MN\, Italia\, Davanti Ingre
+ sso Palazzo Ducale\, Mantova
+DESCRIPTION:Info: https://www.eventbrite.it/e/visita-guidata-al-palazzo-d
+ ucale-di-mantova-tickets-2003282641307 (via @radarcremona)
+URL:https://www.eventbrite.it/e/visita-guidata-al-palazzo-ducale-di-manto
+ va-tickets-2003282641307
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2699@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Expats Aperitivo 152 (Thursday Karaoke)
+LOCATION:Umami Gastrobar Parma\, Borgo Carissimi\, Parma
+DESCRIPTION:Info: https://allevents.in/parma/expats-aperitivo-152-thursda
+ y-karaoke/200031184884113 (via @radarcremona)
+URL:https://allevents.in/parma/expats-aperitivo-152-thursday-karaoke/2000
+ 31184884113
+END:VEVENT
+END:VCALENDAR

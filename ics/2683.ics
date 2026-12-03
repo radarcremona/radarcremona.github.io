@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2683@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261221
+SUMMARY:SAN FRANCESCO: IL CANTICO DELLE IMMAGINI
+LOCATION:Castello Pallavicino-Casali\, Monticelli d'Ongina (PC)\, Piazza 
+ Casali\, Cremona
+DESCRIPTION:Info: https://allevents.in/cremona/san-francesco-il-cantico-d
+ elle-immagini/200031196326817 (via @radarcremona)
+URL:https://allevents.in/cremona/san-francesco-il-cantico-delle-immagini/
+ 200031196326817
+END:VEVENT
+END:VCALENDAR

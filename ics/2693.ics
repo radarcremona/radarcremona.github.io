@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2693@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Mamme Zen...Sticazzi
+LOCATION:Verona\, Via Anselmi n. 7/a\, Verona
+DESCRIPTION:Info: https://www.eventbrite.it/e/mamme-zensticazzi-tickets-2
+ 004519006308 (via @radarcremona)
+URL:https://www.eventbrite.it/e/mamme-zensticazzi-tickets-2004519006308
+END:VEVENT
+END:VCALENDAR

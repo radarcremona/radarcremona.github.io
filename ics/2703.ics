@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2703@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Il Trio di Ciaikovsky per pianoforte\, violino e violoncello.
+LOCATION:Casa Della Musica Di Parma\, Piazzale San Francesco n. 1\, Parma
+DESCRIPTION:Info: https://allevents.in/parma/il-trio-di-ciaikovsky-per-pi
+ anoforte-violino-e-violoncello/200031193948641 (via @radarcremona)
+URL:https://allevents.in/parma/il-trio-di-ciaikovsky-per-pianoforte-violi
+ no-e-violoncello/200031193948641
+END:VEVENT
+END:VCALENDAR

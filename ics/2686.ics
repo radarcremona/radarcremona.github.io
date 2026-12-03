@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2686@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261214
+SUMMARY:Villaggio di Santa Lucia a Lodi
+LOCATION:Lodi\, Piazza della Vittoria\, Lodi
+DESCRIPTION:Info: https://sagramap.com/evento/villaggio-di-santa-lucia-a-
+ lodi (via @radarcremona)
+URL:https://sagramap.com/evento/villaggio-di-santa-lucia-a-lodi
+END:VEVENT
+END:VCALENDAR

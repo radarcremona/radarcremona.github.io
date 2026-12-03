@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2685@radarcremona
+DTSTAMP:20261203T072004Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ATHENA LIVE CLUB SABATO 16 GENNAIO 2027 // SUPERSONIC SHOW OASIS 
+ TRIBUTE
+LOCATION:Via Zanotti 6/8\, 29028 Ponte dell'Olio\, Italy\, Via A. Zanotti
+ \, Piacenza
+DESCRIPTION:Info: https://allevents.in/piacenza/athena-live-club-sabato-1
+ 6-gennaio-2027-supersonic-show-oasis-tribute/200031184285139 (via @radar
+ cremona)
+URL:https://allevents.in/piacenza/athena-live-club-sabato-16-gennaio-2027
+ -supersonic-show-oasis-tribute/200031184285139
+END:VEVENT
+END:VCALENDAR
