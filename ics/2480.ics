@@ -4,14 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2480@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Brunch Al Torrazzo
 LOCATION:Al Torrazzo - Home Restaurant\, Via Cà Bosi 2 Rezzanello\, Rezz
  anello
-DESCRIPTION:Info: https://www.eventbrite.it/e/brunch-al-torrazzo-tickets-
- 2005508269220 (via @radarcremona)
+DESCRIPTION:Pasto domenicale che mescola piatti dolci e salati di stampo 
+ casalingo\, accompagnato da una kombucha. Info: https://www.eventbrite.i
+ t/e/brunch-al-torrazzo-tickets-2005508269220 (via @radarcremona)
 URL:https://www.eventbrite.it/e/brunch-al-torrazzo-tickets-2005508269220
 END:VEVENT
 END:VCALENDAR

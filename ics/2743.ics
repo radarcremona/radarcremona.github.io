@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2743@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:SUNDAY RUN CLUB SPECIAL - XMAS RUN 13/12 !
+LOCATION:Via Antonio Schivardi\, 84\, 25123 Brescia BS\, Italia\, Via Ant
+ onio Schivardi\, Brescia
+DESCRIPTION:Corsa di gruppo della domenica in clima natalizio\, organizza
+ ta dal run club il 13 dicembre. Info: https://allevents.in/brescia/sunda
+ y-run-club-special-xmas-run-13-12/200031186349145 (via @radarcremona)
+URL:https://allevents.in/brescia/sunday-run-club-special-xmas-run-13-12/2
+ 00031186349145
+END:VEVENT
+END:VCALENDAR

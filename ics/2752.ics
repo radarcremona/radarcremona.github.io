@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2752@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Quattro anni di governo Meloni e cena natalizia
+LOCATION:Traversetolo/montechiarugolo\, Via cantini\, Traversetolo
+DESCRIPTION:Incontro politico sul bilancio di quattro anni di governo\, s
+ eguito da cena natalizia al ristorante. Info: https://www.eventbrite.com
+ /e/quattro-anni-di-governo-meloni-e-cena-natalizia-tickets-2005791203484
+  (via @radarcremona)
+URL:https://www.eventbrite.com/e/quattro-anni-di-governo-meloni-e-cena-na
+ talizia-tickets-2005791203484
+END:VEVENT
+END:VCALENDAR

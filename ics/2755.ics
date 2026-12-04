@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2755@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Il Cavallo Appeso. Una serata tra arte\, letteratura\, musica e d
+ anza
+LOCATION:Fondazione Nazionale della Danza Aterballetto\, Via della Costit
+ uzione\, Reggio Emilia
+DESCRIPTION:Appuntamento serale che unisce più linguaggi artistici\, con
+  la partecipazione di Nicolas Ballario e della compagnia Aterballetto. I
+ nfo: https://www.eventbrite.it/e/il-cavallo-appeso-una-serata-tra-arte-l
+ etteratura-musica-e-danza-tickets-2005631040432 (via @radarcremona)
+URL:https://www.eventbrite.it/e/il-cavallo-appeso-una-serata-tra-arte-let
+ teratura-musica-e-danza-tickets-2005631040432
+END:VEVENT
+END:VCALENDAR

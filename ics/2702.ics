@@ -4,15 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2702@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Presentazione del volume «Traiettorie. Trentasei anni di musica 
  contemporanea in Italia»
 LOCATION:APE PARMA MUSEO\, Strada Luigi Carlo Farini\, Parma
-DESCRIPTION:Info: https://allevents.in/parma/presentazione-del-volume-«t
- raiettorie-trentasei-anni-di-musica-contemporanea-in-italia»/2000311939
- 48334 (via @radarcremona)
+DESCRIPTION:Presentazione di un libro che ripercorre più di tre decenni 
+ di musica contemporanea italiana. Info: https://allevents.in/parma/prese
+ ntazione-del-volume-«traiettorie-trentasei-anni-di-musica-contemporanea
+ -in-italia»/200031193948334 (via @radarcremona)
 URL:https://allevents.in/parma/presentazione-del-volume-«traiettorie-tre
  ntasei-anni-di-musica-contemporanea-in-italia»/200031193948334
 END:VEVENT

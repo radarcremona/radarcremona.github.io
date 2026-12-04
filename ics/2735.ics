@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2735@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:11 / 12 S L O K S // L I V E // CIRCOLO BELLERI
+LOCATION:Circolo ARCI Belleri\, Corso Vittorio Emanuele II\, Piacenza
+DESCRIPTION:Concerto di una band torinese garage punk dal suono grezzo\, 
+ attiva nella scena underground europea dal 2015. Info: https://allevents
+ .in/piacenza/11-12-s-l-o-k-s-l-i-v-e-circolo-belleri/200031138279622 (vi
+ a @radarcremona)
+URL:https://allevents.in/piacenza/11-12-s-l-o-k-s-l-i-v-e-circolo-belleri
+ /200031138279622
+END:VEVENT
+END:VCALENDAR

@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2683@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261207
 SUMMARY:SAN FRANCESCO: IL CANTICO DELLE IMMAGINI
 LOCATION:Castello Pallavicino-Casali\, Monticelli d'Ongina (PC)\, Piazza 
  Casali\, Cremona
-DESCRIPTION:Info: https://allevents.in/cremona/san-francesco-il-cantico-d
- elle-immagini/200031196326817 (via @radarcremona)
+DESCRIPTION:Mostra itinerante che unisce la figura del santo di Assisi co
+ n arte digitale e intelligenza artificiale. Info: https://allevents.in/c
+ remona/san-francesco-il-cantico-delle-immagini/200031196326817 (via @rad
+ arcremona)
 URL:https://allevents.in/cremona/san-francesco-il-cantico-delle-immagini/
  200031196326817
 END:VEVENT

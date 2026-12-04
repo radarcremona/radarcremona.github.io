@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2693@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Mamme Zen...Sticazzi
 LOCATION:Verona\, Via Anselmi n. 7/a\, Verona
-DESCRIPTION:Info: https://www.eventbrite.it/e/mamme-zensticazzi-tickets-2
- 004519006308 (via @radarcremona)
+DESCRIPTION:Spettacolo comico e musicale per genitori\, con spunti pratic
+ i sull'educazione dei figli. Info: https://www.eventbrite.it/e/mamme-zen
+ sticazzi-tickets-2004519006308 (via @radarcremona)
 URL:https://www.eventbrite.it/e/mamme-zensticazzi-tickets-2004519006308
 END:VEVENT
 END:VCALENDAR

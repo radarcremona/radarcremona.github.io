@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-591@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ORCHESTRA SINFONICA DI MILANO | OBISO | TJEKNAVORIAN
 LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
  mona
-DESCRIPTION:Info: https://www.teatroponchielli.it/spettacolo/orchestra-si
- nfonica-di-milano-obiso-tjeknavorian/ (via @radarcremona)
+DESCRIPTION:Concerto sinfonico al Teatro Ponchielli che inaugura la stagi
+ one 2027\, con pagine di Mendelssohn e Dvořák. Info: https://www.teatr
+ oponchielli.it/spettacolo/orchestra-sinfonica-di-milano-obiso-tjeknavori
+ an/ (via @radarcremona)
 URL:https://www.teatroponchielli.it/spettacolo/orchestra-sinfonica-di-mil
  ano-obiso-tjeknavorian/
 END:VEVENT

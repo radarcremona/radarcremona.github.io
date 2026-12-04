@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2751@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:L.B. Lacertae live! - Presentazione ufficale del disco "The One B
+ one "
+LOCATION:Castello Estense di Montecchio Emilia\, 5 Via Alfonso d'Este\, M
+ ontecchio Emilia
+DESCRIPTION:Info: https://www.eventbrite.com/e/lb-lacertae-live-presentaz
+ ione-ufficale-del-disco-the-one-bone-tickets-2005683864430 (via @radarcr
+ emona)
+URL:https://www.eventbrite.com/e/lb-lacertae-live-presentazione-ufficale-
+ del-disco-the-one-bone-tickets-2005683864430
+END:VEVENT
+END:VCALENDAR

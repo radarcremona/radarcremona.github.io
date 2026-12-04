@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2728@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ALESSANDRO BANDINI / Talk libro “Per sempre” REFRAME
+LOCATION:Palazzo Guazzoni Zaccaria\, Corso Pietro Vacchelli 60\, Cremona
+DESCRIPTION:Incontro pubblico in cui Alessandro Bandini parla del proprio
+  libro. Info: https://allevents.in/cremona/alessandro-bandini-talk-libro
+ -per-sempre-reframe/100002005925441995 (via @radarcremona)
+URL:https://allevents.in/cremona/alessandro-bandini-talk-libro-per-sempre
+ -reframe/100002005925441995
+END:VEVENT
+END:VCALENDAR

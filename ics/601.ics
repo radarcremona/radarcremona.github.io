@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-601@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:L’OPERA SI RIVELA | CAVALLERIA RUSTICANA – PAGLIACCI
 LOCATION:Ridotto del Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele
   II 52\, Cremona
-DESCRIPTION:Info: https://www.teatroponchielli.it/spettacolo/lopera-si-ri
- vela-cavalleria-rusticana-pagliacci/ (via @radarcremona)
+DESCRIPTION:Appuntamento di preparazione all'ascolto al Teatro Ponchielli
+ \, dedicato alle due opere in cartellone. Info: https://www.teatroponchi
+ elli.it/spettacolo/lopera-si-rivela-cavalleria-rusticana-pagliacci/ (via
+  @radarcremona)
 URL:https://www.teatroponchielli.it/spettacolo/lopera-si-rivela-cavalleri
  a-rusticana-pagliacci/
 END:VEVENT

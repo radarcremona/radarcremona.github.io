@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2697@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 SUMMARY:Parma Country\, Avis Cristo happy new year!
 LOCATION:Avis Cristo\, Strada Benedetta\, Parma
-DESCRIPTION:Info: https://allevents.in/parma/parma-country-avis-cristo-ha
- ppy-new-year/200031165015526 (via @radarcremona)
+DESCRIPTION:Appuntamento di auguri per il nuovo anno a Parma\, legato a P
+ arma Country e Avis Cristo. Info: https://allevents.in/parma/parma-count
+ ry-avis-cristo-happy-new-year/200031165015526 (via @radarcremona)
 URL:https://allevents.in/parma/parma-country-avis-cristo-happy-new-year/2
  00031165015526
 END:VEVENT

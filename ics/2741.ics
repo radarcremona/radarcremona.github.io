@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2741@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Speed Date Brescia 45-60
+LOCATION:Spiller | Brescia\, 49 Via Cefalonia\, Brescia
+DESCRIPTION:Serata di incontri veloci a Brescia per conoscere nuove perso
+ ne\, riservata a una fascia d'età adulta. Info: https://allevents.in/br
+ escia/speed-date-brescia-45-60/100002005795952689 (via @radarcremona)
+URL:https://allevents.in/brescia/speed-date-brescia-45-60/100002005795952
+ 689
+END:VEVENT
+END:VCALENDAR

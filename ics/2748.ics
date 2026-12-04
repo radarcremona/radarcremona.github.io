@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2748@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Il problema Dossetti
+LOCATION:Aula Magna "Pietro Manodori" - Palazzo Dossetti\, Viale Allegri\
+ , Reggio Emilia
+DESCRIPTION:Incontro per ricordare Giuseppe Dossetti a tre decenni dalla 
+ scomparsa e riflettere sul suo lascito. Info: https://www.eventbrite.it/
+ e/biglietti-il-problema-dossetti-2005087641110 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-il-problema-dossetti-2005087641
+ 110
+END:VEVENT
+END:VCALENDAR

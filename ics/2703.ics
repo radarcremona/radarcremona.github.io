@@ -4,13 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2703@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Il Trio di Ciaikovsky per pianoforte\, violino e violoncello.
 LOCATION:Casa Della Musica Di Parma\, Piazzale San Francesco n. 1\, Parma
-DESCRIPTION:Info: https://allevents.in/parma/il-trio-di-ciaikovsky-per-pi
- anoforte-violino-e-violoncello/200031193948641 (via @radarcremona)
+DESCRIPTION:Concerto da camera con Simone Pedroni\, Marco Bronzi e Cristi
+ ana Coppola\, ingresso gratuito\, serve prenotare. Info: https://alleven
+ ts.in/parma/il-trio-di-ciaikovsky-per-pianoforte-violino-e-violoncello/2
+ 00031193948641 (via @radarcremona)
 URL:https://allevents.in/parma/il-trio-di-ciaikovsky-per-pianoforte-violi
  no-e-violoncello/200031193948641
 END:VEVENT

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2754@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:La favola del Natale - sabato 12 dicembre ore 12.00
+LOCATION:Via Emilia San Pietro\, 22\, 22 Via Emilia San Pietro\, Reggio E
+ milia
+DESCRIPTION:Appuntamento al museo del Natale di Via Emilia San Pietro\, c
+ on presepi internazionali e antiche Natività. Info: https://www.eventbr
+ ite.it/e/biglietti-la-favola-del-natale-sabato-12-dicembre-ore-1200-2005
+ 626583100 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-la-favola-del-natale-sabato-12-
+ dicembre-ore-1200-2005626583100
+END:VEVENT
+END:VCALENDAR

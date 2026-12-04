@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2691@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270111
 SUMMARY:Presepe Vivente Notte di Luce a San Biagio
 LOCATION:Bagnolo San Vito\, Campo sportivo accanto alla chiesa parrocchia
  le\, Bagnolo San Vito
-DESCRIPTION:Info: https://sagramap.com/evento/presepe-vivente-notte-di-lu
- ce-a-san-biagio-bagnolo-san-vito (via @radarcremona)
+DESCRIPTION:Rappresentazione natalizia dal vivo a San Biagio\, trentatree
+ sima edizione\, in più date tra dicembre e gennaio. Info: https://sagra
+ map.com/evento/presepe-vivente-notte-di-luce-a-san-biagio-bagnolo-san-vi
+ to (via @radarcremona)
 URL:https://sagramap.com/evento/presepe-vivente-notte-di-luce-a-san-biagi
  o-bagnolo-san-vito
 END:VEVENT

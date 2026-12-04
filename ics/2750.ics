@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2750@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:0421.STUDIO - VIGNA CUNIAL WAREHOUSE
+LOCATION:Vigna Cunial\, 52/a Via Valtermina\, Traversetolo
+DESCRIPTION:Ultimo appuntamento danzante del 2026 con 0421.STUDIO presso 
+ Vigna Cunial Warehouse. Info: https://www.eventbrite.it/e/0421studio-vig
+ na-cunial-warehouse-tickets-2005699553356 (via @radarcremona)
+URL:https://www.eventbrite.it/e/0421studio-vigna-cunial-warehouse-tickets
+ -2005699553356
+END:VEVENT
+END:VCALENDAR

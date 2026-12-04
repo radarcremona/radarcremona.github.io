@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2740@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Manerba del Garda (BS): Stelle e Van Gogh\, un aperitivo Appennel
+ lo
+LOCATION:Bar Centrale\, 27 Piazza Giuseppe Garibaldi\, Solarolo
+DESCRIPTION:Serata di pittura guidata con brindisi a Manerba del Garda\, 
+ organizzata da Appennello. Info: https://www.eventbrite.it/e/biglietti-m
+ anerba-del-garda-bs-stelle-e-van-gogh-un-aperitivo-appennello-2004164741
+ 693 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-manerba-del-garda-bs-stelle-e-v
+ an-gogh-un-aperitivo-appennello-2004164741693
+END:VEVENT
+END:VCALENDAR

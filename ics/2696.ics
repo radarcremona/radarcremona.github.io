@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2696@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:XIII ALLNIGHTER DUCALE
 LOCATION:PWCC\, Strada Vallazza 36\, Parma
-DESCRIPTION:Info: https://allevents.in/parma/xiii°-allnighter-ducale/200
- 031176088512 (via @radarcremona)
+DESCRIPTION:Tredicesima edizione di un appuntamento che\, dal nome\, si s
+ volge durante la notte. Info: https://allevents.in/parma/xiii°-allnight
+ er-ducale/200031176088512 (via @radarcremona)
 URL:https://allevents.in/parma/xiii°-allnighter-ducale/200031176088512
 END:VEVENT
 END:VCALENDAR

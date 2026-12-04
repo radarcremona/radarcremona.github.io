@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2694@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MACCIO CAPATONDA | “Speciale Capodanno"
 LOCATION:Teatro Clerici\, Brescia
-DESCRIPTION:Info: https://allevents.in/brescia/maccio-capatonda-speciale-
- capodanno/210002341783907 (via @radarcremona)
+DESCRIPTION:Serata di comicità a teatro con Maccio Capatonda\, in versio
+ ne speciale dedicata al Capodanno. Info: https://allevents.in/brescia/ma
+ ccio-capatonda-speciale-capodanno/210002341783907 (via @radarcremona)
 URL:https://allevents.in/brescia/maccio-capatonda-speciale-capodanno/2100
  02341783907
 END:VEVENT

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2746@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:IL NATALE SI ACCENDE DA GRUPPO ZATTI
+LOCATION:Fiat Gruppo Zatti Parma\, 107 Via Emilia Ovest\, Parma
+DESCRIPTION:Due giornate di festa natalizia con attività creative per ba
+ mbini\, racconti\, dolci e bevande calde. Info: https://www.eventbrite.c
+ om/e/biglietti-il-natale-si-accende-da-gruppo-zatti-2005401064568 (via @
+ radarcremona)
+URL:https://www.eventbrite.com/e/biglietti-il-natale-si-accende-da-gruppo
+ -zatti-2005401064568
+END:VEVENT
+END:VCALENDAR

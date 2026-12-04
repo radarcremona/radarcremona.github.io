@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2742@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Parenti Serpenti
+LOCATION:Via Milano\, 140\, 140 Via Milano\, Brescia
+DESCRIPTION:Evento in calendario di cui non sono disponibili dettagli sul
+  tipo di serata. Info: https://allevents.in/brescia/parenti-serpenti/100
+ 002005913056951 (via @radarcremona)
+URL:https://allevents.in/brescia/parenti-serpenti/100002005913056951
+END:VEVENT
+END:VCALENDAR

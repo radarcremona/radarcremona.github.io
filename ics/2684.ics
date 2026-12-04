@@ -4,16 +4,17 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2684@radarcremona
-DTSTAMP:20261203T072004Z
+DTSTAMP:20261204T072157Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:SANTO STEFANO ROC! Live: Visconti | opening: Vnove • MusiciPerc
  aso\, Piacenza
 LOCATION:P.le Marconi\, 32\, 29121 Piacenza\, Italy\, Piazzale Guglielmo 
  Marconi\, Piacenza
-DESCRIPTION:Info: https://allevents.in/piacenza/santo-stefano-roc-live-vi
- sconti-opening-vnove-•-musicipercaso-piacenza/200031196314034 (via @ra
- darcremona)
+DESCRIPTION:Serata di concerti rock a Piacenza il 26 dicembre\, con Visco
+ nti e Vnove in apertura. Info: https://allevents.in/piacenza/santo-stefa
+ no-roc-live-visconti-opening-vnove-•-musicipercaso-piacenza/2000311963
+ 14034 (via @radarcremona)
 URL:https://allevents.in/piacenza/santo-stefano-roc-live-visconti-opening
  -vnove-•-musicipercaso-piacenza/200031196314034
 END:VEVENT

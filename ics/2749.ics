@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2749@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Stand Up psicologi
+LOCATION:Guascone vermuteria\, Via Guasco 17\, Reggio Emilia
+DESCRIPTION:Spettacolo comico di stand up ad opera di psicologi\, con rif
+ lessione ironica sull'identità. Info: https://www.eventbrite.com/e/stan
+ d-up-psicologi-tickets-2005866365295 (via @radarcremona)
+URL:https://www.eventbrite.com/e/stand-up-psicologi-tickets-2005866365295
+END:VEVENT
+END:VCALENDAR

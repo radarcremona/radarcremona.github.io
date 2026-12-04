@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2739@radarcremona
+DTSTAMP:20261204T072157Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:BLA BLA LAB IN ENGLISH | Conversazione in Inglese
+LOCATION:Myra\, 17 Via Porta San Zeno\, Verona
+DESCRIPTION:Incontro di pratica dell'inglese parlato per chi lo conosce m
+ a si blocca parlando. Info: https://www.eventbrite.it/e/biglietti-bla-bl
+ a-lab-in-english-conversazione-in-inglese-2002454895497 (via @radarcremo
+ na)
+URL:https://www.eventbrite.it/e/biglietti-bla-bla-lab-in-english-conversa
+ zione-in-inglese-2002454895497
+END:VEVENT
+END:VCALENDAR
