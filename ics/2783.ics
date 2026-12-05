@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2783@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Bagno armonico riequilibrante con CARLA MARCHI by FeniceYoga / RE
+ FRAME
+LOCATION:Palazzo Guazzoni Zaccaria\, Corso Pietro Vacchelli 60\, Cremona
+DESCRIPTION:Sessione di rilassamento con suoni di campane tibetane e di c
+ ristallo\, condotta da Carla Marchi. Info: https://www.eventbrite.it/e/b
+ agno-armonico-riequilibrante-con-carla-marchi-by-feniceyoga-reframe-tick
+ ets-2005588010729 (via @radarcremona)
+URL:https://www.eventbrite.it/e/bagno-armonico-riequilibrante-con-carla-m
+ archi-by-feniceyoga-reframe-tickets-2005588010729
+END:VEVENT
+END:VCALENDAR

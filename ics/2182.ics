@@ -4,17 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2182@radarcremona
-DTSTAMP:20261204T072157Z
+DTSTAMP:20261205T072044Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:LORENZO MIRANDOLA / Talk libro “Quando il cielo si accende” R
- EFRAME
+SUMMARY:ALESSANDRO BANDINI / Talk libro “Per sempre” REFRAME
 LOCATION:Palazzo Guazzoni Zaccaria\, Corso Pietro Vacchelli 60\, Cremona
 DESCRIPTION:Presentazione di un libro sulla passione per le aurore boreal
- i\, con ingresso libero a Palazzo Guazzoni. Info: https://allevents.in/c
- remona/lorenzo-mirandola-talk-libro-quando-il-cielo-si-accende-reframe/1
- 00002005208737312 (via @radarcremona)
-URL:https://allevents.in/cremona/lorenzo-mirandola-talk-libro-quando-il-c
- ielo-si-accende-reframe/100002005208737312
+ i\, con ingresso libero a Palazzo Guazzoni. Info: https://www.eventbrite
+ .it/e/alessandro-bandini-talk-libro-per-sempre-reframe-tickets-200592544
+ 1995 (via @radarcremona)
+URL:https://www.eventbrite.it/e/alessandro-bandini-talk-libro-per-sempre-
+ reframe-tickets-2005925441995
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2790@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:CRAZY SWING BALL – CAPODANNO DA WHAM!
+LOCATION:Clap House Brescia\, Via Violino di sotto 132\, Brescia
+DESCRIPTION:Serata di musica swing e ballo per salutare l'arrivo dell'ann
+ o nuovo. Info: https://allevents.in/brescia/crazy-swing-ball-capodanno-d
+ a-wham/200031213677440 (via @radarcremona)
+URL:https://allevents.in/brescia/crazy-swing-ball-capodanno-da-wham/20003
+ 1213677440
+END:VEVENT
+END:VCALENDAR

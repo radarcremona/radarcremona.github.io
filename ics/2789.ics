@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2789@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Verona 1000 Imprese
+LOCATION:Camera di Commercio di Verona\, 96 Corso Porta Nuova\, Verona
+DESCRIPTION:Primo evento organizzato dal quotidiano veronese per riflette
+ re sulla realtà economica e imprenditoriale del territorio. Info: https
+ ://www.eventbrite.it/e/biglietti-verona-1000-imprese-2004642824652 (via 
+ @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-verona-1000-imprese-20046428246
+ 52
+END:VEVENT
+END:VCALENDAR

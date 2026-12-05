@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2781@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PALAZZO DI NOTTE / Visita guidata a Palazzo Guazzoni Zaccaria
+LOCATION:Palazzo Guazzoni Zaccaria\, Corso Pietro Vacchelli 60\, Cremona
+DESCRIPTION:Visita serale in un palazzo storico\, tra ambienti suggestivi
+  decorati con le luci delle feste. Info: https://www.eventbrite.it/e/pal
+ azzo-di-notte-visita-guidata-a-palazzo-guazzoni-zaccaria-tickets-2005591
+ 006690 (via @radarcremona)
+URL:https://www.eventbrite.it/e/palazzo-di-notte-visita-guidata-a-palazzo
+ -guazzoni-zaccaria-tickets-2005591006690
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2782@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Open Day IN PRESENZA Liceo Scientifico
+LOCATION:IIS "Don Milani"\, 41 Via Marconi\, Montichiari
+DESCRIPTION:Giornata di orientamento in sede per conoscere da vicino la s
+ cuola superiore a indirizzo scientifico. Info: https://www.eventbrite.it
+ /e/biglietti-open-day-in-presenza-liceo-scientifico-2003757251880 (via @
+ radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-open-day-in-presenza-liceo-scie
+ ntifico-2003757251880
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2793@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:La Reggio Noire: un tour nella cronaca nera del passato by Night
+LOCATION:Piazza Camillo Prampolini\, 42121 Reggio Emilia RE\, Italy\, Dav
+ anti ad ingresso Cattedrale\, Reggio Emilia
+DESCRIPTION:Passeggiata serale nel centro di Reggio Emilia dedicata ai fa
+ tti di sangue e ai misteri del passato. Info: https://www.eventbrite.co.
+ uk/e/la-reggio-noire-un-tour-nella-cronaca-nera-del-passato-by-night-tic
+ kets-2004099383204 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/la-reggio-noire-un-tour-nella-cronaca-
+ nera-del-passato-by-night-tickets-2004099383204
+END:VEVENT
+END:VCALENDAR

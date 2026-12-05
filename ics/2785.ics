@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2785@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Marco Rancati trio Natale in pop
+LOCATION:Via Scalabrini 115 Piacenza\, Via Giovanni Battista Scalabrini\,
+  Piacenza
+DESCRIPTION:Concerto acustico di atmosfera natalizia\, con un trio di mus
+ icisti che rivisita brani in chiave pop. Info: https://allevents.in/piac
+ enza/marco-rancati-trio-natale-in-pop/200031206352636 (via @radarcremona
+ )
+URL:https://allevents.in/piacenza/marco-rancati-trio-natale-in-pop/200031
+ 206352636
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2787@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Mantova 1000 Imprese
+LOCATION:MaMu Mantova Multicentre\, 1b Largo di Porta Pradella\, Mantova
+DESCRIPTION:Incontro annuale che riunisce il mondo imprenditoriale locale
+  per ragionare su dati e prospettive economiche. Info: https://www.event
+ brite.it/e/biglietti-mantova-1000-imprese-2004642751433 (via @radarcremo
+ na)
+URL:https://www.eventbrite.it/e/biglietti-mantova-1000-imprese-2004642751
+ 433
+END:VEVENT
+END:VCALENDAR

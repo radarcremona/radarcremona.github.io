@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2784@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Meditazione in Musica
+LOCATION:Rocca di Lonato del Garda\, 2 Via Rocca\, Lonato
+DESCRIPTION:Momento di meditazione accompagnato dalla musica dal vivo\, p
+ ensato per festeggiare l'arrivo dell'inverno. Info: https://www.eventbri
+ te.it/e/meditazione-in-musica-tickets-2005707013670 (via @radarcremona)
+URL:https://www.eventbrite.it/e/meditazione-in-musica-tickets-20057070136
+ 70
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2788@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:BLA BLA LAB AUF DEUTSCH | Conversazione in Tedesco
+LOCATION:Pino’s Potatoes\, 15/A Via Adigetto\, Verona
+DESCRIPTION:Incontro di pratica del tedesco parlato con un'insegnante mad
+ relingua\, adatto a chiunque\, a prescindere dal livello. Info: https://
+ www.eventbrite.it/e/biglietti-bla-bla-lab-auf-deutsch-conversazione-in-t
+ edesco-2005975973135 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-bla-bla-lab-auf-deutsch-convers
+ azione-in-tedesco-2005975973135
+END:VEVENT
+END:VCALENDAR

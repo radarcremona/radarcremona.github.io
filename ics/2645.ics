@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2645@radarcremona
+DTSTAMP:20261205T072044Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Diritto
+LOCATION:Via Trieste\, 8\, 8 Via Trieste\, Brescia
+DESCRIPTION:Appuntamento a tema giuridico\, di cui il titolo indica solta
+ nto la materia. Info: https://allevents.in/brescia/diritto/1000020039679
+ 66132 (via @radarcremona)
+URL:https://allevents.in/brescia/diritto/100002003967966132
+END:VEVENT
+END:VCALENDAR
