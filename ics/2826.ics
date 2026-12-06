@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2826@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:BRUM XMAS QUIZ - Brescia
+LOCATION:Via Zara\, 121\, 121 Via Zara\, Brescia
+DESCRIPTION:Serata di quiz a tema natalizio\, pensata per giocare in squa
+ dra in un locale. Info: https://allevents.in/brescia/brum-xmas-quiz-bres
+ cia/100002005961249095 (via @radarcremona)
+URL:https://allevents.in/brescia/brum-xmas-quiz-brescia/10000200596124909
+ 5
+END:VEVENT
+END:VCALENDAR

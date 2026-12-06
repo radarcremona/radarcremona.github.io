@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2831@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Un Salto in Via Gioia | 17 Dicembre 2026
+LOCATION:Ex Mangimificio Caffarri\, 4 Via Flavio Gioia\, Reggio Emilia
+DESCRIPTION:Giornata di apertura libera dei laboratori educativi\, tra es
+ plorazioni\, ricerche e attività creative per bambini. Info: https://ww
+ w.eventbrite.it/e/un-salto-in-via-gioia-17-dicembre-2026-tickets-2005022
+ 021841 (via @radarcremona)
+URL:https://www.eventbrite.it/e/un-salto-in-via-gioia-17-dicembre-2026-ti
+ ckets-2005022021841
+END:VEVENT
+END:VCALENDAR

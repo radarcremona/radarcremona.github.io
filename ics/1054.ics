@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1054@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Laura Formenti in "Skincare per l'Apocalisse"
+LOCATION:Strada Dei Mercati 15\, 43126 Parma Parma\, Italy\, Strada dei M
+ ercati\, Parma
+DESCRIPTION:Spettacolo con l'attrice in scena\, in un titolo che gioca co
+ n toni ironici e apocalittici. Info: https://allevents.in/parma/laura-fo
+ rmenti-in-skincare-per-lapocalisse/200030881562951 (via @radarcremona)
+URL:https://allevents.in/parma/laura-formenti-in-skincare-per-lapocalisse
+ /200030881562951
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2821@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Marco Rancati canta Animali Rari Kiosko
+LOCATION:Via dei Pisoni\, Piacenza\, Emilia-Romagna\, Via dei Pisoni\, Pi
+ acenza
+DESCRIPTION:Concerto dal vivo di una band piacentina\, serata di musica e
+ d energia in un locale\, dopo le 22:30. Info: https://allevents.in/piace
+ nza/marco-rancati-canta-animali-rari-kiosko/200031206354253 (via @radarc
+ remona)
+URL:https://allevents.in/piacenza/marco-rancati-canta-animali-rari-kiosko
+ /200031206354253
+END:VEVENT
+END:VCALENDAR

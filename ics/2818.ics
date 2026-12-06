@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2818@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Stage al mattino - Liceo Scienze Applicate
+LOCATION:Via Matilde di Canossa\, 21\, 21 Via Matilde di Canossa\, Crema
+DESCRIPTION:Mattinata di attività guidate per conoscere da vicino il per
+ corso di studi del liceo a indirizzo scientifico-tecnologico. Info: http
+ s://www.eventbrite.it/e/stage-al-mattino-liceo-scienze-applicate-tickets
+ -2004043352615 (via @radarcremona)
+URL:https://www.eventbrite.it/e/stage-al-mattino-liceo-scienze-applicate-
+ tickets-2004043352615
+END:VEVENT
+END:VCALENDAR

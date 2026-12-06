@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2832@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Il Natale italiano: cibi e vini per le feste
+LOCATION:Laboratorio Aperto di Parma\, 5 Vicolo Asse\, Parma
+DESCRIPTION:Incontro dedicato alle tradizioni gastronomiche delle feste i
+ taliane\, tra proposte a tavola e abbinamenti con il vino. Info: https:/
+ /allevents.in/parma/il-natale-italiano-cibi-e-vini-per-le-feste/10000200
+ 5025313687 (via @radarcremona)
+URL:https://allevents.in/parma/il-natale-italiano-cibi-e-vini-per-le-fest
+ e/100002005025313687
+END:VEVENT
+END:VCALENDAR

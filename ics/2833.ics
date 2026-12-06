@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2833@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Christmas Night
+LOCATION:Twickenham Pub &amp\; Billiards\, Strada Privata del Commercio\,
+  Parma
+DESCRIPTION:Serata a tema natalizio\, con atmosfera festiva e occasione p
+ er ritrovarsi in compagnia. Info: https://allevents.in/parma/christmas-n
+ ight/200031167632745 (via @radarcremona)
+URL:https://allevents.in/parma/christmas-night/200031167632745
+END:VEVENT
+END:VCALENDAR

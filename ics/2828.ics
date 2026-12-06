@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2828@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:GUIDO BERLUCCHI - A Biographic Tale
+LOCATION:Teatro Grande\, Corso Zanardelli 9/A\, Brescia
+DESCRIPTION:Proiezione di un film-documentario sulla vita del fondatore d
+ ella storica cantina\, con ingresso libero fino a esaurimento posti. Inf
+ o: https://allevents.in/brescia/guido-berlucchi-a-biographic-tale/100002
+ 005506379568 (via @radarcremona)
+URL:https://allevents.in/brescia/guido-berlucchi-a-biographic-tale/100002
+ 005506379568
+END:VEVENT
+END:VCALENDAR

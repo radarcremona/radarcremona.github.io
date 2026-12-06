@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2824@radarcremona
+DTSTAMP:20261206T072044Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:DOMENICO GENTILE - GEOMETRIE DEL QUOTIDIANO
+LOCATION:Casa di Rigoletto\, Piazza Sordello\, Mantova
+DESCRIPTION:Mostra che ricorda l'artista mantovano a nove anni dalla scom
+ parsa\, allestita nella storica dimora cittadina e curata da Carlo Miche
+ li. Info: https://allevents.in/mantova/domenico-gentile-geometrie-del-qu
+ otidiano/200031202699000 (via @radarcremona)
+URL:https://allevents.in/mantova/domenico-gentile-geometrie-del-quotidian
+ o/200031202699000
+END:VEVENT
+END:VCALENDAR
