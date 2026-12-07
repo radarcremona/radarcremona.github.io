@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2872@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Santa Lucia
+LOCATION:Corteno Golgi\, Località Frazione Piazza di Corteno Golgi NN\, 
+ Corteno Golgi
+DESCRIPTION:Festa tradizionale a Corteno Golgi per due giorni\, con possi
+ bilità di mangiare sul posto. Info: https://sagramap.com/evento/santa-l
+ ucia-corteno-golgi (via @radarcremona)
+URL:https://sagramap.com/evento/santa-lucia-corteno-golgi
+END:VEVENT
+END:VCALENDAR

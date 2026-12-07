@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2874@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Tra Profumi e Veleni: Alchimisti e Speziali di Brescia by night
+LOCATION:P.za Paolo VI\, 25121 Brescia BS\, Italia\, Ingresso Duomo Vecch
+ io\, Brescia
+DESCRIPTION:Info: https://www.eventbrite.it/e/tra-profumi-e-veleni-alchim
+ isti-e-speziali-di-brescia-by-night-tickets-2004309310101 (via @radarcre
+ mona)
+URL:https://www.eventbrite.it/e/tra-profumi-e-veleni-alchimisti-e-spezial
+ i-di-brescia-by-night-tickets-2004309310101
+END:VEVENT
+END:VCALENDAR

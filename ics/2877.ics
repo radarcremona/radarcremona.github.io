@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2877@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Il "piatto giusto" è una dichiarazione di stile
+LOCATION:Laboratorio Aperto di Parma\, 5 Vicolo Asse\, Parma
+DESCRIPTION:Incontro a cura di Michela Barazzoni su come la scelta del pi
+ atto racconti il proprio gusto. Info: https://www.eventbrite.it/e/il-pia
+ tto-giusto-e-una-dichiarazione-di-stile-tickets-2005039389789 (via @rada
+ rcremona)
+URL:https://www.eventbrite.it/e/il-piatto-giusto-e-una-dichiarazione-di-s
+ tile-tickets-2005039389789
+END:VEVENT
+END:VCALENDAR

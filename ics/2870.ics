@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2870@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Festa di Santa Lucia di Ponte di Legno
+LOCATION:Ponte di Legno\, Piazza XXVII Settembre\, Ponte di Legno
+DESCRIPTION:Pomeriggio in piazza a Ponte di Legno con animazione per fami
+ glie\, nel weekend dei mercatini natalizi. Info: https://sagramap.com/ev
+ ento/festa-di-santa-lucia-di-ponte-di-legno (via @radarcremona)
+URL:https://sagramap.com/evento/festa-di-santa-lucia-di-ponte-di-legno
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2868@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Festa del Norcino
+LOCATION:Sellero\, Via Medaglie d'Argento SNC\, Sellero
+DESCRIPTION:Sagra che valorizza le usanze popolari e i sapori tipici lega
+ ti alla lavorazione delle carni suine. Info: https://sagramap.com/evento
+ /festa-del-norcino-sellero (via @radarcremona)
+URL:https://sagramap.com/evento/festa-del-norcino-sellero
+END:VEVENT
+END:VCALENDAR

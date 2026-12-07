@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2867@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Festa di Santa Lucia
+LOCATION:Pisogne\, Piazza Umberto i\, Pisogne
+DESCRIPTION:Festa dedicata alla santa\, con vin brulé\, panettone e musi
+ ca a fare da cornice. Info: https://sagramap.com/evento/festa-di-santa-l
+ ucia-pisogne (via @radarcremona)
+URL:https://sagramap.com/evento/festa-di-santa-lucia-pisogne
+END:VEVENT
+END:VCALENDAR

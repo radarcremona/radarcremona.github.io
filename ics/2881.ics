@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2881@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261211
+SUMMARY:Milonga del Mercoledi Tdj LA HERMANITA
+LOCATION:Castelletto APS\, Strada Antonio Zarotto\, Parma
+DESCRIPTION:Serata di milonga a metà settimana\, con musiche selezionate
+  da una dj per i ballerini di tango. Info: https://allevents.in/parma/mi
+ longa-del-mercoledi-tdj-la-hermanita/200031234884840 (via @radarcremona)
+URL:https://allevents.in/parma/milonga-del-mercoledi-tdj-la-hermanita/200
+ 031234884840
+END:VEVENT
+END:VCALENDAR

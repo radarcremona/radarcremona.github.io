@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2865@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Moonshine Dance Night
+LOCATION:Piazza Tom Benetollo N°1\, Mantova\, Lombardia\, Mantova
+DESCRIPTION:Serata di ballo in compagnia\, pensata per chi ama muoversi a
+  tempo di musica. Info: https://allevents.in/mantova/moonshine-dance-nig
+ ht/200031230550154 (via @radarcremona)
+URL:https://allevents.in/mantova/moonshine-dance-night/200031230550154
+END:VEVENT
+END:VCALENDAR

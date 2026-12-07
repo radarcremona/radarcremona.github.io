@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2873@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mompracen Winter Party di Brescia
+LOCATION:Brescia\, Via Boccacci\, Brescia
+DESCRIPTION:Festa natalizia del quartiere di Mompiano con cibo di strada\
+ , arte urbana e bancarelle. Info: https://sagramap.com/evento/mompracen-
+ winter-party-di-brescia (via @radarcremona)
+URL:https://sagramap.com/evento/mompracen-winter-party-di-brescia
+END:VEVENT
+END:VCALENDAR

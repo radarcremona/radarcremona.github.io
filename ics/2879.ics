@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2879@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:QUE NOCHE Tdj Flavio ZIZZU + Deborah GRANDO
+LOCATION:Strada Antonio Zarotto\, 39\, 43123 Parma PR\, Italia\, Strada A
+ ntonio Zarotto\, Parma
+DESCRIPTION:Serata musicale con due dj al microfono\, per ballare e stare
+  in compagnia. Info: https://allevents.in/parma/que-noche-tdj-flavio-ziz
+ zu-deborah-grando/200031234888802 (via @radarcremona)
+URL:https://allevents.in/parma/que-noche-tdj-flavio-zizzu-deborah-grando/
+ 200031234888802
+END:VEVENT
+END:VCALENDAR

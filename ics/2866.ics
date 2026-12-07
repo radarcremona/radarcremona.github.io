@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2866@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Passeggiate Natalizie
+LOCATION:Cazzago San Martino\, Piazza DON Piero Verzeletti - Bornato\, Ca
+ zzago San Martino
+DESCRIPTION:Mercatino di hobbisti e artigiani nel centro di Bornato\, acc
+ ompagnato da iniziative culturali delle associazioni locali. Info: https
+ ://sagramap.com/evento/passeggiate-natalizie-cazzago-san-martino (via @r
+ adarcremona)
+URL:https://sagramap.com/evento/passeggiate-natalizie-cazzago-san-martino
+END:VEVENT
+END:VCALENDAR

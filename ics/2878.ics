@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2878@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Light sì\, triste mai! Cucina leggera dopo le feste
+LOCATION:Sala Show-cooking (ex Palazzo della Provincia)\, Piazzale della 
+ Pace\, Parma
+DESCRIPTION:Incontro a cura di Cristina Lunardini con idee di cucina legg
+ era e golosa per ripartire dopo le feste. Info: https://www.eventbrite.i
+ t/e/light-si-triste-mai-cucina-leggera-dopo-le-feste-tickets-20051460287
+ 49 (via @radarcremona)
+URL:https://www.eventbrite.it/e/light-si-triste-mai-cucina-leggera-dopo-l
+ e-feste-tickets-2005146028749
+END:VEVENT
+END:VCALENDAR

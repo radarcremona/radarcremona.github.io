@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2876@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:AI Calling – Telefonate in entrata e in uscita gestite da agent
+ i vocali
+LOCATION:Fabbrica in Pedavena Brescia\, Via Sorbanella\, Brescia
+DESCRIPTION:Incontro dedicato agli assistenti vocali basati su intelligen
+ za artificiale per le chiamate aziendali\, con aperitivo e networking. I
+ nfo: https://allevents.in/brescia/ai-calling-telefonate-in-entrata-e-in-
+ uscita-gestite-da-agenti-vocali/100002005387284351 (via @radarcremona)
+URL:https://allevents.in/brescia/ai-calling-telefonate-in-entrata-e-in-us
+ cita-gestite-da-agenti-vocali/100002005387284351
+END:VEVENT
+END:VCALENDAR

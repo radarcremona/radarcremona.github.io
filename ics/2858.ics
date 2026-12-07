@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2858@radarcremona
+DTSTAMP:20261207T072041Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Unholy Night • Druids Goldusk • Live @ Hunters of Shadows
+LOCATION:Hunters of Shadows\, Cremona
+DESCRIPTION:Serata metal dal vivo con due band\, preceduta da una cena a 
+ base di pizza. Info: https://allevents.in/cremona/unholy-night-•-druid
+ s-✚-goldusk-•-live-hunters-of-shadows/200031235682928 (via @radarcre
+ mona)
+URL:https://allevents.in/cremona/unholy-night-•-druids-✚-goldusk-•-
+ live-hunters-of-shadows/200031235682928
+END:VEVENT
+END:VCALENDAR
