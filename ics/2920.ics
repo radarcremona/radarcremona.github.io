@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2920@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Quadreria! Quando l'Arte incontra la Musica! Manuele Altieri @Caf
+ fè del Prato
+LOCATION:Caffè del Prato\, Piazzale San Francesco d'Assisi\, Parma
+DESCRIPTION:Appuntamento musicale in un caffè di Parma\, dove arte e mus
+ ica dal vivo si incontrano. Info: https://allevents.in/parma/quadreria-q
+ uando-larte-incontra-la-musica-manuele-altieri-caffè-del-prato/20003123
+ 9809555 (via @radarcremona)
+URL:https://allevents.in/parma/quadreria-quando-larte-incontra-la-musica-
+ manuele-altieri-caffè-del-prato/200031239809555
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2912@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Visita Guidata di Villa Torreggiani: tra Segreti\, Torture le Cam
+ ere Segrete delle SS
+LOCATION:Via Giuseppe Garibaldi\, 45\, 25086 Rezzato BS\, Italia\, Davant
+ i Ingresso Villa\, Rezzato
+DESCRIPTION:Visita guidata straordinaria in una villa bresciana legata al
+ la Repubblica di Salò\, con ambienti storici solitamente chiusi. Info: 
+ https://www.eventbrite.it/e/visita-guidata-di-villa-torreggiani-tra-segr
+ eti-torture-le-camere-segrete-delle-ss-tickets-2003931882204 (via @radar
+ cremona)
+URL:https://www.eventbrite.it/e/visita-guidata-di-villa-torreggiani-tra-s
+ egreti-torture-le-camere-segrete-delle-ss-tickets-2003931882204
+END:VEVENT
+END:VCALENDAR

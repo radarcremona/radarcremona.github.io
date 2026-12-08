@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2917@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Visita Guidata al Castello di Torrechiara: Fortezza inespugnabile
+  e nido d’amore\, tra Storia e Leggende
+LOCATION:Str. del Castello\, 43013 Langhirano PR\, Italia\, di fronte all
+ a chiesa di San Lorenzo\, Provincia di Parma
+DESCRIPTION:Visita guidata a un castello medievale del Parmense\, tra vic
+ ende storiche\, amori e leggende del suo signore. Info: https://www.even
+ tbrite.co.uk/e/visita-guidata-al-castello-di-torrechiara-fortezza-inespu
+ gnabile-e-nido-damore-tra-storia-e-leggende-tickets-2003969144657 (via @
+ radarcremona)
+URL:https://www.eventbrite.co.uk/e/visita-guidata-al-castello-di-torrechi
+ ara-fortezza-inespugnabile-e-nido-damore-tra-storia-e-leggende-tickets-2
+ 003969144657
+END:VEVENT
+END:VCALENDAR

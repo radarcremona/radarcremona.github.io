@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-624@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:CAVALLERIA RUSTICANA | PAGLIACCI
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Doppio spettacolo d'opera di stampo verista\, con due titoli 
+ celebri in programma a gennaio 2027. Info: https://www.teatroponchielli.
+ it/spettacolo/cavalleria-rusticana-pagliacci/ (via @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/cavalleria-rusticana-pagli
+ acci/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2924@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:JPO BIG BAND LAB feat EMI VERNIZZI​​ ​ "Have Yourself a Swi
+ ngin' Christmas"
+LOCATION:Borgo Santa Brigida 5/A\, Borgo Santa Brigida\, Parma
+DESCRIPTION:Serata di swing natalizio con una big band e una voce ospite\
+ , dentro una rassegna musicale parmigiana. Info: https://allevents.in/pa
+ rma/jpo-big-band-lab-feat-emi-vernizzi​​-​-have-yourself-a-swingin
+ -christmas/200031235814337 (via @radarcremona)
+URL:https://allevents.in/parma/jpo-big-band-lab-feat-emi-vernizzi​​-
+ ​-have-yourself-a-swingin-christmas/200031235814337
+END:VEVENT
+END:VCALENDAR

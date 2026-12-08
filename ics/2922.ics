@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2922@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:VINICIO CAPOSSELA in Canto di Natale al Milk Wood Bar • Campus 
+ Industry\, Parma
+LOCATION:Campus Industry\, Largo Simonini\, Parma
+DESCRIPTION:Concerto natalizio a Parma di un noto cantautore\, ambientato
+  in un bar immaginario popolato di fantasmi. Info: https://allevents.in/
+ parma/vinicio-capossela-in-canto-di-natale-al-milk-wood-bar-•-campus-i
+ ndustry-parma/200031236687537 (via @radarcremona)
+URL:https://allevents.in/parma/vinicio-capossela-in-canto-di-natale-al-mi
+ lk-wood-bar-•-campus-industry-parma/200031236687537
+END:VEVENT
+END:VCALENDAR

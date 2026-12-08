@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2921@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:DIPINGERE L'INVISIBILE
+LOCATION:Via Alfredo Zerbini\, 10\, 10 Via Alfredo Zerbini\, Parma
+DESCRIPTION:Esposizione artistica sul tema dell'invisibile\, con opere ch
+ e invitano a guardare oltre ciò che appare. Info: https://allevents.in/
+ parma/dipingere-linvisibile/100002004865438496 (via @radarcremona)
+URL:https://allevents.in/parma/dipingere-linvisibile/100002004865438496
+END:VEVENT
+END:VCALENDAR

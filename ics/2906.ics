@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2906@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:MATTONCINI SOTTO L'ALBERO - Gare costruzioni - Domenica 20 dicemb
+ re 2026
+LOCATION:Peschiera del Garda\, Parco Catullo 4\, Peschiera del Garda
+DESCRIPTION:Giornata per bambini e ragazzi con gare di costruzioni creati
+ ve realizzate con mattoncini LEGO. Info: https://www.eventbrite.it/e/big
+ lietti-mattoncini-sotto-lalbero-gare-costruzioni-domenica-20-dicembre-20
+ 26-2004542611913 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-mattoncini-sotto-lalbero-gare-c
+ ostruzioni-domenica-20-dicembre-2026-2004542611913
+END:VEVENT
+END:VCALENDAR

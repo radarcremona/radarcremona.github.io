@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2238@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261221
+SUMMARY:Le miniature di Franco Gagliardi
+LOCATION:Museo della civiltà contadina "Il Cambonino Vecchio"\, Viale Ca
+ mbonino\, Cremona
+DESCRIPTION:Mostra di miniature che racconta il mondo contadino di un tem
+ po attraverso il lavoro di un artista. Info: https://www.comune.cremona.
+ it/vivere-comune/eventi/miniature-franco-gagliardi (via @radarcremona)
+URL:https://www.comune.cremona.it/vivere-comune/eventi/miniature-franco-g
+ agliardi
+END:VEVENT
+END:VCALENDAR

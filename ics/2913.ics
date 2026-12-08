@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2913@radarcremona
+DTSTAMP:20261208T072058Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Libero Arbitrio brass band
+LOCATION:Teatro Sant'afra\, vicolo dell'ortaglia 6\, Brescia
+DESCRIPTION:Concerto pomeridiano di una brass band per Santa Lucia\, con 
+ sonorità funk\, soul e jazz e finalità solidale. Info: https://alleven
+ ts.in/brescia/libero-arbitrio-brass-band/200031236250701 (via @radarcrem
+ ona)
+URL:https://allevents.in/brescia/libero-arbitrio-brass-band/2000312362507
+ 01
+END:VEVENT
+END:VCALENDAR
