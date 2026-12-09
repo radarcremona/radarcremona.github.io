@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2946@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261225
+SUMMARY:New Era pres. SICK LUKE | Fidenza (PR)
+LOCATION:Tendone Natale in Tour in Piazza Repubblica\, Piazza Repubblica\
+ , Fidenza
+DESCRIPTION:Serata musicale a Fidenza con un artista rap\, all'interno di
+  una rassegna natalizia itinerante. Info: https://www.eventbrite.it/e/ne
+ w-era-pres-sick-luke-fidenza-pr-tickets-2006005975874 (via @radarcremona
+ )
+URL:https://www.eventbrite.it/e/new-era-pres-sick-luke-fidenza-pr-tickets
+ -2006005975874
+END:VEVENT
+END:VCALENDAR

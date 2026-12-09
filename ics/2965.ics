@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2965@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Crack the codes of Parma with our thrilling outdoor escape game!
+LOCATION:Parco Ducale\, 3 Largo Luca Ganzi\, Parma
+DESCRIPTION:Avventura all'aperto a Parma\, fra indizi da risolvere e monu
+ menti da scoprire camminando. Info: https://www.eventbrite.sg/e/crack-th
+ e-codes-of-parma-with-our-thrilling-outdoor-escape-game-tickets-20019136
+ 83718 (via @radarcremona)
+URL:https://www.eventbrite.sg/e/crack-the-codes-of-parma-with-our-thrilli
+ ng-outdoor-escape-game-tickets-2001913683718
+END:VEVENT
+END:VCALENDAR

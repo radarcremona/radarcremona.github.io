@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2584@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Piacenza Noire: un tour nella cronaca nera del passato
+LOCATION:Piazza della Cittadella\, 29\, 29121 Piacenza PC\, Italia\, Dava
+ nti all'ingresso di Palazzo Farnese\, Piacenza
+DESCRIPTION:Visita guidata a piedi nel centro di Piacenza\, tra storia de
+ ll'arte e vicende oscure di cronaca nera. Info: https://www.eventbrite.c
+ o.uk/e/piacenza-noire-un-tour-nella-cronaca-nera-del-passato-tickets-200
+ 5654236813 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/piacenza-noire-un-tour-nella-cronaca-n
+ era-del-passato-tickets-2005654236813
+END:VEVENT
+END:VCALENDAR

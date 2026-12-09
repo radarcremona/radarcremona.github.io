@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2956@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercatini di Natale di Tripoli di San Giorgio Bigarello
+LOCATION:San Giorgio Bigarello\, Polisportiva La Stella\, San Giorgio Big
+ arello
+DESCRIPTION:Bancarelle natalizie in alcuni giorni di dicembre\, con la po
+ ssibilità di fermarsi a mangiare sul posto. Info: https://sagramap.com/
+ evento/mercatini-di-natale-di-tripoli-di-san-giorgio-bigarello (via @rad
+ arcremona)
+URL:https://sagramap.com/evento/mercatini-di-natale-di-tripoli-di-san-gio
+ rgio-bigarello
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2960@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+SUMMARY:La Tanita pratica de Tango con Omar Quiroga
+LOCATION:Escuela de Tango - Brescia Asd\, Via Milano\, Brescia
+DESCRIPTION:Serata di pratica libera di tango argentino\, aperta a chi de
+ sidera ballare in compagnia. Info: https://allevents.in/brescia/la-tanit
+ a-pratica-de-tango-con-omar-quiroga/200031245714742 (via @radarcremona)
+URL:https://allevents.in/brescia/la-tanita-pratica-de-tango-con-omar-quir
+ oga/200031245714742
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2626@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NOMADI
+LOCATION:Gran Teatro Infinity1\, Piazza Zelioli\, Cremona
+DESCRIPTION:Spettacolo dal vivo con musica e canzoni di una storica band 
+ italiana. Info: https://allevents.in/cremona/nomadi/200031169018229 (via
+  @radarcremona)
+URL:https://allevents.in/cremona/nomadi/200031169018229
+END:VEVENT
+END:VCALENDAR

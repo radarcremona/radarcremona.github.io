@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2424@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TEMPERANCE presents "ARCANI" - HAND OF JUNO and MANY MORE at MILA
+ DY METAL FEST 8 EDITION
+LOCATION:Arci Tom\, Arci Tom\, Mantova
+DESCRIPTION:Festival heavy metal con più gruppi sul palco\, dedicato a c
+ hi ama le sonorità dure. Info: https://allevents.in/mantova/temperance-
+ presents-arcani-hand-of-juno-and-many-more-at-milady-metal-fest-8°-edit
+ ion/200031155788422 (via @radarcremona)
+URL:https://allevents.in/mantova/temperance-presents-arcani-hand-of-juno-
+ and-many-more-at-milady-metal-fest-8°-edition/200031155788422
+END:VEVENT
+END:VCALENDAR

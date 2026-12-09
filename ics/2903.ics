@@ -4,14 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2903@radarcremona
-DTSTAMP:20261208T072058Z
+DTSTAMP:20261209T072047Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:ARCHITETTURA E MUSICA
 LOCATION:Museo del Violino\, Piazza Guglielmo Marconi\, Cremona
 DESCRIPTION:Serata in auditorium che unisce una lezione sull'architettura
-  e l'ascolto di un violino. Info: https://allevents.in/cremona/architett
- ura-e-musica/100002006001327972 (via @radarcremona)
-URL:https://allevents.in/cremona/architettura-e-musica/100002006001327972
+  e l'ascolto di un violino. Info: https://www.eventbrite.it/e/architettu
+ ra-e-musica-tickets-2006001327972 (via @radarcremona)
+URL:https://www.eventbrite.it/e/architettura-e-musica-tickets-20060013279
+ 72
 END:VEVENT
 END:VCALENDAR

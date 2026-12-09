@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2433@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:84º ANNIVERSARIO DELLA BATTAGLIA DI NIKOLAJEWKA
+LOCATION:via Nikolajewka 15\, 25133 Brescia\, Italy\, Via Nikolajewka\, B
+ rescia
+DESCRIPTION:Commemorazione dedicata a una celebre battaglia della Seconda
+  guerra mondiale\, in ricordo dei soldati che vi presero parte. Info: ht
+ tps://allevents.in/brescia/84º-anniversario-della-battaglia-di-nikolaje
+ wka/200031146683358 (via @radarcremona)
+URL:https://allevents.in/brescia/84º-anniversario-della-battaglia-di-nik
+ olajewka/200031146683358
+END:VEVENT
+END:VCALENDAR

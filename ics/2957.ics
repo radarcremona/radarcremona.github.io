@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2957@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270102
+SUMMARY:Esposizione di presepi - Tradizione\, artigianato e luce del Nata
+ le
+LOCATION:Castiglione delle Stiviere\, Sala Mons. Don Rinaldo Dalboni\, Ca
+ stiglione delle Stiviere
+DESCRIPTION:Mostra di natività artigianali a Castiglione delle Stiviere\
+ , visitabile nei fine settimana durante le feste. Info: https://sagramap
+ .com/evento/esposizione-di-presepi-tradizione-artigianato-e-luce-del-nat
+ ale-castiglione-delle-stiviere (via @radarcremona)
+URL:https://sagramap.com/evento/esposizione-di-presepi-tradizione-artigia
+ nato-e-luce-del-natale-castiglione-delle-stiviere
+END:VEVENT
+END:VCALENDAR

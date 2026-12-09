@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2962@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:English Aperitivo in Brescia @TheBlackSheep (18:00–19:30)
+LOCATION:The Black Sheep Pub\, 15 Via Tosio\, Brescia
+DESCRIPTION:Aperitivo informale a Brescia pensato per chi vuole esercitar
+ e l'inglese parlando con persone nuove. Info: https://allevents.in/bresc
+ ia/english-aperitivo-in-brescia-theblacksheep-18-00-19-30/10000200605659
+ 8287 (via @radarcremona)
+URL:https://allevents.in/brescia/english-aperitivo-in-brescia-theblackshe
+ ep-18-00-19-30/100002006056598287
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2949@radarcremona
+DTSTAMP:20261209T072047Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270107
+SUMMARY:Villaggio di Natale di Sant'Angelo Lodigiano
+LOCATION:Sant'Angelo Lodigiano\, Giardino delle Mura Spagnole\, Sant'Ange
+ lo Lodigiano
+DESCRIPTION:Atmosfera natalizia nel Giardino delle Mura Spagnole\, con ca
+ sette e pista per pattinare sul ghiaccio. Info: https://sagramap.com/eve
+ nto/villaggio-di-natale-di-santangelo-lodigiano (via @radarcremona)
+URL:https://sagramap.com/evento/villaggio-di-natale-di-santangelo-lodigia
+ no
+END:VEVENT
+END:VCALENDAR
