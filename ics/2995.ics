@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2995@radarcremona
+DTSTAMP:20261210T072042Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:In presenza "Regime forfettario: come funziona e quando conviene"
+LOCATION:Confesercenti della Lombardia Orientale Via E.Salgari 2/6\, Bres
+ cia\, Confesercenti della Lombardia Orientale\, Brescia
+DESCRIPTION:Incontro in presenza dedicato al regime fiscale agevolato per
+  le piccole attività\, utile per capire se sia vantaggioso. Info: https
+ ://allevents.in/brescia/in-presenza-regime-forfettario-come-funziona-e-q
+ uando-conviene/4800031251555343 (via @radarcremona)
+URL:https://allevents.in/brescia/in-presenza-regime-forfettario-come-funz
+ iona-e-quando-conviene/4800031251555343
+END:VEVENT
+END:VCALENDAR

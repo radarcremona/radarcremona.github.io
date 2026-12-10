@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2999@radarcremona
+DTSTAMP:20261210T072042Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Navetta a/r per il concerto de Lamante
+LOCATION:The Hub\, 10 Via Alfredo Zerbini\, Parma
+DESCRIPTION:Servizio di navetta andata e ritorno per raggiungere un conce
+ rto dal vivo. Info: https://allevents.in/parma/navetta-a-r-per-il-concer
+ to-de-lamante/100002006021956673 (via @radarcremona)
+URL:https://allevents.in/parma/navetta-a-r-per-il-concerto-de-lamante/100
+ 002006021956673
+END:VEVENT
+END:VCALENDAR

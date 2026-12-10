@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2998@radarcremona
+DTSTAMP:20261210T072042Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Andréa Spartà - No hands\, no lungs\, no brain\, no rivers
+LOCATION:Vicolo al Leon d'Oro 4/A\, 43121 Parma\, Italy\, Borgo Leon d'Or
+ o\, Parma
+DESCRIPTION:Evento artistico dedicato al lavoro dell'artista Andréa Spar
+ tà\, con un titolo dal tono poetico e sperimentale. Info: https://allev
+ ents.in/parma/andréa-spartà-no-hands-no-lungs-no-brain-no-rivers/20003
+ 1254211819 (via @radarcremona)
+URL:https://allevents.in/parma/andréa-spartà-no-hands-no-lungs-no-brain
+ -no-rivers/200031254211819
+END:VEVENT
+END:VCALENDAR

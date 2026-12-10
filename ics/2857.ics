@@ -4,14 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2857@radarcremona
-DTSTAMP:20261209T072047Z
+DTSTAMP:20261210T072042Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ultracon Cremona 16 e 17 gennaio 2027
 LOCATION:Piazza Zelioli Lanzini Ennio\, 1\, 26100 Cremona\, Italy\, Piazz
  a Ennio Zelioli Lanzini\, Cremona
-DESCRIPTION:Info: https://allevents.in/cremona/ultracon-cremona-16-e-17-g
- ennaio-2027/200031235683229 (via @radarcremona)
+DESCRIPTION:Weekend a CremonaFiere con fumetti\, giochi e cultura pop\, i
+ n programma a gennaio 2027. Info: https://allevents.in/cremona/ultracon-
+ cremona-16-e-17-gennaio-2027/200031235683229 (via @radarcremona)
 URL:https://allevents.in/cremona/ultracon-cremona-16-e-17-gennaio-2027/20
  0031235683229
 END:VEVENT

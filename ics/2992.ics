@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2992@radarcremona
+DTSTAMP:20261210T072042Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Brescia Noir: un Tour nella Cronaca Nera e Storia Inquietante del
+ la Città
+LOCATION:Via Cardinal Querini\, 9\, 25121 Brescia BS\, Italia\, Davanti P
+ alazzo del Broletto\, Brescia
+DESCRIPTION:Tour a piedi nel centro di Brescia tra condanne pubbliche\, l
+ eggende e vicende di cronaca nera. Info: https://www.eventbrite.it/e/bre
+ scia-noir-un-tour-nella-cronaca-nera-e-storia-inquietante-della-citta-ti
+ ckets-2004309337182 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brescia-noir-un-tour-nella-cronaca-nera-e
+ -storia-inquietante-della-citta-tickets-2004309337182
+END:VEVENT
+END:VCALENDAR
