@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3035@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lezioni Dimostrative Liceo Bagatta | INDIRIZZO CLASSICO
+LOCATION:Liceo di Stato Girolamo Bagatta\, Piazza Bagatta\, Desenzano del
+  Garda
+DESCRIPTION:Incontri aperti in cui il liceo classico propone lezioni di p
+ rova per conoscere da vicino il suo indirizzo di studi. Info: https://ww
+ w.eventbrite.it/e/biglietti-lezioni-dimostrative-liceo-bagatta-indirizzo
+ -classico-2004288361443 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-lezioni-dimostrative-liceo-baga
+ tta-indirizzo-classico-2004288361443
+END:VEVENT
+END:VCALENDAR

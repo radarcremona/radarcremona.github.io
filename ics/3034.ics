@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3034@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Il lavoro dopo il lavoro
+LOCATION:Vecomp Theatre\, 2 Via Alberto Dominutti\, Verona
+DESCRIPTION:Incontro pubblico su come l'intelligenza artificiale sta tras
+ formando mestieri\, competenze richieste e prospettive occupazionali. In
+ fo: https://www.eventbrite.it/e/biglietti-il-lavoro-dopo-il-lavoro-20050
+ 84009247 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-il-lavoro-dopo-il-lavoro-200508
+ 4009247
+END:VEVENT
+END:VCALENDAR

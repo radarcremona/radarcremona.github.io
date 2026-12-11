@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3037@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:•Afrodylan & Disco 54 – Christmas Night•
+LOCATION:Via Costa 15\, Roncoferraro\, Lombardia\, Via Andrea Costa\, Man
+ tova
+DESCRIPTION:Serata danzante di Natale in discoteca a Mantova\, con djset\
+ , animazione brasiliana e due sale di musica. Info: https://allevents.in
+ /mantova/•afrodylan-and-disco-54-christmas-night•/200031261321445 (v
+ ia @radarcremona)
+URL:https://allevents.in/mantova/•afrodylan-and-disco-54-christmas-nigh
+ t•/200031261321445
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2817@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Omero. Istruzioni per l’uso
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Appuntamento teatrale al Teatro Ponchielli di Cremona\, inser
+ ito nel ciclo di talk della stagione 2027. Info: https://www.teatroponch
+ ielli.it/spettacolo/omero-istruzioni-per-luso/ (via @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/omero-istruzioni-per-luso/
+END:VEVENT
+END:VCALENDAR

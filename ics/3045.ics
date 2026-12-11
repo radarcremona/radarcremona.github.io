@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3045@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Navetta a/r per il concerto di Davide Ambrogio
+LOCATION:The Hub\, 10 Via Alfredo Zerbini\, Parma
+DESCRIPTION:Servizio di trasporto con andata e ritorno per raggiungere co
+ modamente un concerto dal vivo. Info: https://allevents.in/parma/navetta
+ -a-r-per-il-concerto-di-davide-ambrogio/100002006021908529 (via @radarcr
+ emona)
+URL:https://allevents.in/parma/navetta-a-r-per-il-concerto-di-davide-ambr
+ ogio/100002006021908529
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3041@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Il Lago dei Cigni - Balletto di Siena
+LOCATION:Teatro Clerici\, Brescia
+DESCRIPTION:Spettacolo di danza classica su uno dei balletti più celebri
+ \, portato in scena dalla compagnia senese. Info: https://allevents.in/b
+ rescia/il-lago-dei-cigni-balletto-di-siena/210005875288130 (via @radarcr
+ emona)
+URL:https://allevents.in/brescia/il-lago-dei-cigni-balletto-di-siena/2100
+ 05875288130
+END:VEVENT
+END:VCALENDAR

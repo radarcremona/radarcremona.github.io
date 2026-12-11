@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3047@radarcremona
+DTSTAMP:20261211T072041Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:eden 19 dicembre a Parma
+LOCATION:SottoSopra\, Via Emilio Lepido 47/c\, Parma
+DESCRIPTION:Serata in discoteca a Parma che ripropone l'atmosfera di un c
+ elebre locale nato negli anni Novanta. Info: https://allevents.in/parma/
+ eden-19-dicembre-a-parma/200031234503559 (via @radarcremona)
+URL:https://allevents.in/parma/eden-19-dicembre-a-parma/200031234503559
+END:VEVENT
+END:VCALENDAR
