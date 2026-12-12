@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3084@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:MINIMAL INSTINCT VOL.2
+LOCATION:Via Marco Emilio Lepido\, 277\, 43123 San Prospero PR\, Via Emil
+ io Lepido\, Parma
+DESCRIPTION:Serata di musica elettronica dal sapore minimale\, seconda ed
+ izione dell'appuntamento. Info: https://allevents.in/parma/minimal-insti
+ nct-vol2/200031268579259 (via @radarcremona)
+URL:https://allevents.in/parma/minimal-instinct-vol2/200031268579259
+END:VEVENT
+END:VCALENDAR

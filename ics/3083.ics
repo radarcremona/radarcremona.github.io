@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3083@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Milonga \, Stage e Show F. Carpino e S.Fesneau Tdj Campana-Mercur
+ io-Maressa
+LOCATION:Castelletto APS\, Strada Antonio Zarotto\, Parma
+DESCRIPTION:Serata di tango argentino con milonga\, stage e spettacolo di
+  ballo\, con selezioni musicali di diversi dj. Info: https://allevents.i
+ n/parma/milonga-stage-e-show-f-carpino-e-sfesneau-tdj-campana-mercurio-m
+ aressa/200031136216938 (via @radarcremona)
+URL:https://allevents.in/parma/milonga-stage-e-show-f-carpino-e-sfesneau-
+ tdj-campana-mercurio-maressa/200031136216938
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3074@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270102
+SUMMARY:RITIRO DEL NUOVO ANNO 2026/27 "Il punto sulla vita. Yoga\, medita
+ zione\, filosofia"
+LOCATION:Miri Piri\, Miri Piri\, Piacenza
+DESCRIPTION:Ritiro per iniziare l'anno nuovo\, che unisce pratica dello y
+ oga\, meditazione e riflessione filosofica sull'esistenza. Info: https:/
+ /allevents.in/piacenza/ritiro-del-nuovo-anno-2026-27-il-punto-sulla-vita
+ -yoga-meditazione-filosofia/200031171686500 (via @radarcremona)
+URL:https://allevents.in/piacenza/ritiro-del-nuovo-anno-2026-27-il-punto-
+ sulla-vita-yoga-meditazione-filosofia/200031171686500
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3073@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:CLOSING SEASON PARTY - EARLY BOOKING
+LOCATION:Il Colle\, Il Colle\, Castelnuovo Fogliani
+DESCRIPTION:Festa di chiusura della stagione\, con prenotazione anticipat
+ a disponibile per partecipare alla serata. Info: https://www.eventbrite.
+ it/e/closing-season-party-early-booking-tickets-2006019268633 (via @rada
+ rcremona)
+URL:https://www.eventbrite.it/e/closing-season-party-early-booking-ticket
+ s-2006019268633
+END:VEVENT
+END:VCALENDAR

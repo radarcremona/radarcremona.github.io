@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3078@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Psychedelic Underground
+LOCATION:Oh Vecio Social Club\, Via Vergnano\, Brescia
+DESCRIPTION:Serata di musica dal vivo dedicata a sonorità psichedeliche.
+  Info: https://allevents.in/brescia/psychedelic-underground/200031268580
+ 708 (via @radarcremona)
+URL:https://allevents.in/brescia/psychedelic-underground/200031268580708
+END:VEVENT
+END:VCALENDAR

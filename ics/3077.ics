@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3077@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Brescia Proibita: alla scoperta della storia osè della città
+LOCATION:P.za della Loggia\, 25121 Brescia BS\, Italia\, Sotto statua Bel
+ la Italia\, Brescia
+DESCRIPTION:Visita guidata nel quartiere del Carmine di Brescia sulla sto
+ ria della prostituzione\, dall'epoca romana al Novecento. Info: https://
+ www.eventbrite.it/e/brescia-proibita-alla-scoperta-della-storia-ose-dell
+ a-citta-tickets-2004514716477 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brescia-proibita-alla-scoperta-della-stor
+ ia-ose-della-citta-tickets-2004514716477
+END:VEVENT
+END:VCALENDAR

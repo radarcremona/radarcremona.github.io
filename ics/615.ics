@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-615@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:NESSUNO – Le avventure di Ulisse
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Spettacolo teatrale con Stefano Accorsi\, che rilegge il mito
+  di Ulisse al Teatro Ponchielli di Cremona. Info: https://www.teatroponc
+ hielli.it/spettacolo/nessuno-le-avventure-di-ulisse-accorsi/ (via @radar
+ cremona)
+URL:https://www.teatroponchielli.it/spettacolo/nessuno-le-avventure-di-ul
+ isse-accorsi/
+END:VEVENT
+END:VCALENDAR

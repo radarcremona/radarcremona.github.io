@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3079@radarcremona
+DTSTAMP:20261212T072043Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Aperidrive XPENG | Bonera
+LOCATION:Timing\, 15 Via Mainetti Dominatore\, Brescia
+DESCRIPTION:Pomeriggio di test drive con le nuove auto elettriche XPENG\,
+  tra assaggi e brindisi a Brescia. Info: https://allevents.in/brescia/ap
+ eridrive-xpeng-bonera/100002006241488298 (via @radarcremona)
+URL:https://allevents.in/brescia/aperidrive-xpeng-bonera/1000020062414882
+ 98
+END:VEVENT
+END:VCALENDAR
