@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3111@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:MASK.YOU - COLLABORARE
+LOCATION:V.Solferino\, 14\, Via Solferino 14\, Brescia
+DESCRIPTION:Appuntamento di tipo generico dedicato al tema della collabor
+ azione\, senza altri dettagli disponibili. Info: https://allevents.in/br
+ escia/maskyou-collaborare/100002006484097950 (via @radarcremona)
+URL:https://allevents.in/brescia/maskyou-collaborare/100002006484097950
+END:VEVENT
+END:VCALENDAR

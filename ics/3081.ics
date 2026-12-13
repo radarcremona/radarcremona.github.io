@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3081@radarcremona
-DTSTAMP:20261212T072043Z
+DTSTAMP:20261213T072038Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:VINO E VINILI CHRISTMAS PARTY
 LOCATION:Via Francesco Crispi\, 3\, 3 Via Francesco Crispi\, Reggio Emili
  a
-DESCRIPTION:Info: https://www.eventbrite.it/e/vino-e-vinili-christmas-par
- ty-tickets-2006241494316 (via @radarcremona)
+DESCRIPTION:Serata natalizia di musica e degustazioni in un palazzo stori
+ co\, nel tardo pomeriggio e fino a notte. Info: https://www.eventbrite.i
+ t/e/vino-e-vinili-christmas-party-tickets-2006241494316 (via @radarcremo
+ na)
 URL:https://www.eventbrite.it/e/vino-e-vinili-christmas-party-tickets-200
  6241494316
 END:VEVENT

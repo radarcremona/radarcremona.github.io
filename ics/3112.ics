@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3112@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Fabio Concato in "Altro Di Me"
+LOCATION:Teatro Clerici\, Brescia
+DESCRIPTION:Spettacolo teatrale con il cantautore milanese\, a metà stra
+ da tra musica e racconto. Info: https://allevents.in/brescia/fabio-conca
+ to-in-altro-di-me/210007381250831 (via @radarcremona)
+URL:https://allevents.in/brescia/fabio-concato-in-altro-di-me/21000738125
+ 0831
+END:VEVENT
+END:VCALENDAR

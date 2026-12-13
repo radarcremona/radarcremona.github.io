@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3115@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:CENA CON DELITTO PARMA "Terrore a Capodanno 2027: l'ultima strega
+ "
+LOCATION:Podere Massimo\, 24 Strada Certosino\, Parma
+DESCRIPTION:Serata a tema giallo con cena e gioco di ruolo\, ambientata n
+ elle feste di fine anno. Info: https://allevents.in/parma/cena-con-delit
+ to-parma-terrore-a-capodanno-2027-lultima-strega/100002006482995653 (via
+  @radarcremona)
+URL:https://allevents.in/parma/cena-con-delitto-parma-terrore-a-capodanno
+ -2027-lultima-strega/100002006482995653
+END:VEVENT
+END:VCALENDAR

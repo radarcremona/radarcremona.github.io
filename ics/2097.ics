@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2097@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Dallo spazio alle decisioni in campo
+LOCATION:Fieragricola - Verona\, Viale del Lavoro\, Verona\, VR\, Italia\
+ , 8 Viale del Lavoro\, Verona
+DESCRIPTION:Incontro tecnico su come immagini satellitari e rilevazioni i
+ n campo aiutano le aziende agricole nella gestione delle colture e delle
+  pratiche burocratiche. Info: https://www.eventbrite.it/e/biglietti-dall
+ o-spazio-alle-decisioni-in-campo-2004571512355 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-dallo-spazio-alle-decisioni-in-
+ campo-2004571512355
+END:VEVENT
+END:VCALENDAR

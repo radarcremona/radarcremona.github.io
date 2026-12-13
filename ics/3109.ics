@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3109@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261221
+SUMMARY:Limonaie d'Inverno e Mercato delle Qualità a Gargnano
+LOCATION:Gargnano\, Chiostro di San Francesco\, Gargnano
+DESCRIPTION:Sette giornate invernali nel chiostro di Gargnano con banchi 
+ di prodotti locali e iniziative legate ai limoni. Info: https://sagramap
+ .com/evento/limonaie-dinverno-e-mercato-delle-qualita-a-gargnano (via @r
+ adarcremona)
+URL:https://sagramap.com/evento/limonaie-dinverno-e-mercato-delle-qualita
+ -a-gargnano
+END:VEVENT
+END:VCALENDAR

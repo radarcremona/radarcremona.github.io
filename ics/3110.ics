@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3110@radarcremona
+DTSTAMP:20261213T072038Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Rimedi Oscuri e Ferite di Guerra: storie atroci della medicina di
+  Guerra a Villa Torreggiani
+LOCATION:Via Giuseppe Garibaldi\, 45\, 25086 Rezzato BS\, Italia\, Davant
+ i Ingresso Villa\, Rezzato
+DESCRIPTION:Percorso al museo sulla medicina bellica di un tempo\, tra cu
+ re dolorose e metodi estremi usati sui campi di battaglia. Info: https:/
+ /www.eventbrite.it/e/rimedi-oscuri-e-ferite-di-guerra-storie-atroci-dell
+ a-medicina-di-guerra-a-villa-torreggiani-tickets-2003931971471 (via @rad
+ arcremona)
+URL:https://www.eventbrite.it/e/rimedi-oscuri-e-ferite-di-guerra-storie-a
+ troci-della-medicina-di-guerra-a-villa-torreggiani-tickets-2003931971471
+END:VEVENT
+END:VCALENDAR
