@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3150@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Festa Aspettando il Natale
+LOCATION:Ghedi\, Piazza Roma\, Ghedi
+DESCRIPTION:Festa prenatalizia con Babbo Natale\, auguri e banchi di hobb
+ isti e associazioni per scegliere regali. Info: https://sagramap.com/eve
+ nto/festa-aspettando-il-natale-ghedi (via @radarcremona)
+URL:https://sagramap.com/evento/festa-aspettando-il-natale-ghedi
+END:VEVENT
+END:VCALENDAR

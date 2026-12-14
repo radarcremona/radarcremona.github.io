@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3166@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Prove teatrali TEATOR
+LOCATION:Biblioteca Cittadella Solidale\, 19/A Via Antonio Bizzozero\, Pa
+ rma
+DESCRIPTION:Appuntamento di prove aperte legate a un'attività teatrale. 
+ Info: https://allevents.in/parma/prove-teatrali-teator/10000200613148126
+ 4 (via @radarcremona)
+URL:https://allevents.in/parma/prove-teatrali-teator/100002006131481264
+END:VEVENT
+END:VCALENDAR

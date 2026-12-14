@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3149@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Associazione Anziani e Amici in Festa
+LOCATION:Provaglio d'Iseo\, Via Roma\, Provaglio d'Iseo
+DESCRIPTION:Festa di due giorni a Provaglio d'Iseo\, giunta alla quarta e
+ dizione\, con possibilità di mangiare sul posto. Info: https://sagramap
+ .com/evento/associazione-anziani-e-amici-in-festa-provaglio-diseo (via @
+ radarcremona)
+URL:https://sagramap.com/evento/associazione-anziani-e-amici-in-festa-pro
+ vaglio-diseo
+END:VEVENT
+END:VCALENDAR

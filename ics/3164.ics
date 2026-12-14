@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3164@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:PORTALI HAPPENING - Mostra collettiva\, aperitivo e musica live a
+  Parma
+LOCATION:The Hub Cubo\, via Zerbini 10/e\, Parma
+DESCRIPTION:Evento con mostra collettiva\, aperitivo e musica dal vivo a 
+ Parma. Info: https://allevents.in/parma/portali-happening-mostra-collett
+ iva-aperitivo-e-musica-live-a-parma/100002006534576934 (via @radarcremon
+ a)
+URL:https://allevents.in/parma/portali-happening-mostra-collettiva-aperit
+ ivo-e-musica-live-a-parma/100002006534576934
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3154@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:La Magia del Natale a Lume di Candela: Presepi\, Segreti e Tradiz
+ ioni Dimenticate
+LOCATION:Via S. Francesco D'Assisi\, 1\, 25122 Brescia BS\, Italia\, Dava
+ nti Chiesa di San Francesco d’Assisi\, Brescia
+DESCRIPTION:Visita guidata serale tra chiese di Brescia alla scoperta di 
+ presepi poco noti e antiche tradizioni natalizie. Info: https://www.even
+ tbrite.it/e/la-magia-del-natale-a-lume-di-candela-presepi-segreti-e-trad
+ izioni-dimenticate-tickets-1997983324909 (via @radarcremona)
+URL:https://www.eventbrite.it/e/la-magia-del-natale-a-lume-di-candela-pre
+ sepi-segreti-e-tradizioni-dimenticate-tickets-1997983324909
+END:VEVENT
+END:VCALENDAR

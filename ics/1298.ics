@@ -4,16 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-1298@radarcremona
-DTSTAMP:20261213T205248Z
+DTSTAMP:20261214T072028Z
 DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:BABBO NATALE VA IN PENSIONE
-LOCATION:Teatro Zero Negativo\, Via Tre Bocche\, Bedizzole
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercatini di Natale - Villaggio Babbo Natale
+LOCATION:Orzinuovi\, Piazza Garibaldi\, Orzinuovi
 DESCRIPTION:Spettacolo teatrale pensato per bambini e famiglie\, con un S
- anta Claus che si prepara a lasciare il lavoro. Info: https://www.eventb
- rite.it/e/babbo-natale-va-in-pensione-tickets-2003477849179 (via @radarc
- remona)
-URL:https://www.eventbrite.it/e/babbo-natale-va-in-pensione-tickets-20034
- 77849179
+ anta Claus che si prepara a lasciare il lavoro. Info: https://sagramap.c
+ om/evento/mercatini-di-natale-villaggio-babbo-natale-orzinuovi (via @rad
+ arcremona)
+URL:https://sagramap.com/evento/mercatini-di-natale-villaggio-babbo-natal
+ e-orzinuovi
 END:VEVENT
 END:VCALENDAR

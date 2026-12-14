@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3163@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Il battito del lievito madre: riti bianchi e grandi lievitati del
+ le feste
+LOCATION:Laboratorio Aperto di Parma\, 5 Vicolo Asse\, Parma
+DESCRIPTION:Incontro dedicato al lievito madre e ai grandi lievitati dell
+ a tradizione delle feste. Info: https://allevents.in/parma/il-battito-de
+ l-lievito-madre-riti-bianchi-e-grandi-lievitati-delle-feste/100002005041
+ 555266 (via @radarcremona)
+URL:https://allevents.in/parma/il-battito-del-lievito-madre-riti-bianchi-
+ e-grandi-lievitati-delle-feste/100002005041555266
+END:VEVENT
+END:VCALENDAR

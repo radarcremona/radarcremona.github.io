@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-1000@radarcremona
-DTSTAMP:20261213T205248Z
+DTSTAMP:20261214T072028Z
 DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270307
 SUMMARY:Candlelight: Queen vs ABBA
 LOCATION:Teatro Sant'Afra\, Vicolo dell' Ortaglia\, Brescia
 DESCRIPTION:Concerto a lume di candela che propone un confronto musicale 

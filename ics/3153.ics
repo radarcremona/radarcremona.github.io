@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3153@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natale a Cemmo - Il Borgo delle Fiabe di Capo di Ponte
+LOCATION:Capo di Ponte\, Piazza Pietro da Cemmo\, Capo di Ponte
+DESCRIPTION:Un mese di iniziative natalizie a Cemmo\, dall'accensione del
+ l'albero a gennaio\, con alcune case del borgo aperte al pubblico. Info:
+  https://sagramap.com/evento/natale-a-cemmo-il-borgo-delle-fiabe-di-capo
+ -di-ponte (via @radarcremona)
+URL:https://sagramap.com/evento/natale-a-cemmo-il-borgo-delle-fiabe-di-ca
+ po-di-ponte
+END:VEVENT
+END:VCALENDAR

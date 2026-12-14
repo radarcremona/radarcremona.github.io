@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3152@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Rassegna dei presepi di Bienno
+LOCATION:Bienno\, Borgo di Prestine\, Bienno
+DESCRIPTION:Percorso tra i presepi del borgo di Prestine\, a Bienno\, che
+  partecipano a un concorso per il più bello. Info: https://sagramap.com
+ /evento/rassegna-dei-presepi-di-bienno (via @radarcremona)
+URL:https://sagramap.com/evento/rassegna-dei-presepi-di-bienno
+END:VEVENT
+END:VCALENDAR

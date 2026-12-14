@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3148@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Aspettando il Natale
+LOCATION:Castel Mella\, Piazza Unità d'Italia\, Castel Mella
+DESCRIPTION:Mercatino natalizio con spazio per hobbisti\, bancarelle\, sp
+ ettacoli e laboratori creativi\, con cibo e bevande sul posto. Info: htt
+ ps://sagramap.com/evento/aspettando-il-natale-castel-mella (via @radarcr
+ emona)
+URL:https://sagramap.com/evento/aspettando-il-natale-castel-mella
+END:VEVENT
+END:VCALENDAR

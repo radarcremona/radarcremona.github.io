@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3155@radarcremona
+DTSTAMP:20261214T072028Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Candlelight: Tributo a Michael Jackson
+LOCATION:Auditorium Santa Giulia\, Via Giovanni Piamarta\, Brescia
+DESCRIPTION:Concerto a lume di candela dedicato alla musica di Michael Ja
+ ckson. Info: https://allevents.in/brescia/candlelight-tributo-a-michael-
+ jackson/2700030494340134 (via @radarcremona)
+URL:https://allevents.in/brescia/candlelight-tributo-a-michael-jackson/27
+ 00030494340134
+END:VEVENT
+END:VCALENDAR
