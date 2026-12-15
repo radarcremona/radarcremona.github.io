@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3046@radarcremona
+DTSTAMP:20261215T072104Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:RIGO'S CASH MACHINE SPECIAL TRIO feat. R.Pellati & F.Pugnetti LIV
+ E FuoriOrario - Taneto (RE)
+LOCATION:Fuori Orario\, Via Don Giovanni Minzoni\, Parma
+DESCRIPTION:Concerto dal vivo di un trio jazz in un locale della provinci
+ a di Reggio Emilia. Info: https://allevents.in/parma/rigos-cash-machine-
+ special-trio-feat-rpellati-and-fpugnetti-live-fuoriorario-taneto-re/2000
+ 31261329946 (via @radarcremona)
+URL:https://allevents.in/parma/rigos-cash-machine-special-trio-feat-rpell
+ ati-and-fpugnetti-live-fuoriorario-taneto-re/200031261329946
+END:VEVENT
+END:VCALENDAR

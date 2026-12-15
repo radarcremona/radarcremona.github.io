@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3192@radarcremona
+DTSTAMP:20261215T072104Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Openday Archimede!
+LOCATION:Via Francesco Bonatelli\, 12\, 12 Via Francesco Bonatelli\, Bres
+ cia
+DESCRIPTION:Giornata di porte aperte della scuola\, per visitare gli ambi
+ enti e conoscere i corsi\, previa registrazione. Info: https://allevents
+ .in/brescia/openday-archimede/100002002290917033 (via @radarcremona)
+URL:https://allevents.in/brescia/openday-archimede/100002002290917033
+END:VEVENT
+END:VCALENDAR

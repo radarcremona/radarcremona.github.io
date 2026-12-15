@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3151@radarcremona
-DTSTAMP:20261214T072028Z
+DTSTAMP:20261215T072104Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Mercatini di Natale di Angone di Darfo Boario Terme
 LOCATION:Darfo Boario Terme\, Centro storico di Angone\, Darfo Boario Ter
  me
-DESCRIPTION:Info: https://sagramap.com/evento/mercatini-di-natale-di-ango
- ne-di-darfo-boario-terme (via @radarcremona)
+DESCRIPTION:Bancarelle natalizie nel borgo\, con l'angolo dedicato ai bam
+ bini e uno spazio dove mangiare e bere. Info: https://sagramap.com/event
+ o/mercatini-di-natale-di-angone-di-darfo-boario-terme (via @radarcremona
+ )
 URL:https://sagramap.com/evento/mercatini-di-natale-di-angone-di-darfo-bo
  ario-terme
 END:VEVENT

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3191@radarcremona
+DTSTAMP:20261215T072104Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Circle Music – con Mauro Faccioli
+LOCATION:AMBIENTEPARCO – parco scientifico con percorsi didattici\, 7 L
+ argo Torrelunga\, Brescia
+DESCRIPTION:Appuntamento musicale dal vivo con un artista ospite\, pensat
+ o per chi ama ascoltare da vicino. Info: https://allevents.in/brescia/ci
+ rcle-music-con-mauro-faccioli/100002006734447753 (via @radarcremona)
+URL:https://allevents.in/brescia/circle-music-con-mauro-faccioli/10000200
+ 6734447753
+END:VEVENT
+END:VCALENDAR
