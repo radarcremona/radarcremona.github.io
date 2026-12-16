@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2430@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Brescia Occulta: Presagi\, Sortilegi\, Malocchio e Superstizioni
+LOCATION:P.za Paolo VI\, 25121 Brescia BS\, Italy\, Davanti al Duomo Vecc
+ hio.\, Brescia
+DESCRIPTION:Incontro dedicato alle credenze popolari bresciane\, tra scon
+ giuri\, presagi e leggende nascoste nel centro storico. Info: https://ww
+ w.eventbrite.it/e/brescia-occulta-presagi-sortilegi-malocchio-e-supersti
+ zioni-tickets-2005108963887 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brescia-occulta-presagi-sortilegi-malocch
+ io-e-superstizioni-tickets-2005108963887
+END:VEVENT
+END:VCALENDAR

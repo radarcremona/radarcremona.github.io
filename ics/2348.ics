@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2348@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:BRESCIA - TEATRO CLERICI- GIANRICO CAROFIGLIO:IL POTERE DELLA STU
+ PIDITÁ
+LOCATION:Teatro Clerici\, via San Zeno 168\, Brescia
+DESCRIPTION:Spettacolo teatrale con lo scrittore Gianrico Carofiglio\, in
+  scena al Teatro Clerici di Brescia. Info: https://allevents.in/brescia/
+ brescia-teatro-clerici-gianrico-carofiglio-il-potere-della-stupiditÁ/20
+ 0031146688428 (via @radarcremona)
+URL:https://allevents.in/brescia/brescia-teatro-clerici-gianrico-carofigl
+ io-il-potere-della-stupiditÁ/200031146688428
+END:VEVENT
+END:VCALENDAR

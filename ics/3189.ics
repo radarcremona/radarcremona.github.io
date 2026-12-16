@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3189@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:OLD COUNTRY NIGHT
+LOCATION:Agriturismo la rasdora\, Strada S. Maddalena\, Mantova
+DESCRIPTION:Serata di musica dal vivo dedicata alle sonorità country di 
+ un tempo. Info: https://allevents.in/mantova/old-country-night/200031153
+ 362606 (via @radarcremona)
+URL:https://allevents.in/mantova/old-country-night/200031153362606
+END:VEVENT
+END:VCALENDAR

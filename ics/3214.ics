@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3214@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Eve 2027 JustMe Garda Lake · Just Me in Rouge
+LOCATION:JustMe Garda Lake\, Via Lavagnone 13\, Lonato del Garda - Lago d
+ i Garda
+DESCRIPTION:Notte di Capodanno in un locale sul Lago di Garda\, con inizi
+ o la sera del 31 dicembre. Info: https://www.eventbrite.it/e/new-years-e
+ ve-2027-justme-garda-lake-just-me-in-rouge-tickets-2006600889276 (via @r
+ adarcremona)
+URL:https://www.eventbrite.it/e/new-years-eve-2027-justme-garda-lake-just
+ -me-in-rouge-tickets-2006600889276
+END:VEVENT
+END:VCALENDAR

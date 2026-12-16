@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3212@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Capodanno 2027 al CocoBeach sul Lago di Garda: cenone e discoteca
+  – giovedì 31 dicembre
+LOCATION:CocoBeach Lonato del Garda\, Via Catullo 5\, Lonato del Garda
+DESCRIPTION:Festa di fine anno sul Garda\, a Lonato\, con cena di gala\, 
+ musica da discoteca e fuochi sul lago. Info: https://www.eventbrite.it/e
+ /biglietti-capodanno-2027-al-cocobeach-sul-lago-di-garda-cenone-e-discot
+ eca-giovedi-31-dicembre-2005651518683 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-capodanno-2027-al-cocobeach-sul
+ -lago-di-garda-cenone-e-discoteca-giovedi-31-dicembre-2005651518683
+END:VEVENT
+END:VCALENDAR

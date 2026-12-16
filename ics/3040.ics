@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3040@radarcremona
-DTSTAMP:20261215T072104Z
+DTSTAMP:20261216T072049Z
 DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:Navigavia - 12 ore ludica (4 Edizione)
 LOCATION:UAU Brescia\, Via Milano\, Brescia
 DESCRIPTION:Giornata dedicata al gioco\, pensata per appassionati di gioc

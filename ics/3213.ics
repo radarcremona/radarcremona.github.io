@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3213@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Silvester 2027 JustMe Garda Lake · Just Me in Rouge
+LOCATION:JustMe Garda Lake\, Via Lavagnone 13\, Lonato del Garda - Lago d
+ i Garda
+DESCRIPTION:Serata di Capodanno in discoteca sul Lago di Garda\, dal 31 d
+ icembre fino alle prime ore del mattino. Info: https://www.eventbrite.it
+ /e/silvester-2027-justme-garda-lake-just-me-in-rouge-tickets-20065997388
+ 35 (via @radarcremona)
+URL:https://www.eventbrite.it/e/silvester-2027-justme-garda-lake-just-me-
+ in-rouge-tickets-2006599738835
+END:VEVENT
+END:VCALENDAR

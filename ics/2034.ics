@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2034@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:9 Mostra Mercato Giocattolo Vintage - Piacenza Expo del 30 e 31 G
+ ennaio 2027
+LOCATION:Piacenza expo\, via tirotti n.11\, Piacenza
+DESCRIPTION:Mostra mercato di giocattoli d'epoca a Piacenza Expo\, sabato
+  30 e domenica 31 gennaio 2027\, con ingresso gratuito. Info: https://al
+ levents.in/piacenza/9^-mostra-mercato-giocattolo-vintage-piacenza-expo-d
+ el-30-e-31-gennaio-2027-tickets/80008817966171 (via @radarcremona)
+URL:https://allevents.in/piacenza/9^-mostra-mercato-giocattolo-vintage-pi
+ acenza-expo-del-30-e-31-gennaio-2027-tickets/80008817966171
+END:VEVENT
+END:VCALENDAR

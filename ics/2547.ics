@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2547@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Davide Francesco Sada e Enrico Garzotto presentano "Non sei tu a 
+ decidere"
+LOCATION:Mondadori Bookstore Mantova\, 2 Via Giuseppe Verdi\, Mantova
+DESCRIPTION:Presentazione di un libro con gli autori Davide Francesco Sad
+ a ed Enrico Garzotto. Info: https://allevents.in/mantova/davide-francesc
+ o-sada-e-enrico-garzotto-presentano-non-sei-tu-a-decidere/10000200541775
+ 6494 (via @radarcremona)
+URL:https://allevents.in/mantova/davide-francesco-sada-e-enrico-garzotto-
+ presentano-non-sei-tu-a-decidere/100002005417756494
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3215@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Capodanno 2027 JustMe Garda Lake · Just Me in Rouge
+LOCATION:JustMe Garda Lake\, Via Lavagnone 13\, Lonato del Garda - Lago d
+ i Garda
+DESCRIPTION:Festa di Capodanno sul Lago di Garda\, da fine serata del 31 
+ dicembre fino all'alba. Info: https://www.eventbrite.it/e/biglietti-capo
+ danno-2027-justme-garda-lake-just-me-in-rouge-2006599927399 (via @radarc
+ remona)
+URL:https://www.eventbrite.it/e/biglietti-capodanno-2027-justme-garda-lak
+ e-just-me-in-rouge-2006599927399
+END:VEVENT
+END:VCALENDAR

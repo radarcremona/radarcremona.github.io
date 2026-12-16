@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3211@radarcremona
+DTSTAMP:20261216T072049Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:CHEAT FEST! THE FROG + THE LOYAL CHEATERS + THUNDER BOMBER + WAST
+ ED PIDO
+LOCATION:Arci Tom\, Piazza Tom Benetollo\, Mantova
+DESCRIPTION:Festival musicale invernale all'Arci Tom di Mantova\, con qua
+ ttro band dal vivo\, aperitivo\, buffet\, DJ set e mercatini. Info: http
+ s://allevents.in/mantova/cheat-fest-the-frog-the-loyal-cheaters-thunder-
+ bomber-wasted-pido/200031301640603 (via @radarcremona)
+URL:https://allevents.in/mantova/cheat-fest-the-frog-the-loyal-cheaters-t
+ hunder-bomber-wasted-pido/200031301640603
+END:VEVENT
+END:VCALENDAR
