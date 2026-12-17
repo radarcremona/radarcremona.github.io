@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3246@radarcremona
+DTSTAMP:20261217T072043Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Parma segreta\, curiosa e misteriosa
+LOCATION:P.za Duomo\, 43121 Parma PR\, Italia\, Davanti ingresso del batt
+ istero\, Parma
+DESCRIPTION:Info: https://www.eventbrite.co.uk/e/parma-segreta-curiosa-e-
+ misteriosa-tickets-2006917019831 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/parma-segreta-curiosa-e-misteriosa-tic
+ kets-2006917019831
+END:VEVENT
+END:VCALENDAR

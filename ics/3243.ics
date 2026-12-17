@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3243@radarcremona
+DTSTAMP:20261217T072042Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:POSTI ESAURITI - Jazz Brunch
+LOCATION:Grande Albergo Roma\, Via Cittadella\, Piacenza
+DESCRIPTION:Info: https://allevents.in/piacenza/posti-esauriti-jazz-brunc
+ h/200031307152743 (via @radarcremona)
+URL:https://allevents.in/piacenza/posti-esauriti-jazz-brunch/200031307152
+ 743
+END:VEVENT
+END:VCALENDAR

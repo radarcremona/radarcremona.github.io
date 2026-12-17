@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2481@radarcremona
+DTSTAMP:20261217T072043Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Pranzo al Torrazzo
+LOCATION:Al Torrazzo - Home Restaurant\, Via Cà Bosi 2 Rezzanello\, Rezz
+ anello
+DESCRIPTION:Info: https://www.eventbrite.it/e/pranzo-al-torrazzo-tickets-
+ 2005517911059 (via @radarcremona)
+URL:https://www.eventbrite.it/e/pranzo-al-torrazzo-tickets-2005517911059
+END:VEVENT
+END:VCALENDAR

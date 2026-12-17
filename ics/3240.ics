@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3240@radarcremona
+DTSTAMP:20261217T072043Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:“LE STRADE DEL GUSTO\, DELLA BELLEZZA E DEL GIOCO”
+LOCATION:cremona\, corso gribaldi\, Cremona
+DESCRIPTION:Info: https://allevents.in/cremona/le-strade-del-gusto-della-
+ bellezza-e-del-gioco-tickets/80003568378494 (via @radarcremona)
+URL:https://allevents.in/cremona/le-strade-del-gusto-della-bellezza-e-del
+ -gioco-tickets/80003568378494
+END:VEVENT
+END:VCALENDAR

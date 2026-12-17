@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2991@radarcremona
+DTSTAMP:20261217T072043Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Diego Basso Plays Queen @ Mantova\, Teatro Sociale - 31 gennaio 2
+ 027
+LOCATION:Teatro Sociale di Mantova\, Piazza Felice Cavallotti\, Mantova
+DESCRIPTION:Info: https://allevents.in/mantova/diego-basso-plays-queen-ma
+ ntova-teatro-sociale-31-gennaio-2027/200030977559259 (via @radarcremona)
+URL:https://allevents.in/mantova/diego-basso-plays-queen-mantova-teatro-s
+ ociale-31-gennaio-2027/200030977559259
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3244@radarcremona
+DTSTAMP:20261217T072043Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Weekend con Delitto Medievale al Borgo di Rivalta (PC)
+LOCATION:Castello di Rivalta - Val Trebbia\, Località Borgo di Rivalta\,
+  Piacenza
+DESCRIPTION:Info: https://allevents.in/piacenza/weekend-con-delitto-medie
+ vale-al-borgo-di-rivalta-pc/200031307153607 (via @radarcremona)
+URL:https://allevents.in/piacenza/weekend-con-delitto-medievale-al-borgo-
+ di-rivalta-pc/200031307153607
+END:VEVENT
+END:VCALENDAR
