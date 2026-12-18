@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3282@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Learn to Play & Open Play Mahjong
+LOCATION:Black Horse Run Pool Houses\, Via San Polo\, Brescia
+DESCRIPTION:Appuntamento per imparare il mahjong da zero e per giocare li
+ beramente in compagnia. Info: https://allevents.in/brescia/learn-to-play
+ -and-open-play-mahjong/200031133202159 (via @radarcremona)
+URL:https://allevents.in/brescia/learn-to-play-and-open-play-mahjong/2000
+ 31133202159
+END:VEVENT
+END:VCALENDAR

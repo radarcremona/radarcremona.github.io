@@ -4,15 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3245@radarcremona
-DTSTAMP:20261217T072043Z
+DTSTAMP:20261218T072057Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Se dicessimo la verità – Teatro e cena solidale con Chefs for 
  Life
 LOCATION:Teatro Borsoni\, 83 Via Milano\, Brescia
-DESCRIPTION:Info: https://allevents.in/brescia/se-dicessimo-la-verità-te
- atro-e-cena-solidale-con-chefs-for-life/100002006919035861 (via @radarcr
- emona)
+DESCRIPTION:Spettacolo teatrale abbinato a una cena solidale curata da cu
+ ochi stellati\, a sostegno di una causa benefica. Info: https://allevent
+ s.in/brescia/se-dicessimo-la-verità-teatro-e-cena-solidale-con-chefs-fo
+ r-life/100002006919035861 (via @radarcremona)
 URL:https://allevents.in/brescia/se-dicessimo-la-verità-teatro-e-cena-so
  lidale-con-chefs-for-life/100002006919035861
 END:VEVENT

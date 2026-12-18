@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-728@radarcremona
-DTSTAMP:20261217T072043Z
+DTSTAMP:20261218T072057Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bryan Adams in Brescia
 LOCATION:Gran Teatro Morato\, Gran Teatro Morato\, Brescia
-DESCRIPTION:Info: https://allevents.in/brescia/bryan-adams-in-brescia/330
- 0030865211846 (via @radarcremona)
+DESCRIPTION:Concerto dal vivo di un celebre cantautore rock canadese\, in
+  programma a Brescia. Info: https://allevents.in/brescia/bryan-adams-in-
+ brescia/3300030865211846 (via @radarcremona)
 URL:https://allevents.in/brescia/bryan-adams-in-brescia/3300030865211846
 END:VEVENT
 END:VCALENDAR

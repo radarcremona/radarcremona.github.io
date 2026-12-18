@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3289@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ANTICHRISTUS | Spettacolo Gotico
+LOCATION:Hotel Posta\, 2 Piazza del Monte\, Reggio Emilia
+DESCRIPTION:Spettacolo gotico in due repliche serali che racconta il lato
+  oscuro dei commenti online. Info: https://www.eventbrite.com/e/antichri
+ stus-spettacolo-gotico-tickets-2006753185799 (via @radarcremona)
+URL:https://www.eventbrite.com/e/antichristus-spettacolo-gotico-tickets-2
+ 006753185799
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3274@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:Piacetango a Gabriella Camozzi
+LOCATION:via Riscassi 6/B Show Dancig School San Nicolo PC  \, Forma 2004
+ \, Piacenza
+DESCRIPTION:Serata di tango con un quartetto argentino dal vivo\, dedicat
+ a al ricordo di una socia storica. Info: https://allevents.in/piacenza/p
+ iacetango-a-gabriella-camozzi/200031310804322 (via @radarcremona)
+URL:https://allevents.in/piacenza/piacetango-a-gabriella-camozzi/20003131
+ 0804322
+END:VEVENT
+END:VCALENDAR

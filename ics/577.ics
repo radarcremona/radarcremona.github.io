@@ -4,14 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-577@radarcremona
-DTSTAMP:20261217T072043Z
+DTSTAMP:20261218T072057Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:MM CONTEMPORARY DANCE | LO SCHIACCIANOCI
 LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
  mona
-DESCRIPTION:Info: https://www.teatroponchielli.it/spettacolo/mm-contempor
- ary-dance-lo-schiaccianoci/ (via @radarcremona)
+DESCRIPTION:Balletto contemporaneo ispirato al classico natalizio\, con c
+ ui il Teatro Ponchielli apre la stagione di danza. Info: https://www.tea
+ troponchielli.it/spettacolo/mm-contemporary-dance-lo-schiaccianoci/ (via
+  @radarcremona)
 URL:https://www.teatroponchielli.it/spettacolo/mm-contemporary-dance-lo-s
  chiaccianoci/
 END:VEVENT

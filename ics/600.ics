@@ -4,14 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-600@radarcremona
-DTSTAMP:20261217T072043Z
+DTSTAMP:20261218T072057Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:L’OPERA SI RIVELA | DEATH IN VENICE
 LOCATION:Ridotto del Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele
   II 52\, Cremona
-DESCRIPTION:Info: https://www.teatroponchielli.it/spettacolo/lopera-si-ri
- vela-death-in-venice/ (via @radarcremona)
+DESCRIPTION:Incontro di approfondimento al Teatro Ponchielli dedicato a u
+ n'opera della stagione lirica. Info: https://www.teatroponchielli.it/spe
+ ttacolo/lopera-si-rivela-death-in-venice/ (via @radarcremona)
 URL:https://www.teatroponchielli.it/spettacolo/lopera-si-rivela-death-in-
  venice/
 END:VEVENT

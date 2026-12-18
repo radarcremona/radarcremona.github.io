@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3290@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:Milonga SOLIDALE a favore di "GLI AMICI DI DAVIDE " Tdj Cristiano
+LOCATION:Castelletto APS\, Strada Antonio Zarotto\, Parma
+DESCRIPTION:Serata di tango argentino con musica selezionata da un dj\, i
+ l cui ricavato va a un'associazione benefica. Info: https://allevents.in
+ /parma/milonga-solidale-a-favore-di-gli-amici-di-davide-tdj-cristiano/20
+ 0031268207620 (via @radarcremona)
+URL:https://allevents.in/parma/milonga-solidale-a-favore-di-gli-amici-di-
+ davide-tdj-cristiano/200031268207620
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3277@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:WONDER – New Year's Eve
+LOCATION:Special Verona\, 39B Via Tombetta\, Verona
+DESCRIPTION:Festa di Capodanno con musica dal vivo per salutare l'anno nu
+ ovo in una cornice speciale. Info: https://www.eventbrite.it/e/wonder-ne
+ w-years-eve-tickets-2006742390510 (via @radarcremona)
+URL:https://www.eventbrite.it/e/wonder-new-years-eve-tickets-200674239051
+ 0
+END:VEVENT
+END:VCALENDAR

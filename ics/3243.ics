@@ -4,13 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3243@radarcremona
-DTSTAMP:20261217T072042Z
+DTSTAMP:20261218T072057Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:POSTI ESAURITI - Jazz Brunch
 LOCATION:Grande Albergo Roma\, Via Cittadella\, Piacenza
-DESCRIPTION:Info: https://allevents.in/piacenza/posti-esauriti-jazz-brunc
- h/200031307152743 (via @radarcremona)
+DESCRIPTION:Brunch accompagnato da musica jazz\, per il quale i posti dis
+ ponibili sono terminati. Info: https://allevents.in/piacenza/posti-esaur
+ iti-jazz-brunch/200031307152743 (via @radarcremona)
 URL:https://allevents.in/piacenza/posti-esauriti-jazz-brunch/200031307152
  743
 END:VEVENT

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3272@radarcremona
+DTSTAMP:20261218T072057Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Ultimo Open day Liceo delle Scienze Applicate turno unico
+LOCATION:IIS Janello Torriani\, 19 Via Seminario\, Cremona
+DESCRIPTION:Giornata di orientamento in cui famiglie e ragazzi visitano l
+ a scuola e incontrano studenti e insegnanti. Info: https://allevents.in/
+ cremona/ultimo-open-day-liceo-delle-scienze-applicate-turno-unico/100002
+ 005999921766 (via @radarcremona)
+URL:https://allevents.in/cremona/ultimo-open-day-liceo-delle-scienze-appl
+ icate-turno-unico/100002005999921766
+END:VEVENT
+END:VCALENDAR
