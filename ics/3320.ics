@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3320@radarcremona
+DTSTAMP:20261219T072025Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Brescia Magica: tra Stregoneria\, Veggenza e Antichi Segreti Esot
+ erici
+LOCATION:Piazza Moretto\, 25121 Brescia BS\, Italia\, Sotto la Statua\, B
+ rescia
+DESCRIPTION:Passeggiata guidata nel centro storico bresciano dedicata a s
+ treghe\, veggenti e processi del passato\, con partenza da Piazza Morett
+ o. Info: https://www.eventbrite.it/e/brescia-magica-tra-stregoneria-vegg
+ enza-e-antichi-segreti-esoterici-tickets-2004475861260 (via @radarcremon
+ a)
+URL:https://www.eventbrite.it/e/brescia-magica-tra-stregoneria-veggenza-e
+ -antichi-segreti-esoterici-tickets-2004475861260
+END:VEVENT
+END:VCALENDAR

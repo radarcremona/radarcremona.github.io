@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3321@radarcremona
+DTSTAMP:20261219T072025Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Apertura straordinaria e visita guidata alla Sala Crema di Palazz
+ o Martinengo Salvadego a Brescia
+LOCATION:Palazzo Martinengo\, Piazza del Foro\, Brescia
+DESCRIPTION:Visita guidata con apertura fuori programma di una sala stori
+ ca dentro un palazzo nobiliare di Brescia. Info: https://allevents.in/br
+ escia/apertura-straordinaria-e-visita-guidata-alla-sala-crema-di-palazzo
+ -martinengo-salvadego-a-brescia/200030976991444 (via @radarcremona)
+URL:https://allevents.in/brescia/apertura-straordinaria-e-visita-guidata-
+ alla-sala-crema-di-palazzo-martinengo-salvadego-a-brescia/20003097699144
+ 4
+END:VEVENT
+END:VCALENDAR

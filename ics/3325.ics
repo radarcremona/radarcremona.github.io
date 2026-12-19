@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3325@radarcremona
+DTSTAMP:20261219T072025Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:L'ARTE SPEZZATA
+LOCATION:Via Alfredo Zerbini\, 10\, 10 Via Alfredo Zerbini\, Parma
+DESCRIPTION:Esposizione artistica con opere legate a un tema suggerito da
+ l titolo. Info: https://allevents.in/parma/larte-spezzata/10000200486558
+ 9949 (via @radarcremona)
+URL:https://allevents.in/parma/larte-spezzata/100002004865589949
+END:VEVENT
+END:VCALENDAR

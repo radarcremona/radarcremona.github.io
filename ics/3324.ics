@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3324@radarcremona
+DTSTAMP:20261219T072025Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Table 25: Parma | Foodies + New Friends
+LOCATION:Restaurant of the Week\, Piazza Ghiaia\, Parma
+DESCRIPTION:Cena mensile tra sconosciuti a Parma per fare nuove amicizie 
+ e sostenere le attività del territorio. Info: https://www.eventbrite.co
+ m/e/table-25-parma-foodies-new-friends-tickets-1984927687145 (via @radar
+ cremona)
+URL:https://www.eventbrite.com/e/table-25-parma-foodies-new-friends-ticke
+ ts-1984927687145
+END:VEVENT
+END:VCALENDAR
