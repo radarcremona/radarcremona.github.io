@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3351@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Mantova Misteriosa: storie Noir\, Magia\, Delitti e Stregoneria
+LOCATION:Piazza Sordello\, 23\, 46100 Mantova MN\, Italia\, Davanti Casa 
+ del Rigoletto\, Mantova
+DESCRIPTION:Passeggiata guidata nel centro di Mantova tra leggende\, mist
+ eri\, magia e vicende oscure del passato. Info: https://www.eventbrite.i
+ t/e/mantova-misteriosa-storie-noir-magia-delitti-e-stregoneria-tickets-2
+ 003360096979 (via @radarcremona)
+URL:https://www.eventbrite.it/e/mantova-misteriosa-storie-noir-magia-deli
+ tti-e-stregoneria-tickets-2003360096979
+END:VEVENT
+END:VCALENDAR

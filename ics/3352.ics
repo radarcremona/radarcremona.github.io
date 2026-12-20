@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3352@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270103
+SUMMARY:Mercatini di Natale nel cuore di Edolo
+LOCATION:Edolo\, Edolo
+DESCRIPTION:Programma natalizio del Comune di Edolo con mercatini all'ini
+ zio e concerto di fine anno in chiusura. Info: https://sagramap.com/even
+ to/mercatini-di-natale-nel-cuore-di-edolo (via @radarcremona)
+URL:https://sagramap.com/evento/mercatini-di-natale-nel-cuore-di-edolo
+END:VEVENT
+END:VCALENDAR

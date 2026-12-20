@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3344@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:17 Winter bike day 2027
+LOCATION:Spaccio Carni Cascina Serafina\, 19 Via Serafina\, San Colombano
+  al Lambro
+DESCRIPTION:Raduno ciclistico invernale per appassionati di mountain bike
+  e gravel\, ospitato in un parco collinare. Info: https://www.eventbrite
+ .it/e/biglietti-17-winter-bike-day-2027-2006613761778 (via @radarcremona
+ )
+URL:https://www.eventbrite.it/e/biglietti-17-winter-bike-day-2027-2006613
+ 761778
+END:VEVENT
+END:VCALENDAR

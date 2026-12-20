@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3345@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cena Al Torrazzo
+LOCATION:Al Torrazzo - Home Restaurant\, Via Cà Bosi 2 Rezzanello\, Rezz
+ anello
+DESCRIPTION:Serata conviviale a tavola in compagnia\, pensata per godersi
+  la buona cucina con amici. Info: https://www.eventbrite.it/e/cena-al-to
+ rrazzo-tickets-2007373948517 (via @radarcremona)
+URL:https://www.eventbrite.it/e/cena-al-torrazzo-tickets-2007373948517
+END:VEVENT
+END:VCALENDAR

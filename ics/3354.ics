@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3354@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Visita all'ex-manicomio San Lazzaro: da lebbrosario a complesso m
+ anicomiale
+LOCATION:San Lazzaro\, 42122 Reggio nell'Emilia RE\, Italy\, Davanti Ingr
+ esso Padiglione Ziccardi\, Reggio Emilia
+DESCRIPTION:Tour guidato a Reggio Emilia nell'antico complesso nato per i
+  lebbrosi e poi divenuto ospedale psichiatrico. Info: https://www.eventb
+ rite.co.uk/e/visita-allex-manicomio-san-lazzaro-da-lebbrosario-a-comples
+ so-manicomiale-tickets-2003748505720 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/visita-allex-manicomio-san-lazzaro-da-
+ lebbrosario-a-complesso-manicomiale-tickets-2003748505720
+END:VEVENT
+END:VCALENDAR

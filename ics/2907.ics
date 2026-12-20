@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2907@radarcremona
-DTSTAMP:20261219T072025Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20270207
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
 SUMMARY:La Rasdora country night
 LOCATION:Agriturismo la rasdora\, Strada S. Maddalena\, Mantova
 DESCRIPTION:Serata musicale country dal vivo\, in compagnia di un gruppo 

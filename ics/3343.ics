@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3343@radarcremona
+DTSTAMP:20261220T072052Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Piacenza Sotterranea e Nascosta: tra Fede\, Storia e Mistero
+LOCATION:Piazza della Cittadella\, 29\, 29121 Piacenza PC\, Italia\, Dava
+ nti ingresso Palazzo Farnese\, Piacenza
+DESCRIPTION:Visita guidata ai sotterranei di Piacenza: resti romani\, una
+  cripta del Duomo e una basilica antica. Info: https://www.eventbrite.it
+ /e/piacenza-sotterranea-e-nascosta-tra-fede-storia-e-mistero-tickets-200
+ 4160246247 (via @radarcremona)
+URL:https://www.eventbrite.it/e/piacenza-sotterranea-e-nascosta-tra-fede-
+ storia-e-mistero-tickets-2004160246247
+END:VEVENT
+END:VCALENDAR
