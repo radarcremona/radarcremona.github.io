@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3376@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mostra del Presepe
+LOCATION:Castello Pallavicino-Casali\, Monticelli d'Ongina (PC)\, Piazza 
+ Casali\, Cremona
+DESCRIPTION:Esposizione natalizia di presepi\, appuntamento di fine anno 
+ molto frequentato anche da visitatori delle province vicine. Info: https
+ ://allevents.in/cremona/mostra-del-presepe/200031340177025 (via @radarcr
+ emona)
+URL:https://allevents.in/cremona/mostra-del-presepe/200031340177025
+END:VEVENT
+END:VCALENDAR

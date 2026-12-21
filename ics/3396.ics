@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3396@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:OMAGGIO A MORRICONE - Special Guest Susanna Rigacci | PARMA
+LOCATION:Paganini Congressi\, Auditorium Paganini\, Parma
+DESCRIPTION:Concerto di un ensemble musicale che ripercorre le celebri co
+ lonne sonore del maestro Morricone\, con un'ospite speciale. Info: https
+ ://allevents.in/parma/omaggio-a-morricone-special-guest-susanna-rigacci-
+ parma/200031329733012 (via @radarcremona)
+URL:https://allevents.in/parma/omaggio-a-morricone-special-guest-susanna-
+ rigacci-parma/200031329733012
+END:VEVENT
+END:VCALENDAR

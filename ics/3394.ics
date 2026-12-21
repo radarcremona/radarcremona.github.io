@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3394@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Gianrico Carofiglio - Il mistero della stupidità
+LOCATION:Teatro Clerici\, Brescia
+DESCRIPTION:Spettacolo teatrale con lo scrittore Gianrico Carofiglio\, de
+ dicato al tema della stupidità. Info: https://allevents.in/brescia/gian
+ rico-carofiglio-il-mistero-della-stupidità/210001704155428 (via @radarc
+ remona)
+URL:https://allevents.in/brescia/gianrico-carofiglio-il-mistero-della-stu
+ pidità/210001704155428
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3397@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:FLESHGOD APOCALYPSE + DARK LUNACY + PROLIFERHATE | No Place Like 
+ Home\, FUORI ORARIO
+LOCATION:Fuori Orario\, Via Don Giovanni Minzoni\, Parma
+DESCRIPTION:Concerto metal in un club\, con una band tornata in Italia e 
+ due gruppi di supporto. Info: https://allevents.in/parma/fleshgod-apocal
+ ypse-dark-lunacy-proliferhate-no-place-like-home-fuori-orario/2000313385
+ 71924 (via @radarcremona)
+URL:https://allevents.in/parma/fleshgod-apocalypse-dark-lunacy-proliferha
+ te-no-place-like-home-fuori-orario/200031338571924
+END:VEVENT
+END:VCALENDAR

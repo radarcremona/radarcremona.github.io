@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3385@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sagra di Santo Stefano
+LOCATION:Cividate Camuno\, Cividate Camuno
+DESCRIPTION:Festa tradizionale di Cividate Camuno per il giorno di Santo 
+ Stefano\, con bancarelle\, spettacoli e fuochi d'artificio. Info: https:
+ //sagramap.com/evento/sagra-di-santo-stefano-cividate-camuno (via @radar
+ cremona)
+URL:https://sagramap.com/evento/sagra-di-santo-stefano-cividate-camuno
+END:VEVENT
+END:VCALENDAR

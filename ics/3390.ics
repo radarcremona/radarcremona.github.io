@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3390@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:I segreti del Quartiere del Carmine di Brescia tra bordelli\, pec
+ cati e misteri
+LOCATION:Largo Formentone\, Brescia BS\, Italy\, Davanti al Bike Point\, 
+ Brescia
+DESCRIPTION:Passeggiata guidata nel quartiere storico bresciano\, tra lat
+ i sacri e profani\, per scoprirne storie e curiosità. Info: https://www
+ .eventbrite.it/e/i-segreti-del-quartiere-del-carmine-di-brescia-tra-bord
+ elli-peccati-e-misteri-tickets-2004527914954 (via @radarcremona)
+URL:https://www.eventbrite.it/e/i-segreti-del-quartiere-del-carmine-di-br
+ escia-tra-bordelli-peccati-e-misteri-tickets-2004527914954
+END:VEVENT
+END:VCALENDAR

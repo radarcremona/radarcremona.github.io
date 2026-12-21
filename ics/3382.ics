@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3382@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Visita Guidata a Palazzo Te: lo scrigno dei Gonzaga
+LOCATION:Viale Te\, 13\, 46100 Mantova MN\, Italia\, Davanti ingresso Pal
+ azzo Te\, Mantova
+DESCRIPTION:Visita guidata a un celebre palazzo di Mantova\, voluto dai G
+ onzaga e ricco di giochi illusionistici. Info: https://allevents.in/mant
+ ova/visita-guidata-a-palazzo-te-lo-scrigno-dei-gonzaga/10000199867294157
+ 1 (via @radarcremona)
+URL:https://allevents.in/mantova/visita-guidata-a-palazzo-te-lo-scrigno-d
+ ei-gonzaga/100001998672941571
+END:VEVENT
+END:VCALENDAR

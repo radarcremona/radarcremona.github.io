@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-1138@radarcremona
-DTSTAMP:20261220T072052Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:Crack the codes of Parma with our thrilling outdoor escape game!
 LOCATION:Parco Ducale\, 3 Largo Luca Ganzi\, Parma
 DESCRIPTION:Gioco a squadre all'aperto per le vie di Parma\, tra indovine

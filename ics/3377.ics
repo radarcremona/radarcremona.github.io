@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3377@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ATHENA LIVE CLUB SABATO 09 GENNAIO 2027 // T SIDE TOTO TRIBUTE
+LOCATION:Via Zanotti 6/8\, 29028 Ponte dell'Olio\, Italy\, Via A. Zanotti
+ \, Piacenza
+DESCRIPTION:Serata live in discoteca con una tribute band veneta dedicata
+  alla musica dei Toto. Info: https://allevents.in/piacenza/athena-live-c
+ lub-sabato-09-gennaio-2027-t-side-toto-tribute/200031335826502 (via @rad
+ arcremona)
+URL:https://allevents.in/piacenza/athena-live-club-sabato-09-gennaio-2027
+ -t-side-toto-tribute/200031335826502
+END:VEVENT
+END:VCALENDAR

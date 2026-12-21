@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3384@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Presepe Vivente
+LOCATION:Sarezzo\, Via 1850 150\, Sarezzo
+DESCRIPTION:Rappresentazione natalizia dal vivo a Sarezzo\, con possibili
+ tà di mangiare sul posto. Info: https://sagramap.com/evento/presepe-viv
+ ente-sarezzo (via @radarcremona)
+URL:https://sagramap.com/evento/presepe-vivente-sarezzo
+END:VEVENT
+END:VCALENDAR

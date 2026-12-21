@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3375@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:IL LAGO DEI CIGNI
+LOCATION:Gran Teatro Infinity1\, Piazza Zelioli\, Cremona
+DESCRIPTION:Spettacolo di danza classica in due atti\, tratto da uno dei 
+ grandi capolavori del repertorio russo. Info: https://allevents.in/cremo
+ na/il-lago-dei-cigni/200031337250243 (via @radarcremona)
+URL:https://allevents.in/cremona/il-lago-dei-cigni/200031337250243
+END:VEVENT
+END:VCALENDAR

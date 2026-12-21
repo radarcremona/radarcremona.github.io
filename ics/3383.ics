@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3383@radarcremona
+DTSTAMP:20261221T072049Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:La Befana è C + C & XL !
+LOCATION:El Viejo Almacen Papelero\, Strada Chiesanuova\, Mantova
+DESCRIPTION:Pomeriggio di tango argentino con musicisti ospiti\, buffet e
+  acqua compresi\, per festeggiare l'Epifania ballando. Info: https://all
+ events.in/mantova/la-befana-è-c-c-and-xl/200031340497026 (via @radarcre
+ mona)
+URL:https://allevents.in/mantova/la-befana-è-c-c-and-xl/200031340497026
+END:VEVENT
+END:VCALENDAR
