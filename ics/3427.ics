@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3427@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Maccio Capatonda "Spettacolo Teatrale" @ Cremona\, Infinity1 - 29
+  gennaio 2027
+LOCATION:Gran Teatro Infinity1\, Piazza Ennio Zelioli Lanzini\, Cremona
+DESCRIPTION:Show comico a teatro con Maccio Capatonda\, che ruota attorno
+  a un direttore sull'orlo del fallimento. Info: https://allevents.in/cre
+ mona/maccio-capatonda-spettacolo-teatrale-cremona-infinity1-29-gennaio-2
+ 027/200031344110641 (via @radarcremona)
+URL:https://allevents.in/cremona/maccio-capatonda-spettacolo-teatrale-cre
+ mona-infinity1-29-gennaio-2027/200031344110641
+END:VEVENT
+END:VCALENDAR

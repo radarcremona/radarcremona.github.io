@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3433@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Domenica Insieme
+LOCATION:Centro Culturale Mavarta\, via Piave 2\, Parma
+DESCRIPTION:Appuntamento domenicale pensato per stare in compagnia\, con 
+ attività da condividere insieme. Info: https://allevents.in/parma/domen
+ ica-insieme/200031337235034 (via @radarcremona)
+URL:https://allevents.in/parma/domenica-insieme/200031337235034
+END:VEVENT
+END:VCALENDAR

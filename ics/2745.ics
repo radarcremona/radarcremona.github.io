@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2745@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnevale di Bedonia
+LOCATION:Bedonia\, Bedonia
+DESCRIPTION:Storico carnevale dell'Appennino parmense\, con feste e sfila
+ ta finale nel giorno del Martedì Grasso. Info: https://sagramap.com/eve
+ nto/carnevale-di-bedonia (via @radarcremona)
+URL:https://sagramap.com/evento/carnevale-di-bedonia
+END:VEVENT
+END:VCALENDAR

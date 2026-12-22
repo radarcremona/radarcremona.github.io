@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3190@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Candlelight: Tribute to Tiziano Ferro
+LOCATION:Teatro Sant'Afra\, Vicolo dell' Ortaglia\, Brescia
+DESCRIPTION:Serata musicale a lume di candela che rende omaggio al repert
+ orio del cantautore Tiziano Ferro. Info: https://allevents.in/brescia/ca
+ ndlelight-tribute-to-tiziano-ferro/2700031294800710 (via @radarcremona)
+URL:https://allevents.in/brescia/candlelight-tribute-to-tiziano-ferro/270
+ 0031294800710
+END:VEVENT
+END:VCALENDAR

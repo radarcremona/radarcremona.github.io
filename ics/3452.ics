@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3452@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:La "Notte"ancora più lunga
+LOCATION:piazza Stradivari\, Cremona\, Cremona
+DESCRIPTION:Festa di Capodanno in piazza a Cremona con musica\, dj set e 
+ brindisi\, estesa su due giorni. Info: https://www.turismocremona.it/it/
+ evento/la-notteancora-pi%C3%B9-lunga (via @radarcremona)
+URL:https://www.turismocremona.it/it/evento/la-notteancora-pi%C3%B9-lunga
+END:VEVENT
+END:VCALENDAR

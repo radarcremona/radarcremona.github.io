@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-623@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:DEATH IN VENICE
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Opera lirica di Britten in scena al teatro Ponchielli\, sul t
+ ema della bellezza vissuta come ossessione. Info: https://www.teatroponc
+ hielli.it/spettacolo/death-in-venice/ (via @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/death-in-venice/
+END:VEVENT
+END:VCALENDAR

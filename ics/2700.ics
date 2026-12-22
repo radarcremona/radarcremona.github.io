@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2700@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:Molella in Parma
+LOCATION:Campus Music Industry\, Campus Music Industry\, Parma
+DESCRIPTION:Evento di intrattenimento a Parma con il nome del dj e produt
+ tore Molella. Info: https://allevents.in/parma/molella-in-parma/33000311
+ 90566816 (via @radarcremona)
+URL:https://allevents.in/parma/molella-in-parma/3300031190566816
+END:VEVENT
+END:VCALENDAR

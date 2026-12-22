@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3426@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:OSTERIA GIACOBAZZI
+LOCATION:Gran Teatro Infinity1\, Piazza Zelioli\, Cremona
+DESCRIPTION:Spettacolo teatrale comico\, in cui si ride tra racconti e pe
+ rsonaggi della tradizione emiliana. Info: https://allevents.in/cremona/o
+ steria-giacobazzi/200031344113347 (via @radarcremona)
+URL:https://allevents.in/cremona/osteria-giacobazzi/200031344113347
+END:VEVENT
+END:VCALENDAR

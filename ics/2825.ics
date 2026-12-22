@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2825@radarcremona
+DTSTAMP:20261222T072051Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Candlelight: Lucio Dalla e altri cantautori italiani
+LOCATION:Teatro Sant'Afra\, Vicolo dell' Ortaglia\, Brescia
+DESCRIPTION:Concerto a lume di candela dedicato alle canzoni di Lucio Dal
+ la e di altri cantautori italiani. Info: https://allevents.in/brescia/ca
+ ndlelight-lucio-dalla-e-altri-cantautori-italiani/2700031139808012 (via 
+ @radarcremona)
+URL:https://allevents.in/brescia/candlelight-lucio-dalla-e-altri-cantauto
+ ri-italiani/2700031139808012
+END:VEVENT
+END:VCALENDAR
