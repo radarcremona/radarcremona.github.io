@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3454@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Gala Lirico di Capodanno a Cremona
+LOCATION:Academia Cremonensis\, Via Giovanni Maria Platina\, Cremona
+DESCRIPTION:Concerto lirico per festeggiare l'arrivo dell'anno nuovo in u
+ na sala storica della città. Info: https://allevents.in/cremona/gala-li
+ rico-di-capodanno-a-cremona/200031358032749 (via @radarcremona)
+URL:https://allevents.in/cremona/gala-lirico-di-capodanno-a-cremona/20003
+ 1358032749
+END:VEVENT
+END:VCALENDAR

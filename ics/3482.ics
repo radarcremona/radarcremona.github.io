@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3482@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Voglio Tornare Negli Anni 90 • Fuori Orario\, Taneto (RE)
+LOCATION:Fuori Orario\, Via Don Giovanni Minzoni\, Parma
+DESCRIPTION:Serata in discoteca a Taneto con musica e hit anni Novanta\, 
+ ingresso pagato alla cassa. Info: https://allevents.in/parma/voglio-torn
+ are-negli-anni-90-•-fuori-orario-taneto-re/200031358003741 (via @radar
+ cremona)
+URL:https://allevents.in/parma/voglio-tornare-negli-anni-90-•-fuori-ora
+ rio-taneto-re/200031358003741
+END:VEVENT
+END:VCALENDAR

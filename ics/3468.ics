@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3468@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270118
+SUMMARY:Presepio di San Gallo di Botticino
+LOCATION:Botticino\, Oratorio di San Gallo\, Botticino
+DESCRIPTION:Presepe tradizionale con figure animate allestito nell'orator
+ io del paese\, a ingresso gratuito per tutto il periodo natalizio. Info:
+  https://sagramap.com/evento/presepio-di-san-gallo-di-botticino (via @ra
+ darcremona)
+URL:https://sagramap.com/evento/presepio-di-san-gallo-di-botticino
+END:VEVENT
+END:VCALENDAR

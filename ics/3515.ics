@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3515@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PRESENTAZIONE STAGIONI 2027 | COS’È IL CONTEMPORANEO?
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Incontro aperto al pubblico in cui il teatro cremonese illust
+ ra le proposte della prossima stagione. Info: https://www.teatroponchiel
+ li.it/spettacolo/presentazione-stagioni-2027-cose-il-contemporaneo/ (via
+  @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/presentazione-stagioni-202
+ 7-cose-il-contemporaneo/
+END:VEVENT
+END:VCALENDAR

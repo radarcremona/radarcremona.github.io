@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3456@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Il più grande tributo a Mina - Michela Borgia | Piacenza Teatro 
+ Politeama 8 Gennaio 2027
+LOCATION:Cinema Teatro Politeama Piacenza  www.politeamapc.com\, Via San 
+ Siro 7\, Piacenza
+DESCRIPTION:Concerto di una cantante con la sua band\, che rende omaggio 
+ alla grande interprete italiana. Info: https://allevents.in/piacenza/il-
+ più-grande-tributo-a-mina-michela-borgia-piacenza-teatro-politeama-8-ge
+ nnaio-2027/200031352125633 (via @radarcremona)
+URL:https://allevents.in/piacenza/il-più-grande-tributo-a-mina-michela-b
+ orgia-piacenza-teatro-politeama-8-gennaio-2027/200031352125633
+END:VEVENT
+END:VCALENDAR

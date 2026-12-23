@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3471@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:SHARYBAND al "SECONDA CLASSE"\, Via Carlo Zima 9/A\, Brescia (BS)
+LOCATION:Seconda Classe\, Via Carlo Zima 9/A\, Brescia
+DESCRIPTION:Serata danzante con una band che ripercorre la disco music da
+ gli anni Ottanta ai Duemila. Info: https://allevents.in/brescia/sharyban
+ d-al-seconda-classe-via-carlo-zima-9-a-brescia-bs/200031351921406 (via @
+ radarcremona)
+URL:https://allevents.in/brescia/sharyband-al-seconda-classe-via-carlo-zi
+ ma-9-a-brescia-bs/200031351921406
+END:VEVENT
+END:VCALENDAR

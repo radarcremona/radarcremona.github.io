@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3465@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Pink Charity Day - Golf Cup & Dinner
+LOCATION:Garda Hotel San Vigilio Golf\, LOC. ABBAZIA SAN VIGILIO\, Pozzol
+ engo
+DESCRIPTION:Giornata di golf solidale con controlli medici gratuiti\, cen
+ a e lotteria per sostenere un reparto ospedaliero. Info: https://www.eve
+ ntbrite.it/e/pink-charity-day-golf-cup-dinner-tickets-2006826899278 (via
+  @radarcremona)
+URL:https://www.eventbrite.it/e/pink-charity-day-golf-cup-dinner-tickets-
+ 2006826899278
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1923@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:LA MASCHERA DI PIPPO
+LOCATION:Teatro Zero Negativo\, Via Tre Bocche\, Bedizzole
+DESCRIPTION:Spettacolo teatrale pensato per i più piccoli e per le famig
+ lie\, da vedere insieme. Info: https://www.eventbrite.it/e/la-maschera-d
+ i-pippo-tickets-2003479402826 (via @radarcremona)
+URL:https://www.eventbrite.it/e/la-maschera-di-pippo-tickets-200347940282
+ 6
+END:VEVENT
+END:VCALENDAR

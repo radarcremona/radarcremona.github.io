@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3473@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Speed Date Brescia - Vincenzo Capuano - nowmeet
+LOCATION:Pizzeria Vincenzo Capuano Brescia\, 7 Piazzale Cremona\, Brescia
+DESCRIPTION:Serata a Brescia organizzata per conoscere persone nuove con 
+ incontri rapidi tra i partecipanti. Info: https://allevents.in/brescia/s
+ peed-date-brescia-vincenzo-capuano-nowmeet/100002007704194291 (via @rada
+ rcremona)
+URL:https://allevents.in/brescia/speed-date-brescia-vincenzo-capuano-nowm
+ eet/100002007704194291
+END:VEVENT
+END:VCALENDAR

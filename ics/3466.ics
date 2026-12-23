@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3466@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270107
+SUMMARY:Presepio Vivente a Ome
+LOCATION:Ome\, Piazza Aldo Moro\, Ome
+DESCRIPTION:Rappresentazione natalizia itinerante con figuranti che sale 
+ a piedi verso il colle\, a partecipazione gratuita. Info: https://sagram
+ ap.com/evento/presepio-vivente-a-ome (via @radarcremona)
+URL:https://sagramap.com/evento/presepio-vivente-a-ome
+END:VEVENT
+END:VCALENDAR

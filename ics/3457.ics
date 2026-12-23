@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3457@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SHARYBAND al "KIOSKO"\, via dei Pisoni - Piacenza
+LOCATION:Kiosko piacenza\, Via dei Pisoni\, Piacenza
+DESCRIPTION:Serata di musica dal vivo con repertorio anni Ottanta\, Novan
+ ta e Duemila in un locale piacentino. Info: https://allevents.in/piacenz
+ a/sharyband-al-kiosko-via-dei-pisoni-piacenza/200031351915837 (via @rada
+ rcremona)
+URL:https://allevents.in/piacenza/sharyband-al-kiosko-via-dei-pisoni-piac
+ enza/200031351915837
+END:VEVENT
+END:VCALENDAR

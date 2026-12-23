@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2423@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TONY PIRATA - MASCARA
+LOCATION:Mascara\, Viale della Favorita\, Mantova
+DESCRIPTION:Concerto dal vivo di un artista musicale\, dedicato agli appa
+ ssionati del suo repertorio. Info: https://allevents.in/mantova/tony-pir
+ ata-mascara/200031148415905 (via @radarcremona)
+URL:https://allevents.in/mantova/tony-pirata-mascara/200031148415905
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3455@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Le strade del gusto della bellezza e del gioco Cremona - FESTA DE
+ I SALDI
+LOCATION:Corso Giuseppe Garibaldi\, 26100 Cremona CR\, Italia\, Corso Giu
+ seppe Garibaldi\, Cremona
+DESCRIPTION:Manifestazione cittadina tra negozi del centro\, con proposte
+  di gusto\, bellezza e gioco legate ai saldi. Info: https://allevents.in
+ /cremona/le-strade-del-gusto-della-bellezza-e-del-gioco-cremona-festa-de
+ i-saldi/200031358030713 (via @radarcremona)
+URL:https://allevents.in/cremona/le-strade-del-gusto-della-bellezza-e-del
+ -gioco-cremona-festa-dei-saldi/200031358030713
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3467@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270118
+SUMMARY:Grandioso Presepio storico di Castelcovati
+LOCATION:Castelcovati\, Chiesa di Sant'Alberto\, Castelcovati
+DESCRIPTION:Presepe storico con figure animate\, visitabile gratuitamente
+  in diverse date tra fine dicembre e gennaio. Info: https://sagramap.com
+ /evento/grandioso-presepio-storico-di-castelcovati (via @radarcremona)
+URL:https://sagramap.com/evento/grandioso-presepio-storico-di-castelcovat
+ i
+END:VEVENT
+END:VCALENDAR

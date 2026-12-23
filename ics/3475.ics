@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3475@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Visita alla Reggia di Rivalta: palazzo\, giardino frutteto e gran
+ de parco
+LOCATION:Palazzo Ducale di Rivalta\, 1 Via dei Combattenti\, Reggio Emili
+ a
+DESCRIPTION:Visita guidata a una storica residenza ducale\, con ambienti 
+ interni\, giardino nascosto e area verde. Info: https://www.eventbrite.i
+ t/e/visita-alla-reggia-di-rivalta-palazzo-giardino-frutteto-e-grande-par
+ co-registration-2006389132907 (via @radarcremona)
+URL:https://www.eventbrite.it/e/visita-alla-reggia-di-rivalta-palazzo-gia
+ rdino-frutteto-e-grande-parco-registration-2006389132907
+END:VEVENT
+END:VCALENDAR

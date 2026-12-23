@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3463@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270107
+SUMMARY:Presepe vivente al Castello di Castiglione delle Stiviere
+LOCATION:Castiglione delle Stiviere\, Castello\, Castiglione delle Stivie
+ re
+DESCRIPTION:Rappresentazione della natività con figuranti nel castello\,
+  organizzata da un circolo parrocchiale in tre giornate. Info: https://s
+ agramap.com/evento/presepe-vivente-al-castello-di-castiglione-delle-stiv
+ iere (via @radarcremona)
+URL:https://sagramap.com/evento/presepe-vivente-al-castello-di-castiglion
+ e-delle-stiviere
+END:VEVENT
+END:VCALENDAR

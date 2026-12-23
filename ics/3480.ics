@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3480@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:SheTech Connections Parma // FreelancHER edition
+LOCATION:Caffeina\, 90 Via La Spezia\, Parma
+DESCRIPTION:Incontro di networking a Parma pensato per professioniste e l
+ ibere professioniste del settore tecnologico. Info: https://allevents.in
+ /parma/shetech-connections-parma-freelancher-edition/100002006916218434 
+ (via @radarcremona)
+URL:https://allevents.in/parma/shetech-connections-parma-freelancher-edit
+ ion/100002006916218434
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3464@radarcremona
+DTSTAMP:20261223T072115Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Rogo dla Vecia a Revere
+LOCATION:Borgo Mantovano\, Piazza Castello\, Borgo Mantovano
+DESCRIPTION:Festa popolare dell'Epifania con bancarelle\, cibo di strada\
+ , Befana e grande falò scenografico in piazza. Info: https://sagramap.c
+ om/evento/rogo-dla-vecia-a-revere-borgo-mantovano (via @radarcremona)
+URL:https://sagramap.com/evento/rogo-dla-vecia-a-revere-borgo-mantovano
+END:VEVENT
+END:VCALENDAR
