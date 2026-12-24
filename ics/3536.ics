@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3536@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Barezzi Off - Management del dolore post operatorio - The Hub\, P
+ arma
+LOCATION:Via A. Zerbini 10/E\, 43125 Parma\, Italy\, Via Alfredo Zerbini\
+ , Parma
+DESCRIPTION:Concerto dal vivo di una band abruzzese che presenta il suo n
+ uovo album in un club di Parma. Info: https://allevents.in/parma/barezzi
+ -off-management-del-dolore-post-operatorio-the-hub-parma/200031364566536
+  (via @radarcremona)
+URL:https://allevents.in/parma/barezzi-off-management-del-dolore-post-ope
+ ratorio-the-hub-parma/200031364566536
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3518@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ITARRAXPERIENCE SOCIAL EDITION - 31 Gennaio 2027
+LOCATION:Mascara\, Mantova
+DESCRIPTION:Incontro sociale di fine gennaio dedicato agli appassionati d
+ i una particolare esperienza\, da vivere in compagnia. Info: https://all
+ events.in/mantova/itarraxperience-social-edition-31-gennaio-2027/2000313
+ 64022922 (via @radarcremona)
+URL:https://allevents.in/mantova/itarraxperience-social-edition-31-gennai
+ o-2027/200031364022922
+END:VEVENT
+END:VCALENDAR

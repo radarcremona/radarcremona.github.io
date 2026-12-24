@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3527@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:AETERNIS - Cena Buffet + One Shot D&D 08/01/27 - INSOMNIA STUDIOS
+  (RE)
+LOCATION:Insomnia Studios\, 5 Via Caduti delle Reggiane\, Reggio Emilia
+DESCRIPTION:Serata a Reggio Emilia con cena a buffet e partita dal vivo d
+ i Dungeons & Dragons. Info: https://www.eventbrite.it/e/biglietti-aetern
+ is-cena-buffet-one-shot-dd-080127-insomnia-studios-re-2007432643074 (via
+  @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-aeternis-cena-buffet-one-shot-d
+ d-080127-insomnia-studios-re-2007432643074
+END:VEVENT
+END:VCALENDAR

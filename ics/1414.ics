@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1414@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TRA MONACI E SPEZIALI: l’Antica Spezieria e il monastero di San
+  Giovanni a Parma\, tra i segreti della Medicina Medievale
+LOCATION:Borgo Pipa\, 1A\, 43121 Parma PR\, Italy\, Davanti l’ingresso 
+ dell’Antica Spezieria\, Parma
+DESCRIPTION:Visita guidata a Parma tra erbe\, rimedi e saperi medici cust
+ oditi da un antico monastero. Info: https://www.eventbrite.it/e/tra-mona
+ ci-e-speziali-lantica-spezieria-e-il-monastero-di-san-giovanni-a-parma-t
+ ra-i-segreti-della-tickets-2004461820263 (via @radarcremona)
+URL:https://www.eventbrite.it/e/tra-monaci-e-speziali-lantica-spezieria-e
+ -il-monastero-di-san-giovanni-a-parma-tra-i-segreti-della-tickets-200446
+ 1820263
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3533@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Rosella e Marco
+LOCATION:Redas\, Viale Marconi\, Parma
+DESCRIPTION:Spettacolo o serata con due protagonisti\, descritta solo dai
+  loro nomi\, senza ulteriori informazioni disponibili. Info: https://all
+ events.in/parma/rosella-e-marco/200031358492340 (via @radarcremona)
+URL:https://allevents.in/parma/rosella-e-marco/200031358492340
+END:VEVENT
+END:VCALENDAR

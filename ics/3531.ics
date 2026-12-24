@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3531@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:STONED MONSTER NIGHT @ Arci CDC Parma
+LOCATION:V.le Mentana\, 31/A\, 43121 Parma\, Italy\, Viale Mentana\, Parm
+ a
+DESCRIPTION:Serata musicale al circolo Arci CDC di Parma dedicata alle so
+ norità più pesanti. Info: https://allevents.in/parma/stoned-monster-ni
+ ght-arci-cdc-parma/200031364587937 (via @radarcremona)
+URL:https://allevents.in/parma/stoned-monster-night-arci-cdc-parma/200031
+ 364587937
+END:VEVENT
+END:VCALENDAR

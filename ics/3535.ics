@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3535@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Vinile e Bollicine: l'aperitivo della vigilia al Gran Caffè dei 
+ Marchesi
+LOCATION:Via Silvio Pellico\, 17/A\, Parma\, Emilia-Romagna\, Via Silvio 
+ Pellico\, Parma
+DESCRIPTION:Aperitivo della vigilia al Gran Caffè dei Marchesi\, con buf
+ fet\, brindisi e musica in vinile. Info: https://allevents.in/parma/vini
+ le-e-bollicine-laperitivo-della-vigilia-al-gran-caffè-dei-marchesi/2000
+ 31364558726 (via @radarcremona)
+URL:https://allevents.in/parma/vinile-e-bollicine-laperitivo-della-vigili
+ a-al-gran-caffè-dei-marchesi/200031364558726
+END:VEVENT
+END:VCALENDAR

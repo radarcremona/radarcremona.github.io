@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3532@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GRUPPO DI LETTURA ONLINE | DEL VECCHIO EDITORE*
+LOCATION:BORGO SANTA BRIGIDA\,  n. 9\, Parma\, Emilia-Romagna\, Borgo San
+ ta Brigida\, Parma
+DESCRIPTION:Incontro di lettura condivisa in rete\, organizzato da una ca
+ sa editrice\, per discutere di libri. Info: https://allevents.in/parma/g
+ ruppo-di-lettura-online-del-vecchio-editore/200031234853011 (via @radarc
+ remona)
+URL:https://allevents.in/parma/gruppo-di-lettura-online-del-vecchio-edito
+ re/200031234853011
+END:VEVENT
+END:VCALENDAR

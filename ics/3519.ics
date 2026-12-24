@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3519@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:STEFANO&ELISA - MASCARA 17/1
+LOCATION:Mascara\, Viale della Favorita\, Mantova
+DESCRIPTION:Pomeriggio e serata di kizomba a Mantova\, con laboratorio di
+  danza urbana\, social e buffet. Info: https://allevents.in/mantova/stef
+ anoandelisa-mascara-17-1/200031364022001 (via @radarcremona)
+URL:https://allevents.in/mantova/stefanoandelisa-mascara-17-1/20003136402
+ 2001
+END:VEVENT
+END:VCALENDAR

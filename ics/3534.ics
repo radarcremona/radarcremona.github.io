@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3534@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Eurosia
+LOCATION:Centro Commerciale Eurosia\, Via Traversetolo\, Parma
+DESCRIPTION:Evento a tema generico legato al nome indicato\, senza ulteri
+ ori dettagli sul tipo di attività. Info: https://allevents.in/parma/eur
+ osia/200031356891336 (via @radarcremona)
+URL:https://allevents.in/parma/eurosia/200031356891336
+END:VEVENT
+END:VCALENDAR

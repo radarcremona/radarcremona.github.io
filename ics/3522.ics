@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3522@radarcremona
+DTSTAMP:20261224T072054Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Auguri di Natale
+LOCATION:Ponte di Legno\, Piazza Paolo VI\, Ponte di Legno
+DESCRIPTION:Messa in parrocchia seguita da un momento di festa con dolci 
+ e bevande calde. Info: https://sagramap.com/evento/auguri-di-natale-pont
+ e-di-legno (via @radarcremona)
+URL:https://sagramap.com/evento/auguri-di-natale-ponte-di-legno
+END:VEVENT
+END:VCALENDAR
