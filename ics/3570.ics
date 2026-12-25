@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3570@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Discover Parma’s treasures with a scavenger hunt by World City 
+ Trail!
+LOCATION:Parco Ducale\, 3 Largo Luca Ganzi\, Parma
+DESCRIPTION:Caccia al tesoro all'aperto per esplorare Parma risolvendo en
+ igmi tra monumenti e angoli nascosti. Info: https://www.eventbrite.sg/e/
+ discover-parmas-treasures-with-a-scavenger-hunt-by-world-city-trail-tick
+ ets-2001512488733 (via @radarcremona)
+URL:https://www.eventbrite.sg/e/discover-parmas-treasures-with-a-scavenge
+ r-hunt-by-world-city-trail-tickets-2001512488733
+END:VEVENT
+END:VCALENDAR

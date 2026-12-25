@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3573@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Profumo di Romagna
+LOCATION:Redas\, Viale Marconi\, Parma
+DESCRIPTION:Evento a tema romagnolo\, dedicato probabilmente a sapori e t
+ radizioni di quella terra. Info: https://allevents.in/parma/profumo-di-r
+ omagna/200031371239054 (via @radarcremona)
+URL:https://allevents.in/parma/profumo-di-romagna/200031371239054
+END:VEVENT
+END:VCALENDAR

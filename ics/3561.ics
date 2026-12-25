@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3561@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:FARGO di Joel ed Ethan Coen | V.O. SOTT ITA
+LOCATION:Cinema FILO\, Piazza Filodrammatici 4\, Cremona
+DESCRIPTION:Proiezione del film dei fratelli Coen\, un thriller nero ambi
+ entato tra le nevi americane\, in lingua originale. Info: https://alleve
+ nts.in/cremona/fargo-di-joel-ed-ethan-coen-vo-sott-ita/200031371716148 (
+ via @radarcremona)
+URL:https://allevents.in/cremona/fargo-di-joel-ed-ethan-coen-vo-sott-ita/
+ 200031371716148
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3566@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270112
+SUMMARY:MILONGA ALMA REGINA "SAN POLO" tdj El Pablo
+LOCATION:Acli San Polo\, via Cimabue 271\, Brescia
+DESCRIPTION:Serata di tango argentino con musica selezionata da un dj\, p
+ er ballare in compagnia. Info: https://allevents.in/brescia/milonga-alma
+ -regina-san-polo-tdj-el-pablo/200031371371540 (via @radarcremona)
+URL:https://allevents.in/brescia/milonga-alma-regina-san-polo-tdj-el-pabl
+ o/200031371371540
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3560@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Diego Basso Plays Queen | Cremona
+LOCATION:Gran Teatro Infinity1\, Piazza Ennio Zelioli Lanzini\, Cremona
+DESCRIPTION:Spettacolo omaggio ai Queen che unisce orchestra sinfonica\, 
+ cantanti e i brani più amati della band. Info: https://allevents.in/cre
+ mona/diego-basso-plays-queen-cremona/200031371896041 (via @radarcremona)
+URL:https://allevents.in/cremona/diego-basso-plays-queen-cremona/20003137
+ 1896041
+END:VEVENT
+END:VCALENDAR

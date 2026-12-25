@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3569@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Orizzonti Oscuri — Darkwave Night
+LOCATION:Carmen Town\, Via Fratelli Bandiera\, Brescia
+DESCRIPTION:Notte di musica dal vivo con gruppi darkwave e synth pop in u
+ n club bresciano. Info: https://allevents.in/brescia/orizzonti-oscuri-da
+ rkwave-night/200031371815630 (via @radarcremona)
+URL:https://allevents.in/brescia/orizzonti-oscuri-darkwave-night/20003137
+ 1815630
+END:VEVENT
+END:VCALENDAR

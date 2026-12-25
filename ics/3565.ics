@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3565@radarcremona
+DTSTAMP:20261225T072049Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:CAPODANNO IN PIGIAMA - per non prendere tutto troppo seriamente!!
+LOCATION:P.le Spedali Civili 42 - uscita metro OSPEDALE\, 25100 Brescia\,
+  Italy\, Parrocchia S.S. Trinità - Brescia\, Brescia
+DESCRIPTION:Serata di fine anno informale e giocosa\, pensata per salutar
+ e il nuovo anno con leggerezza. Info: https://allevents.in/brescia/capod
+ anno-in-pigiama-per-non-prendere-tutto-troppo-seriamente/200031354043329
+  (via @radarcremona)
+URL:https://allevents.in/brescia/capodanno-in-pigiama-per-non-prendere-tu
+ tto-troppo-seriamente/200031354043329
+END:VEVENT
+END:VCALENDAR
