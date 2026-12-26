@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3281@radarcremona
+DTSTAMP:20261226T072053Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Galentine's Day 2027 Networking Aperitivo by WEAPN
+LOCATION:VITA &amp\; VITA PRIVÈ BRESCIA\, 21 Piazzale Arnaldo\, Brescia
+DESCRIPTION:Serata di networking con aperitivo pensata per conoscere nuov
+ e persone e creare contatti in un clima informale. Info: https://alleven
+ ts.in/brescia/galentines-day-2027-networking-aperitivo-by-weapn/10000200
+ 6917078005 (via @radarcremona)
+URL:https://allevents.in/brescia/galentines-day-2027-networking-aperitivo
+ -by-weapn/100002006917078005
+END:VEVENT
+END:VCALENDAR

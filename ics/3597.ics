@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3597@radarcremona
+DTSTAMP:20261226T072053Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:CAPODANNO PIAZZA CAVALLI - PIACENZA
+LOCATION:Piazza dei Cavalli\, 29121 Piacenza PC\, Italia\, Piacenza
+DESCRIPTION:Festa di fine anno in piazza con musica dal vivo\, dj set e b
+ rindisi a ingresso libero. Info: https://allevents.in/piacenza/capodanno
+ -piazza-cavalli-piacenza/200031377456426 (via @radarcremona)
+URL:https://allevents.in/piacenza/capodanno-piazza-cavalli-piacenza/20003
+ 1377456426
+END:VEVENT
+END:VCALENDAR

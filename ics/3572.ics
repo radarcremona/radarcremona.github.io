@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3572@radarcremona
-DTSTAMP:20261225T072049Z
+DTSTAMP:20261226T072053Z
 DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270123
 SUMMARY:LEI\, Ritratti di donne\, da Van Gogh a Modigliani e oltre
 LOCATION:Palazzo del Governatore\, 19 Piazza Giuseppe Garibaldi\, Parma
 DESCRIPTION:Esposizione dedicata ai ritratti femminili di grandi artisti\

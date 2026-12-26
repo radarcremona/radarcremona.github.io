@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-592@radarcremona
+DTSTAMP:20261226T072053Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:LAURA MARZADORI | GIOELE DIX | I SOLISTI DI PAVIA
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Concerto al Teatro Ponchielli in cui musica e racconto si int
+ recciano\, con un'orchestra da camera e un attore. Info: https://www.tea
+ troponchielli.it/spettacolo/laura-marzadori-gioele-dix-i-solisti-di-pavi
+ a/ (via @radarcremona)
+URL:https://www.teatroponchielli.it/spettacolo/laura-marzadori-gioele-dix
+ -i-solisti-di-pavia/
+END:VEVENT
+END:VCALENDAR

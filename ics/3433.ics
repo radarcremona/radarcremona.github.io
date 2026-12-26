@@ -4,9 +4,9 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3433@radarcremona
-DTSTAMP:20261225T072049Z
+DTSTAMP:20261226T072053Z
 DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270301
 SUMMARY:Domenica Insieme
 LOCATION:Centro Culturale Mavarta\, via Piave 2\, Parma
 DESCRIPTION:Appuntamento domenicale pensato per stare in compagnia\, con 

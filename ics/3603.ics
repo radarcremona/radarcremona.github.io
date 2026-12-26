@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3603@radarcremona
+DTSTAMP:20261226T072053Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:LA CHIESA E I CHIOSTRI DI SAN GIUSEPPE - STORIA E SEGRETI
+LOCATION:Chiesa di San Giuseppe\, 5 Vicolo San Giuseppe\, Brescia
+DESCRIPTION:Visita guidata in presenza per scoprire la storia e gli aspet
+ ti meno noti di una chiesa e dei suoi chiostri. Info: https://www.eventb
+ rite.it/e/biglietti-la-chiesa-e-i-chiostri-di-san-giuseppe-storia-e-segr
+ eti-2007782666002 (via @radarcremona)
+URL:https://www.eventbrite.it/e/biglietti-la-chiesa-e-i-chiostri-di-san-g
+ iuseppe-storia-e-segreti-2007782666002
+END:VEVENT
+END:VCALENDAR

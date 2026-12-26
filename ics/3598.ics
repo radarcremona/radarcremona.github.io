@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3598@radarcremona
+DTSTAMP:20261226T072053Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Memories (Mondo Blu Original Sound)
+LOCATION:Cine Fox\, piazza della Rocca Caorso\, Cinefox Caorso\, Piacenza
+DESCRIPTION:Serata danzante con dj set in un cinema di Caorso\, dedicata 
+ alla musica del Mondo Blu. Info: https://allevents.in/piacenza/memories-
+ mondo-blu-original-sound/200031377516508 (via @radarcremona)
+URL:https://allevents.in/piacenza/memories-mondo-blu-original-sound/20003
+ 1377516508
+END:VEVENT
+END:VCALENDAR
