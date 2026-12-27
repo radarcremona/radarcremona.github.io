@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3629@radarcremona
+DTSTAMP:20261227T072120Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270221
+SUMMARY:Candlelight: Coldplay vs Imagine Dragons a Brescia - Biglietti
+LOCATION:Auditorium Santa Giulia\, Via Giovanni Piamarta\, 4\, Brescia\, 
+ 25121\, Brescia\, IT\, Via Giovanni Piamarta\, Brescia
+DESCRIPTION:Concerto a lume di candela all'Auditorium Santa Giulia con ri
+ letture dal vivo di brani di due celebri band. Info: https://allevents.i
+ n/brescia/candlelight-coldplay-vs-imagine-dragons-a-brescia-biglietti/20
+ 0031381182627 (via @radarcremona)
+URL:https://allevents.in/brescia/candlelight-coldplay-vs-imagine-dragons-
+ a-brescia-biglietti/200031381182627
+END:VEVENT
+END:VCALENDAR

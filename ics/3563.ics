@@ -4,15 +4,16 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3563@radarcremona
-DTSTAMP:20261226T072053Z
+DTSTAMP:20261227T072120Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:CONCERTO NATALIZIO d'ARPA a LUME di CANDELA a CASA MORESCHI\, MAN
  TOVA
 LOCATION:Mantova città d'arte e di cultura\, Via Roma\, Mantova
-DESCRIPTION:Info: https://allevents.in/mantova/concerto-natalizio-darpa-a
- -lume-di-candela-a-casa-moreschi-mantova/200031372545303 (via @radarcrem
- ona)
+DESCRIPTION:Concerto natalizio per arpa\, illuminato dalle candele\, in u
+ na dimora storica di Mantova. Info: https://allevents.in/mantova/concert
+ o-natalizio-darpa-a-lume-di-candela-a-casa-moreschi-mantova/200031372545
+ 303 (via @radarcremona)
 URL:https://allevents.in/mantova/concerto-natalizio-darpa-a-lume-di-cande
  la-a-casa-moreschi-mantova/200031372545303
 END:VEVENT

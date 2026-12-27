@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3633@radarcremona
+DTSTAMP:20261227T072120Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Matteo Ramon Arevalos & Chiara Zenzani live
+LOCATION:via Piave 2\, 42049 Sant'Ilario d'Enza\, Italy\, Via Piave\, Par
+ ma
+DESCRIPTION:Concerto dal vivo che vede protagonisti due musicisti insieme
+  sul palco. Info: https://allevents.in/parma/matteo-ramon-arevalos-and-c
+ hiara-zenzani-live/200031382050942 (via @radarcremona)
+URL:https://allevents.in/parma/matteo-ramon-arevalos-and-chiara-zenzani-l
+ ive/200031382050942
+END:VEVENT
+END:VCALENDAR

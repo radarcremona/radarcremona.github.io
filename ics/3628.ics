@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3628@radarcremona
+DTSTAMP:20261227T072120Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Brescia Esoterica: Simboli\, Luoghi Segreti e Misteri Nascosti
+LOCATION:P.za del Foro\, 7\, 25121 Brescia BS\, Italia\, Davanti civico 7
+ \, Brescia
+DESCRIPTION:Passeggiata guidata nel centro di Brescia per scoprire simbol
+ i\, luoghi nascosti e il lato più misterioso della città. Info: https:
+ //www.eventbrite.it/e/brescia-esoterica-simboli-luoghi-segreti-e-misteri
+ -nascosti-tickets-2004514721492 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brescia-esoterica-simboli-luoghi-segreti-
+ e-misteri-nascosti-tickets-2004514721492
+END:VEVENT
+END:VCALENDAR

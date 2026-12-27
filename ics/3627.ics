@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3627@radarcremona
+DTSTAMP:20261227T072120Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:LEGENDS vs HARDCORE MANIAC
+LOCATION:LIV music hall Mantova\, Via Cisa 23\, Mantova
+DESCRIPTION:Serata di musica hardcore in discoteca a Mantova\, con più a
+ rtisti in console e programma notturno. Info: https://allevents.in/manto
+ va/legends-vs-hardcore-maniac/200031378232932 (via @radarcremona)
+URL:https://allevents.in/mantova/legends-vs-hardcore-maniac/2000313782329
+ 32
+END:VEVENT
+END:VCALENDAR

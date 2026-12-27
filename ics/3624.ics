@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3624@radarcremona
+DTSTAMP:20261227T072120Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Le Ombre di Castell’Arquato Delitti\, Leggende e Spettri Mediev
+ ali
+LOCATION:Piazza Europa\, 29014 Castell'Arquato PC\, Italia\, Davanti ingr
+ esso Scuola\, Castell'Arquato
+DESCRIPTION:Visita serale in un borgo medievale piacentino tra processi\,
+  leggende e misteri legati alla sua storia più oscura. Info: https://ww
+ w.eventbrite.co.uk/e/le-ombre-di-castellarquato-delitti-leggende-e-spett
+ ri-medievali-tickets-2004295839811 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/le-ombre-di-castellarquato-delitti-leg
+ gende-e-spettri-medievali-tickets-2004295839811
+END:VEVENT
+END:VCALENDAR
