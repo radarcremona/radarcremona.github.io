@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3656@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:WE LOVE 2000PARTY BRESCIA @LATTE+ Sabato 16 Gennaio! Gadget Omagg
+ io per tutti!
+LOCATION:Lattepiulive\, Via Giuseppe Di Vittorio\, Brescia
+DESCRIPTION:Festa a tema anni Duemila a Brescia\, con musica da ballare e
+  gadget in omaggio per tutti. Info: https://allevents.in/brescia/we-love
+ -2000party-brescia-latte-sabato-16-gennaio-gadget-omaggio-per-tutti/2000
+ 31386070011 (via @radarcremona)
+URL:https://allevents.in/brescia/we-love-2000party-brescia-latte-sabato-1
+ 6-gennaio-gadget-omaggio-per-tutti/200031386070011
+END:VEVENT
+END:VCALENDAR

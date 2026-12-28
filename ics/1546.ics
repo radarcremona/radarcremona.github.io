@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1546@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ERO
+LOCATION:Teatro Zero Negativo\, Via Tre Bocche\, Bedizzole
+DESCRIPTION:Spettacolo teatrale che affronta il tema della crescita e del
+  desiderio di diventare adulti. Info: https://www.eventbrite.it/e/ero-ti
+ ckets-2004043329546 (via @radarcremona)
+URL:https://www.eventbrite.it/e/ero-tickets-2004043329546
+END:VEVENT
+END:VCALENDAR

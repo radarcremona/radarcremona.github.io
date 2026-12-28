@@ -4,15 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3478@radarcremona
-DTSTAMP:20261227T072120Z
+DTSTAMP:20261228T072044Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Drink & Draw Parma - Luci del Borgo
 LOCATION:Borgo Montassù\, 8\, 8 Borgo Montassù\, Parma
 DESCRIPTION:Serata informale in cui si disegna insieme bevendo qualcosa\,
-  aperta a chi ama creare. Info: https://allevents.in/parma/drink-and-dra
- w-parma-luci-del-borgo/100002007705953553 (via @radarcremona)
-URL:https://allevents.in/parma/drink-and-draw-parma-luci-del-borgo/100002
+  aperta a chi ama creare. Info: https://www.eventbrite.it/e/drink-draw-p
+ arma-luci-del-borgo-tickets-2007705953553 (via @radarcremona)
+URL:https://www.eventbrite.it/e/drink-draw-parma-luci-del-borgo-tickets-2
  007705953553
 END:VEVENT
 END:VCALENDAR

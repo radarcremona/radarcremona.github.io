@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3664@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Visita al Cimitero monumentale della Villetta di Parma tra Curios
+ ità\, Segreti e Stoire Noire
+LOCATION:Viale della Villetta\, 29\, 43125 Parma PR\, Italia\, Davanti al
+ l'ingresso del Cimitero Monumentale\, Parma
+DESCRIPTION:Visita guidata al cimitero monumentale di Parma\, tra storie 
+ di personaggi illustri\, curiosità e racconti di cronaca nera. Info: ht
+ tps://allevents.in/parma/visita-al-cimitero-monumentale-della-villetta-d
+ i-parma-tra-curiosità-segreti-e-stoire-noire/100002000964395371 (via @r
+ adarcremona)
+URL:https://allevents.in/parma/visita-al-cimitero-monumentale-della-ville
+ tta-di-parma-tra-curiosità-segreti-e-stoire-noire/100002000964395371
+END:VEVENT
+END:VCALENDAR

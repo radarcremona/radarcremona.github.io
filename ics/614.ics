@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-614@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:IL BERRETTO A SONAGLI
+LOCATION:Teatro Amilcare Ponchielli\, Corso Vittorio Emanuele II 52\, Cre
+ mona
+DESCRIPTION:Silvio Orlando interpreta il testo di Pirandello al Teatro Po
+ nchielli di Cremona\, in una serata di prosa. Info: https://www.teatropo
+ nchielli.it/spettacolo/il-berretto-a-sonagli-orlando-2027/ (via @radarcr
+ emona)
+URL:https://www.teatroponchielli.it/spettacolo/il-berretto-a-sonagli-orla
+ ndo-2027/
+END:VEVENT
+END:VCALENDAR

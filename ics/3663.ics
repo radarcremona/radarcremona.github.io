@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3663@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Parma BlaBla Dinner - Every month - Recurrent event - Registratio
+ n on website
+LOCATION:Parme\, Borgo Collegio Maria Luigia\, Parma
+DESCRIPTION:Cena a Parma pensata per conoscere nuove persone\, con appunt
+ amento ricorrente e iscrizione tramite sito. Info: https://allevents.in/
+ parma/parma-blabla-dinner-every-month-recurrent-event-registration-on-we
+ bsite/200031266328107 (via @radarcremona)
+URL:https://allevents.in/parma/parma-blabla-dinner-every-month-recurrent-
+ event-registration-on-website/200031266328107
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3658@radarcremona
+DTSTAMP:20261228T072044Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:La Parma Noire: un tour nella cronaca nera del passato
+LOCATION:Piazza Giuseppe Garibaldi\, 43121 Parma PR\, Italia\, Davanti al
+  monumento di G. Garibaldi\, Parma
+DESCRIPTION:Visita guidata a piedi nel centro di Parma sulle tracce di fa
+ tti tragici e misteriosi del passato. Info: https://www.eventbrite.co.uk
+ /e/la-parma-noire-un-tour-nella-cronaca-nera-del-passato-tickets-2004099
+ 394237 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/la-parma-noire-un-tour-nella-cronaca-n
+ era-del-passato-tickets-2004099394237
+END:VEVENT
+END:VCALENDAR
