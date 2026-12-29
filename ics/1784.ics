@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1784@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Candlelight: Disney Journeys
+LOCATION:Teatro al Parco\, Parco Ducale\, Parma
+DESCRIPTION:Concerto a lume di candela con colonne sonore e melodie tratt
+ e dai film Disney. Info: https://allevents.in/parma/candlelight-disney-j
+ ourneys/2700031044500656 (via @radarcremona)
+URL:https://allevents.in/parma/candlelight-disney-journeys/27000310445006
+ 56
+END:VEVENT
+END:VCALENDAR

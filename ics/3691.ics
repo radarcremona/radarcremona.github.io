@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3691@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Mantova Esoterica e Astrologica: dalle stelle alle paure medieval
+ i tra simboli e antiche superstizioni
+LOCATION:Piazza Sordello\, 23\, 46100 Mantova MN\, Italy\, Davanti Casa d
+ el Rigoletto a Mantova\, Mantova
+DESCRIPTION:Passeggiata guidata a Mantova alla scoperta di astrologia\, s
+ imboli e superstizioni nella vita della corte dei Gonzaga. Info: https:/
+ /www.eventbrite.it/e/mantova-esoterica-e-astrologica-dalle-stelle-alle-p
+ aure-medievali-tra-simboli-e-antiche-tickets-2007874326160 (via @radarcr
+ emona)
+URL:https://www.eventbrite.it/e/mantova-esoterica-e-astrologica-dalle-ste
+ lle-alle-paure-medievali-tra-simboli-e-antiche-tickets-2007874326160
+END:VEVENT
+END:VCALENDAR

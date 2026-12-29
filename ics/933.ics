@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-933@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Candlelight: Lucio Dalla e altri cantautori italiani | Parma
+LOCATION:Teatro al Parco\, Parco Ducale\, 1\, Parma// 43125\, Parco Ducal
+ e\, Parma
+DESCRIPTION:A Parma\, concerto a lume di candela con brani di Lucio Dalla
+  e di altri cantautori italiani. Info: https://allevents.in/parma/candle
+ light-lucio-dalla-e-altri-cantautori-italiani-parma/200030881565000 (via
+  @radarcremona)
+URL:https://allevents.in/parma/candlelight-lucio-dalla-e-altri-cantautori
+ -italiani-parma/200030881565000
+END:VEVENT
+END:VCALENDAR

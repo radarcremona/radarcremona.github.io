@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3694@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:MONICA CALCAGNI - STORIE DI DONNE
+LOCATION:BRESCIA TEATRO SANTA GIULIA\, Via Giuseppe Tovini\, Brescia
+DESCRIPTION:Spettacolo teatrale dedicato a racconti e vicende femminili\,
+  portato in scena da Monica Calcagni. Info: https://allevents.in/brescia
+ /monica-calcagni-storie-di-donne/200031387586942 (via @radarcremona)
+URL:https://allevents.in/brescia/monica-calcagni-storie-di-donne/20003138
+ 7586942
+END:VEVENT
+END:VCALENDAR

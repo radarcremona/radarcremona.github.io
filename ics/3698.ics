@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3698@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:The Music of Hans Zimmer - Lords of the Sound
+LOCATION:Auditorium Niccolò Paganini\, Parma
+DESCRIPTION:Concerto sinfonico all'Auditorium Paganini di Parma\, in omag
+ gio alle colonne sonore di Hans Zimmer. Info: https://allevents.in/parma
+ /the-music-of-hans-zimmer-lords-of-the-sound/200031340560918 (via @radar
+ cremona)
+URL:https://allevents.in/parma/the-music-of-hans-zimmer-lords-of-the-soun
+ d/200031340560918
+END:VEVENT
+END:VCALENDAR

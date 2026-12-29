@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3692@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:I misteri di Polirone: tra streghe\, eretici\, inquisitori e segr
+ eti dei monaci
+LOCATION:Piazza Matilde di Canossa\, 7\, 46027 San Benedetto Po MN\, Ital
+ y\, Infopoint San benedetto Po\, San Benedetto Po
+DESCRIPTION:Visita guidata all'Abbazia di Polirone a San Benedetto Po\, t
+ ra storie di monaci\, inquisitori e donne accusate di stregoneria. Info:
+  https://www.eventbrite.it/e/i-misteri-di-polirone-tra-streghe-eretici-i
+ nquisitori-e-segreti-dei-monaci-tickets-2007873997176 (via @radarcremona
+ )
+URL:https://www.eventbrite.it/e/i-misteri-di-polirone-tra-streghe-eretici
+ -inquisitori-e-segreti-dei-monaci-tickets-2007873997176
+END:VEVENT
+END:VCALENDAR

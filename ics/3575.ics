@@ -4,15 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3575@radarcremona
-DTSTAMP:20261228T072044Z
+DTSTAMP:20261229T072118Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:CARAVAGGIO E LA LUCE DEL SEICENTO
 LOCATION:Palazzo Tarasconi\, 37 Strada Luigi Carlo Farini\, Parma
 DESCRIPTION:Percorso dedicato al grande pittore e al modo in cui rivoluzi
- onò la resa della luce. Info: https://allevents.in/parma/caravaggio-e-l
- a-luce-del-seicento/100002007868866831 (via @radarcremona)
-URL:https://allevents.in/parma/caravaggio-e-la-luce-del-seicento/10000200
- 7868866831
+ onò la resa della luce. Info: https://www.eventbrite.it/e/caravaggio-e-
+ la-luce-del-seicento-tickets-2007868815678 (via @radarcremona)
+URL:https://www.eventbrite.it/e/caravaggio-e-la-luce-del-seicento-tickets
+ -2007868815678
 END:VEVENT
 END:VCALENDAR

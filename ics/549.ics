@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-549@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Candlelight: Tributo a Michael Jackson
+LOCATION:Teatro al Parco\, Parco Ducale\, Parma
+DESCRIPTION:Concerto a lume di candela con musiche ispirate al repertorio
+  di Michael Jackson. Info: https://allevents.in/parma/candlelight-tribut
+ o-a-michael-jackson/2700030836511215 (via @radarcremona)
+URL:https://allevents.in/parma/candlelight-tributo-a-michael-jackson/2700
+ 030836511215
+END:VEVENT
+END:VCALENDAR

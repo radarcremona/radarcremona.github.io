@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3693@radarcremona
+DTSTAMP:20261229T072118Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bailamos • Vanità Club • Mantova
+LOCATION:Vanità Club\, viale della favorita 17\, Mantova
+DESCRIPTION:Serata di musica e ballo al Vanità Club di Mantova. Info: ht
+ tps://allevents.in/mantova/bailamos-•-vanità-club-•-mantova/2000313
+ 94465544 (via @radarcremona)
+URL:https://allevents.in/mantova/bailamos-•-vanità-club-•-mantova/20
+ 0031394465544
+END:VEVENT
+END:VCALENDAR
