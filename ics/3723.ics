@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3723@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ghost Tour di Pisogne: Streghe\, Delitti e Misteri sul Lago
+LOCATION:Ingresso Viale Girolamo Romanino\, 25055 Pisogne BS\, Italy\, Pr
+ esso centro del parcheggio\, Pisogne
+DESCRIPTION:Passeggiata serale guidata tra i vicoli di Pisogne\, alla sco
+ perta di storie di streghe e misteri. Info: https://www.eventbrite.it/e/
+ ghost-tour-di-pisogne-streghe-delitti-e-misteri-sul-lago-tickets-2005109
+ 014037 (via @radarcremona)
+URL:https://www.eventbrite.it/e/ghost-tour-di-pisogne-streghe-delitti-e-m
+ isteri-sul-lago-tickets-2005109014037
+END:VEVENT
+END:VCALENDAR

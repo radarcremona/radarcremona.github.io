@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3720@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270107
+SUMMARY:Mostra 100 Presepi e Presepe Meccanico di Lonato del Garda
+LOCATION:Lonato del Garda\, Chiesa di Sant'Antonio Abate\, Lonato del Gar
+ da
+DESCRIPTION:Esposizione natalizia in una chiesa del Garda con cento prese
+ pi e un presepe meccanico\, aperta in sette giornate. Info: https://sagr
+ amap.com/evento/mostra-100-presepi-e-presepe-meccanico-di-lonato-del-gar
+ da (via @radarcremona)
+URL:https://sagramap.com/evento/mostra-100-presepi-e-presepe-meccanico-di
+ -lonato-del-garda
+END:VEVENT
+END:VCALENDAR

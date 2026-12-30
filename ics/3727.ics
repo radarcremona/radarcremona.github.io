@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3727@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:LEI\, Ritratti di donne\, da Van Gogh a Modigliani e oltre
+LOCATION:Palazzo del Governatore\, 19 Piazza Giuseppe Garibaldi\, Parma
+DESCRIPTION:Mostra dedicata ai ritratti di donne dipinti da grandi maestr
+ i tra Ottocento e Novecento. Info: https://www.eventbrite.it/e/lei-ritra
+ tti-di-donne-da-van-gogh-a-modigliani-e-oltre-tickets-2007868753492 (via
+  @radarcremona)
+URL:https://www.eventbrite.it/e/lei-ritratti-di-donne-da-van-gogh-a-modig
+ liani-e-oltre-tickets-2007868753492
+END:VEVENT
+END:VCALENDAR

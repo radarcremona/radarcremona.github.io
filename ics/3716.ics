@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3716@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270107
+SUMMARY:Presepe Vivente di Grazie di Curtatone
+LOCATION:Curtatone\, Sagrato del Santuario della Beata Vergine Maria dell
+ e Grazie\, Curtatone
+DESCRIPTION:Rappresentazione natalizia all'aperto davanti al Santuario\, 
+ in tre date\, con una tradizione speciale il giorno dell'Epifania. Info:
+  https://sagramap.com/evento/presepe-vivente-di-grazie-di-curtatone (via
+  @radarcremona)
+URL:https://sagramap.com/evento/presepe-vivente-di-grazie-di-curtatone
+END:VEVENT
+END:VCALENDAR

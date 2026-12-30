@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3722@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270118
+SUMMARY:Presepio in Mostra al Monastero di San Pietro in Lamosa
+LOCATION:Provaglio d'Iseo\, Monastero di San Pietro in Lamosa\, Provaglio
+  d'Iseo
+DESCRIPTION:Grande presepe meccanico esposto in un monastero di Provaglio
+  d'Iseo\, visitabile gratuitamente fino al 17 gennaio 2027. Info: https:
+ //sagramap.com/evento/presepio-in-mostra-al-monastero-di-san-pietro-in-l
+ amosa-provaglio-diseo (via @radarcremona)
+URL:https://sagramap.com/evento/presepio-in-mostra-al-monastero-di-san-pi
+ etro-in-lamosa-provaglio-diseo
+END:VEVENT
+END:VCALENDAR

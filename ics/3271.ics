@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3271@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Capsule Wardrobe — In Studio con Giada · Il corso completo in 
+ una giornata
+LOCATION:Corso G.Garibaldi\, 13\, 13 Corso G.Garibaldi\, Piacenza
+DESCRIPTION:Corso intensivo di una giornata sul guardaroba essenziale\, t
+ enuto dal vivo in uno studio a Piacenza. Info: https://www.eventbrite.it
+ /e/capsule-wardrobe-in-studio-con-giada-il-corso-completo-in-una-giornat
+ a-tickets-2006673038075 (via @radarcremona)
+URL:https://www.eventbrite.it/e/capsule-wardrobe-in-studio-con-giada-il-c
+ orso-completo-in-una-giornata-tickets-2006673038075
+END:VEVENT
+END:VCALENDAR

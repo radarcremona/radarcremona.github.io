@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-1924@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:San Valentino a Brescia: Amori Possibili\, Impossibili e Proibiti
+LOCATION:Via dei Musei\, 81 b\, 25121 Brescia BS\, Italia\, Ingresso muse
+ o di Santa Giulia\, Brescia
+DESCRIPTION:Visita guidata a tema San Valentino tra racconti e leggende d
+ i storie sentimentali del passato bresciano. Info: https://www.eventbrit
+ e.it/e/san-valentino-a-brescia-amori-possibili-impossibili-e-proibiti-ti
+ ckets-2004309069381 (via @radarcremona)
+URL:https://www.eventbrite.it/e/san-valentino-a-brescia-amori-possibili-i
+ mpossibili-e-proibiti-tickets-2004309069381
+END:VEVENT
+END:VCALENDAR

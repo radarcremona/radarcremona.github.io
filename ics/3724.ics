@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3724@radarcremona
+DTSTAMP:20261230T072114Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Mister X @ Seconda Classe
+LOCATION:Seconda Classe\, Via Carlo Zima 9/A\, Brescia
+DESCRIPTION:Concerto dal vivo di Mister X nel locale Seconda Classe. Info
+ : https://allevents.in/brescia/mister-x-seconda-classe/200031393947751 (
+ via @radarcremona)
+URL:https://allevents.in/brescia/mister-x-seconda-classe/200031393947751
+END:VEVENT
+END:VCALENDAR

@@ -4,16 +4,17 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3650@radarcremona
-DTSTAMP:20261229T072118Z
+DTSTAMP:20261230T072114Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Calendario Dimore Storiche Cremonesi - Estate Autunno Inverno 202
  6
 LOCATION:Piazza del Comune\, 5\, 26100 Cremona\, Italy\, Piazza del Comun
  e\, Cremona
-DESCRIPTION:Info: https://allevents.in/cremona/calendario-dimore-storiche
- -cremonesi-estate-autunno-inverno-2026/200031385776624 (via @radarcremon
- a)
+DESCRIPTION:Programma di visite guidate che apre al pubblico palazzi e ca
+ stelli storici del territorio cremonese durante l'anno. Info: https://al
+ levents.in/cremona/calendario-dimore-storiche-cremonesi-estate-autunno-i
+ nverno-2026/200031385776624 (via @radarcremona)
 URL:https://allevents.in/cremona/calendario-dimore-storiche-cremonesi-est
  ate-autunno-inverno-2026/200031385776624
 END:VEVENT
