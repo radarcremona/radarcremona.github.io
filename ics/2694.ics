@@ -4,15 +4,14 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-2694@radarcremona
-DTSTAMP:20261230T072114Z
+DTSTAMP:20261231T072047Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:MACCIO CAPATONDA | “Speciale Capodanno"
-LOCATION:Teatro Clerici\, Brescia
+SUMMARY:Festa di Capodanno a Salò
+LOCATION:Salò\, Giardino Baden Powell\, Salò
 DESCRIPTION:Serata di comicità a teatro con Maccio Capatonda\, in versio
- ne speciale dedicata al Capodanno. Info: https://allevents.in/brescia/ma
- ccio-capatonda-speciale-capodanno/210002341783907 (via @radarcremona)
-URL:https://allevents.in/brescia/maccio-capatonda-speciale-capodanno/2100
- 02341783907
+ ne speciale dedicata al Capodanno. Info: https://sagramap.com/evento/fes
+ ta-di-capodanno-a-salo (via @radarcremona)
+URL:https://sagramap.com/evento/festa-di-capodanno-a-salo
 END:VEVENT
 END:VCALENDAR

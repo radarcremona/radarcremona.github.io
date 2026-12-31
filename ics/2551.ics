@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-2551@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Visita Guidata di Brescello Tra Don Camillo e Peppone: Storie da 
+ un Set Leggendario
+LOCATION:Brescia BS\, Italia\, Brescia BS\, Brescia
+DESCRIPTION:Passeggiata guidata nel paese emiliano dove furono girati i f
+ ilm ispirati ai racconti di Guareschi. Info: https://www.eventbrite.co.u
+ k/e/visita-guidata-di-brescello-tra-don-camillo-e-peppone-storie-da-un-s
+ et-leggendario-tickets-2005404209976 (via @radarcremona)
+URL:https://www.eventbrite.co.uk/e/visita-guidata-di-brescello-tra-don-ca
+ millo-e-peppone-storie-da-un-set-leggendario-tickets-2005404209976
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3564@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Concerto in onore dei Santi Faustino e Giovita
+LOCATION:Chiesa dei Santi Faustino e Giovita\, Fiera dei Santi Faustino e
+  Giovita\, Brescia
+DESCRIPTION:Serata musicale dedicata ai due santi patroni\, in programma 
+ in occasione della loro ricorrenza. Info: https://allevents.in/brescia/c
+ oncerto-in-onore-dei-santi-faustino-e-giovita/200031373042040 (via @rada
+ rcremona)
+URL:https://allevents.in/brescia/concerto-in-onore-dei-santi-faustino-e-g
+ iovita/200031373042040
+END:VEVENT
+END:VCALENDAR

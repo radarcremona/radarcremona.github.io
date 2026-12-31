@@ -4,13 +4,15 @@ PRODID:-//Radar Cremona//IT
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:radar-3719@radarcremona
-DTSTAMP:20261230T072114Z
+DTSTAMP:20261231T072047Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270111
 SUMMARY:Presepio di San Rocco ad Acqualunga
 LOCATION:Borgo San Giacomo\, Palazzo della Volta\, Borgo San Giacomo
-DESCRIPTION:Info: https://sagramap.com/evento/presepio-di-san-rocco-ad-ac
- qualunga-borgo-san-giacomo (via @radarcremona)
+DESCRIPTION:Esposizione di presepi ospitata nei sotterranei di un palazzo
+  storico\, aperta nei giorni festivi e a ingresso libero. Info: https://
+ sagramap.com/evento/presepio-di-san-rocco-ad-acqualunga-borgo-san-giacom
+ o (via @radarcremona)
 URL:https://sagramap.com/evento/presepio-di-san-rocco-ad-acqualunga-borgo
  -san-giacomo
 END:VEVENT

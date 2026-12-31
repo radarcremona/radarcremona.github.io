@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3782@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Il "divino" della tastiera
+LOCATION:Auditorium G. Arvedi\, Museo del Violino\, piazza Marconi\, Crem
+ ona
+DESCRIPTION:Concerto per pianoforte solo di un grande maestro russo\, con
+  musiche di Brahms e altri autori. Info: https://www.turismocremona.it/i
+ t/evento/il-divino-della-tastiera (via @radarcremona)
+URL:https://www.turismocremona.it/it/evento/il-divino-della-tastiera
+END:VEVENT
+END:VCALENDAR

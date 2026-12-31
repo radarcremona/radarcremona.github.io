@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3146@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Carnevale di Castel Goffredo
+LOCATION:Castel Goffredo\, Castel Goffredo
+DESCRIPTION:Sfilata di carri allegorici e gruppi in maschera\, appuntamen
+ to del circuito carnevalesco tra Brescia e Mantova. Info: https://sagram
+ ap.com/evento/carnevale-di-castel-goffredo (via @radarcremona)
+URL:https://sagramap.com/evento/carnevale-di-castel-goffredo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3781@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Il tempo dei Virtuosi
+LOCATION:Auditorium G. Arvedi\, Museo del Violino\, piazza Marconi\, Crem
+ ona
+DESCRIPTION:Recital pianistico di un celebre solista\, con un programma c
+ he spazia tra autori dell'Ottocento e del Novecento. Info: https://www.t
+ urismocremona.it/it/evento/il-tempo-dei-virtuosi (via @radarcremona)
+URL:https://www.turismocremona.it/it/evento/il-tempo-dei-virtuosi
+END:VEVENT
+END:VCALENDAR

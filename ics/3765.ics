@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3765@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Capodanno Sotto le Stelle
+LOCATION:Temù\, Piazza Pellegrinaggio in Adamello\, Temù
+DESCRIPTION:Festa di fine anno all'aperto a Temù\, con cibo da gustare s
+ ul posto. Info: https://sagramap.com/evento/capodanno-sotto-le-stelle-te
+ mu (via @radarcremona)
+URL:https://sagramap.com/evento/capodanno-sotto-le-stelle-temu
+END:VEVENT
+END:VCALENDAR

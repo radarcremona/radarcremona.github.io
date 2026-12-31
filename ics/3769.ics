@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3769@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Mostra con Visita Guidata di Caravaggio a Parma: il Genio Ribelle
+  tra Luce\, Ombre e Mistero
+LOCATION:Str. Luigi Carlo Farini\, 37\, 43100 Parma PR\, Italy\, Davanti 
+ ingresso Palazzo Tarasconi\, Parma
+DESCRIPTION:Esposizione guidata a Parma dedicata al pittore lombardo e ai
+  maestri del Seicento\, con il suo uso drammatico della luce. Info: http
+ s://www.eventbrite.it/e/mostra-con-visita-guidata-di-caravaggio-a-parma-
+ il-genio-ribelle-tra-luce-ombre-e-mistero-tickets-2007872045338 (via @ra
+ darcremona)
+URL:https://www.eventbrite.it/e/mostra-con-visita-guidata-di-caravaggio-a
+ -parma-il-genio-ribelle-tra-luce-ombre-e-mistero-tickets-2007872045338
+END:VEVENT
+END:VCALENDAR

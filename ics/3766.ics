@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3766@radarcremona
+DTSTAMP:20261231T072047Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Onigiri Kids Lab - Brescia
+LOCATION:Via S. Faustino\, 63\, 63 Via San Faustino\, Brescia
+DESCRIPTION:Laboratorio di cucina pensato per i più piccoli\, dove si im
+ parano a preparare le polpette di riso giapponesi. Info: https://www.eve
+ ntbrite.it/e/onigiri-kids-lab-brescia-tickets-2008042777001 (via @radarc
+ remona)
+URL:https://www.eventbrite.it/e/onigiri-kids-lab-brescia-tickets-20080427
+ 77001
+END:VEVENT
+END:VCALENDAR
