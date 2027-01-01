@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3799@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ATHENA LIVE CLUB SABATO 13 FEBBRAIO 2027 // DIRE STRAITS UNIVERSE
+LOCATION:Via Zanotti 6/8\, 29028 Ponte dell'Olio\, Italy\, Via A. Zanotti
+ \, Piacenza
+DESCRIPTION:Concerto in un club dedicato alla musica dei Dire Straits\, p
+ roposta da una formazione tributo. Info: https://allevents.in/piacenza/a
+ thena-live-club-sabato-13-febbraio-2027-dire-straits-universe/2000314079
+ 98357 (via @radarcremona)
+URL:https://allevents.in/piacenza/athena-live-club-sabato-13-febbraio-202
+ 7-dire-straits-universe/200031407998357
+END:VEVENT
+END:VCALENDAR

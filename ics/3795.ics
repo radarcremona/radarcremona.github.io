@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3795@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnevale di Trescore Cremasco
+LOCATION:Trescore Cremasco\, Piazza della Chiesa\, Trescore Cremasco
+DESCRIPTION:Festa di carnevale nella piazza del paese cremasco\, con quat
+ tro giorni di appuntamenti in febbraio. Info: https://sagramap.com/event
+ o/carnevale-di-trescore-cremasco (via @radarcremona)
+URL:https://sagramap.com/evento/carnevale-di-trescore-cremasco
+END:VEVENT
+END:VCALENDAR

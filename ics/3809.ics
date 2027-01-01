@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3809@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ROCK LIVE IN ARCI TOM CROXING - SPATULA- CONSQUENCE
+LOCATION:Piazza Tom Benetollo\, 1\, 46100 Mantua\, Italy\, Mantova
+DESCRIPTION:Serata di musica dal vivo con tre gruppi rock e metal\, ospit
+ ata da un circolo Arci. Info: https://allevents.in/mantova/rock-live-in-
+ arci-tom-croxing-spatula-consquence/200031404880110 (via @radarcremona)
+URL:https://allevents.in/mantova/rock-live-in-arci-tom-croxing-spatula-co
+ nsquence/200031404880110
+END:VEVENT
+END:VCALENDAR

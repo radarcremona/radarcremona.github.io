@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3806@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Carnevale dei Colli a Canneto sull'Oglio
+LOCATION:Canneto sull'Oglio\, Canneto sull'Oglio
+DESCRIPTION:Info: https://sagramap.com/evento/carnevale-dei-colli-a-canne
+ to-sulloglio (via @radarcremona)
+URL:https://sagramap.com/evento/carnevale-dei-colli-a-canneto-sulloglio
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3810@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:English Aperitivo in Brescia @TheVillainsPub (18:00–19:30)
+LOCATION:The Villains Pub\, 82 Via Nicolò Tommaseo\, Brescia
+DESCRIPTION:Serata informale in un pub di Brescia per chiacchierare e far
+ e pratica con la lingua inglese. Info: https://allevents.in/brescia/engl
+ ish-aperitivo-in-brescia-thevillainspub-18-00-19-30/100002008228476433 (
+ via @radarcremona)
+URL:https://allevents.in/brescia/english-aperitivo-in-brescia-thevillains
+ pub-18-00-19-30/100002008228476433
+END:VEVENT
+END:VCALENDAR

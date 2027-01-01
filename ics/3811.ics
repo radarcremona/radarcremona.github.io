@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3811@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Mario Incudine - La tripla vita di Michele Sparacino di Andrea Ca
+ milleri | BRESCIA
+LOCATION:Brescia\, Italy\, Piazzale Canton Mombello\, Brescia
+DESCRIPTION:Spettacolo teatrale tratto da un racconto di Camilleri\, in s
+ cena al Teatro Borsoni di Brescia per cinque giorni. Info: https://allev
+ ents.in/brescia/mario-incudine-la-tripla-vita-di-michele-sparacino-di-an
+ drea-camilleri-brescia/200031386115955 (via @radarcremona)
+URL:https://allevents.in/brescia/mario-incudine-la-tripla-vita-di-michele
+ -sparacino-di-andrea-camilleri-brescia/200031386115955
+END:VEVENT
+END:VCALENDAR

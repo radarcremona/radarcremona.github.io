@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3796@radarcremona
+DTSTAMP:20270101T072047Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270209
+SUMMARY:Fiera regionale di Sant'Apollonia
+LOCATION:Rivolta d'Adda\, Rivolta d'Adda
+DESCRIPTION:Tradizionale mercato fieristico di merci e bestiame che anima
+  Rivolta d'Adda per due giorni. Info: https://sagramap.com/evento/fiera-
+ regionale-di-santapollonia-rivolta-dadda (via @radarcremona)
+URL:https://sagramap.com/evento/fiera-regionale-di-santapollonia-rivolta-
+ dadda
+END:VEVENT
+END:VCALENDAR
