@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3846@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ARTalk | Tormenti e Incanti. Dentro il mondo di Antonio Ligabue
+LOCATION:Corso Martiri della Libertà\, 13\, 13 Corso Martiri della Liber
+ tà\, Brescia
+DESCRIPTION:Conferenza legata alla mostra su Ligabue\, per conoscere la v
+ ita dell'artista e il significato delle sue opere. Info: https://alleven
+ ts.in/brescia/artalk-tormenti-e-incanti-dentro-il-mondo-di-antonio-ligab
+ ue/100002006736011430 (via @radarcremona)
+URL:https://allevents.in/brescia/artalk-tormenti-e-incanti-dentro-il-mond
+ o-di-antonio-ligabue/100002006736011430
+END:VEVENT
+END:VCALENDAR

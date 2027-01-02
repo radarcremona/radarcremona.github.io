@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3841@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Brunch Al Torrazzo
+LOCATION:Al Torrazzo - Home Restaurant\, Via Cà Bosi 2 Rezzanello\, Rezz
+ anello
+DESCRIPTION:Brunch domenicale con piatti dolci e salati di stampo casalin
+ go\, accompagnati da una bevanda fermentata. Info: https://www.eventbrit
+ e.it/e/brunch-al-torrazzo-tickets-2007369867310 (via @radarcremona)
+URL:https://www.eventbrite.it/e/brunch-al-torrazzo-tickets-2007369867310
+END:VEVENT
+END:VCALENDAR

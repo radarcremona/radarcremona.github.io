@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3852@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Orchestra Marco e Alice
+LOCATION:Redas\, Viale Marconi\, Parma
+DESCRIPTION:Serata di ballo liscio con orchestra dal vivo\, in un locale 
+ che propone musica nel fine settimana. Info: https://allevents.in/parma/
+ orchestra-marco-e-alice/200031418782123 (via @radarcremona)
+URL:https://allevents.in/parma/orchestra-marco-e-alice/200031418782123
+END:VEVENT
+END:VCALENDAR

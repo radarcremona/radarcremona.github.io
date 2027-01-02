@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3848@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Presentazione de I Baroni Rampanti di Marco Aldrighi
+LOCATION:BORGO SANTA BRIGIDA\,  n. 9\, Parma\, Emilia-Romagna\, Borgo San
+ ta Brigida\, Parma
+DESCRIPTION:Presentazione di un libro di Marco Aldrighi\, con l'autore ch
+ e incontra il pubblico. Info: https://allevents.in/parma/presentazione-d
+ e-i-baroni-rampanti-di-marco-aldrighi/200031418988743 (via @radarcremona
+ )
+URL:https://allevents.in/parma/presentazione-de-i-baroni-rampanti-di-marc
+ o-aldrighi/200031418988743
+END:VEVENT
+END:VCALENDAR

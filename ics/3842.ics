@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3842@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Queenessence live @ Kiosko - Piacenza
+LOCATION:Kiosko piacenza\, Via dei Pisoni\, Piacenza
+DESCRIPTION:Concerto di una tribute band dedicata ai Queen\, in un locale
+  di Piacenza dove si può anche cenare. Info: https://allevents.in/piace
+ nza/queenessence-live-kiosko-piacenza/200031419225220 (via @radarcremona
+ )
+URL:https://allevents.in/piacenza/queenessence-live-kiosko-piacenza/20003
+ 1419225220
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3845@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Carnevale dei Colli a Goito
+LOCATION:Goito\, Goito
+DESCRIPTION:Corteo carnevalesco con carri allegorici e gruppi mascherati 
+ che attraversa il paese mantovano di Goito. Info: https://sagramap.com/e
+ vento/carnevale-dei-colli-a-goito (via @radarcremona)
+URL:https://sagramap.com/evento/carnevale-dei-colli-a-goito
+END:VEVENT
+END:VCALENDAR

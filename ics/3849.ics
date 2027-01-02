@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar Cremona//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:radar-3849@radarcremona
+DTSTAMP:20270102T072041Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:NordavindeR - Suoni\, Voci e Silenzio / Kap V
+LOCATION:Bier keller\, Via Giacomo Matteotti\, Parma
+DESCRIPTION:Serata di musica dal vivo\, quinto appuntamento di una rasseg
+ na dedicata a suoni e voci. Info: https://allevents.in/parma/nordavinder
+ -suoni-voci-e-silenzio-kap-v/200031338576137 (via @radarcremona)
+URL:https://allevents.in/parma/nordavinder-suoni-voci-e-silenzio-kap-v/20
+ 0031338576137
+END:VEVENT
+END:VCALENDAR
